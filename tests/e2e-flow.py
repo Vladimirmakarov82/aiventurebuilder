@@ -71,7 +71,7 @@ with sync_playwright() as p:
     # ---------- Посетитель сайта партнера ----------
     vc = br.new_context(viewport={'width': 390, 'height': 844}); vp = vc.new_page(); ve = []; errs(vp, ve)
     vp.goto(site); vp.wait_for_timeout(2000); vp.screenshot(path=OUT + '/07-visitor-home.png')
-    ok('visitor: плашки партнера нет без входа', vp.locator('.plk-rib').count()==0)
+    ok('visitor: плашка партнера с регистрацией', 'Егор' in (vp.locator('.plk-rib').inner_text() if vp.locator('.plk-rib').count() else ''))
     vp.goto(B + '/journal/asymmetry/'); vp.wait_for_timeout(1800)
     ok('visitor: асимметрия первая в меню', vp.locator('#ms a').first.get_attribute('href')=='/journal/asymmetry/')
     vp.locator('a.dl-c:not(.arch)').first.click(); vp.wait_for_timeout(1500); vp.screenshot(path=OUT + '/08-visitor-deal.png')

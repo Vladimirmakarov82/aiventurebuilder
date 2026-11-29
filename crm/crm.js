@@ -599,7 +599,7 @@ function vLogin(){
   var LM={expired:'Ссылка устарела или уже открыта. Нужна новая ссылка',suspended:'Доступ приостановлен. Связь через Orbiq'},IM={used:'Приглашение уже использовано. Вход по почте',revoked:'Приглашение отозвано',expired:'Срок приглашения истек. Нужна новая ссылка',invalid:'Ссылка приглашения не подошла'};
   var pm=LM[Q.get('login')]||IM[Q.get('invite')];if(pm){var e0=$('#lgerr');e0.hidden=false;e0.textContent=pm}
   loginStats();
-  var su=document.createElement('button');su.type='button';su.className='lg-lnk lg-su';su.textContent='Регистрация партнера';var lc=$('.lg-card');if(lc&&!$('.lg-su'))lc.appendChild(su);su.addEventListener('click',signupStage);if(Q.get('signup')==='1')setTimeout(signupStage,0);
+  var su=document.createElement('button');su.type='button';su.className='lg-lnk lg-su';su.textContent='Нет приглашения';var lc=$('.lg-card');if(lc&&!$('.lg-su'))lc.appendChild(su);su.addEventListener('click',signupStage);if(Q.get('signup')==='1')setTimeout(signupStage,0);
   var f=$('#lgf');f.addEventListener('submit',function(e){e.preventDefault();var em=$('#lge').value.trim();var er=$('#lgerr');
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){er.hidden=false;er.textContent='Адрес почты с ошибкой';return}
     er.hidden=true;f.classList.add('busy');
@@ -621,23 +621,7 @@ function loginStats(){var box=$('#lst');if(!box)return;
     if(tk){var t=document.createElement('div');t.className='ltk';t.setAttribute('aria-label','Последние запросы в сети');t.innerHTML='<div class="ltk-in" style="--d:'+Math.max(20,(d.ticker||[]).length*5)+'s">'+tk+tk+'</div>';$('.lgn').appendChild(t)}
   }).catch(function(){box.innerHTML=''})}
 function signupStage(){var box=$('#lgm');if(!box)return;var su=$('.lg-su');if(su)su.hidden=true;
-  var opts=Object.keys(CATS).map(function(k){return '<option value="'+k+'">'+E(CATS[k])+'</option>'}).join('');
-  box.innerHTML='<form id="suf" class="lg-fs" novalidate><p class="lg-p">Кабинет Orbiq: ваш сайт с вашим контактом и CRM без контактов клиентов. В системе нужно только имя</p>'+
-   '<input class="lg-in" id="sun" name="given-name" autocomplete="given-name" placeholder="Имя, без фамилии" required>'+
-   '<div class="su-role" id="sur" role="radiogroup"><span>Роль в сети</span><div><button type="button" data-r="clients" class="on">Агент: продаю услуги сети своим клиентам</button><button type="button" data-r="product">Партнер: у меня свой продукт</button><button type="button" data-r="both">И то и другое</button></div></div>'+
-   '<input class="lg-in" id="sue" type="email" name="email" autocomplete="email" inputmode="email" placeholder="Почта" required>'+
-   '<input class="lg-in" id="sup" type="tel" autocomplete="tel" inputmode="tel" placeholder="Телефон для Telegram и WhatsApp, по желанию">'+
-   '<select class="lg-in" id="suc" hidden><option value="">Категория продукта</option>'+opts+'</select>'+
-   '<input class="lg-in" id="sua" placeholder="Продукт или услуга одной строкой" hidden>'+
-   '<div class="lg-err" id="suerr" hidden></div>'+btn('Зарегистрироваться','pri','type="submit"','ar')+'</form>';
-  var f=$('#suf'),role='clients';$$('#sur button').forEach(function(x){x.addEventListener('click',function(){role=x.dataset.r;$$('#sur button').forEach(function(y){y.classList.toggle('on',y===x)});var pr=role!=='clients';$('#suc').hidden=!pr;$('#sua').hidden=!pr})});
-  f.addEventListener('submit',function(e){e.preventDefault();var er=$('#suerr');var b={name:$('#sun').value.trim().split(/\s+/)[0]||'',email:$('#sue').value.trim(),role:role,cat:role==='clients'?'':$('#suc').value,about:$('#sua').value.trim(),phone:$('#sup').value.trim()};
-    var bad=!b.name?'Нужно имя':!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(b.email)?'Адрес почты с ошибкой':(role!=='clients'&&!b.cat)?'Нужна категория продукта':'';if(bad){er.hidden=false;er.textContent=bad;return}
-    er.hidden=true;f.classList.add('busy');
-    api('auth/signup',b).then(function(r){if(DEMO&&r&&r.test_link){location.href='?demo=1&as=new&onb=1'+r.test_link;return}
-      box.innerHTML='<div class="lg-ok"><h2>Ссылка для входа отправлена</h2><p class="lg-p">Письмо на '+E(b.email)+'. Ссылка открывает кабинет 30 дней на любом устройстве</p></div>'})
-    .catch(function(e2){f.classList.remove('busy');er.hidden=false;er.textContent=e2.status===429?'Слишком много попыток. Повтор позже':e2.message})});
-  var n=$('#sun');if(n&&matchMedia('(hover:hover)').matches)n.focus()}
+  box.innerHTML='<div class="lg-fs"><p class="lg-p">Кабинет партнера Orbiq открыт по приглашению</p><p class="lg-p">Заявку без приглашения принимает бот Orbiq в Telegram: 7 вопросов, рейтинг сразу после ответов. С бота кабинет открывается без повторной регистрации</p>'+'<a class="btn pri" style="justify-content:center" href="https://t.me/Orbiqgroup_bot?start=apply" target="_blank" rel="noopener">Подать заявку в Telegram</a><p class="lg-n"><button type="button" class="lg-lnk" data-a="relogin">Войти по почте из приглашения</button></p></div>'}
 function pwStage(em){var box=$('#lgm');if(!box)return;
   box.innerHTML='<form class="lg-fs" id="opf" method="post" action="#" autocomplete="on"><div class="lg-f lg-ro"><label class="sr" for="opu">Почта</label><input id="opu" name="username" type="email" autocomplete="username" value="'+E(em)+'" readonly tabindex="-1"></div><div class="lg-f"><label class="sr" for="opp">Пароль</label><input id="opp" name="password" type="password" autocomplete="current-password" placeholder="Пароль" required><button type="button" class="lg-eye" id="opeye" aria-label="Показать пароль">'+ic('eye')+'</button><button type="submit" aria-label="Войти">'+ic('ar')+'</button></div></form><p class="lg-e" id="operr" hidden></p><p class="lg-n"><button type="button" class="lg-lnk" id="opfg">Забыли пароль?</button> · <button type="button" class="lg-lnk" data-a="relogin">Другая почта</button></p>';
   var f=$('#opf'),inp=$('#opp'),er=$('#operr');setTimeout(function(){inp.focus()},50);
@@ -1075,11 +1059,24 @@ function vPartners(){
       '<td class="x" data-l="Направления">'+(p.categories||[]).map(function(c){return '<span class="chip" style="margin:2px">'+E(CATS[c]||c)+'</span>'}).join('')+'</td>'+
       '<td class="x num" data-l="Клиенты">'+(p.clients||0)+'</td><td class="x" data-l="Активность">'+((p.tg&&p.tg.connected)||p.tgOn?'<span class="chip ok" style="margin-right:6px">TG</span>':'')+(p.lastSeen?E(relDay(p.lastSeen)):'<span class="mu">—</span>')+'</td>'+
       '<td class="c-exp"><span class="menu"><button type="button" class="ibtn" data-a="pmenu" data-p="'+E(p.id)+'" aria-label="Действия">'+ic('more')+'</button></span></td></tr>'}).join('')+'</tbody></table></div>'+
-    '<div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="sec-h">Места по направлениям</h2><span class="kick">Два платных места на направление</span></div><div class="seats">'+seats.map(function(s,i){var sl='';for(var k=0;k<(s.max||2);k++){var x=s.seats[k];sl+='<i class="'+(x?'f':'')+'" title="'+E(x?x.name:'Свободно')+'">'+(x?E(x.name.split(' ')[0]):'Свободно')+'</i>'}return '<div class="seat rv" style="--i:'+i+'">'+catChip(s.cat)+'<div class="sl">'+sl+'</div>'+((s.waitlist||[]).length?'<span class="hint">Лист ожидания: '+s.waitlist.length+'</span>':'')+'</div>'}).join('')+'</div>',function(m){
+    '<div id="aplw"></div>'+'<div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="sec-h">Места по направлениям</h2><span class="kick">Два платных места на направление</span></div><div class="seats">'+seats.map(function(s,i){var sl='';for(var k=0;k<(s.max||2);k++){var x=s.seats[k];sl+='<i class="'+(x?'f':'')+'" title="'+E(x?x.name:'Свободно')+'">'+(x?E(x.name.split(' ')[0]):'Свободно')+'</i>'}return '<div class="seat rv" style="--i:'+i+'">'+catChip(s.cat)+'<div class="sl">'+sl+'</div>'+((s.waitlist||[]).length?'<span class="hint">Лист ожидания: '+s.waitlist.length+'</span>':'')+'</div>'}).join('')+'</div>',function(m){
       $$('[data-ptier]',m).forEach(function(s){s.addEventListener('change',function(){api('partner/tier',{pid:s.getAttribute('data-ptier'),tier:s.value}).then(function(){toast('Тариф изменен')}).catch(function(e){toast(e.message,'alert');vPartners()})})});
     });
+    vApl();
   }).catch(function(e){page('partners',errBox(e))});
 }
+function vApl(){var w=$('#aplw');if(!w)return;
+  api('apl/list').then(function(d){w=$('#aplw');if(!w)return;var it=(d&&d.items)||[];if(!it.length){w.innerHTML='';return}
+    var st={passed:['Доступ открыт','ok'],approved:['Одобрено','ok'],low:['Ниже порога','line'],appeal:['Апелляция','dark'],rejected:['Отклонено','line'],draft:['Заполняет','line']};
+    w.innerHTML='<div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="sec-h">Заявки из Telegram</h2><span class="kick">Порог доступа '+(d.pass||50)+' из 100</span></div><div style="display:grid;gap:10px;margin-bottom:22px">'+it.map(function(x,i){var a=x.a||{},s=st[x.status]||[x.status,'line'],sc=x.score;
+      return '<details class="card rv" style="--i:'+i+';padding:14px 16px"><summary style="cursor:pointer;display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b>'+E(a.name||'Без имени')+'</b><small class="mu">'+E(a.email||'')+(a.tg?' · @'+E(a.tg):'')+'</small><span class="chip '+s[1]+'">'+E(s[0])+'</span>'+(sc?'<span class="chip">'+sc.total+' из 100</span>':'')+(x.status==='draft'?'<small class="mu">шаг: '+E(x.step||'')+'</small>':'')+'</summary>'+
+        '<div style="margin-top:12px;display:grid;gap:8px;font-size:14px;line-height:1.5"><p><b>Услуги.</b> '+E(a.services||'—')+'</p><p><b>Уникальность.</b> '+E(a.unique||'—')+'</p><p><b>Оффер.</b> '+E(a.offer||'—')+'</p><p><b>Контактов от $5 млн:</b> '+E(a.contacts||'—')+' · <b>капитал:</b> '+E(a.capital||'—')+' млн $</p>'+
+        (sc?'<p class="mu" style="font-family:var(--m);font-size:12px">Уникальность '+sc.parts.uniq+'/30 · ценность '+sc.parts.value+'/25 · оффер '+sc.parts.offer+'/15 · контакты '+sc.parts.contacts+'/20 · капитал '+sc.parts.capital+'/10'+(sc.note?' · '+E(sc.note):'')+'</p>':'')+
+        (x.appeal?'<p><b>Апелляция.</b> '+E(x.appeal)+'</p>':'')+
+        (['low','appeal'].indexOf(x.status)>=0?'<div class="row" style="gap:8px">'+btn('Открыть доступ','pri','data-apl="'+E(x.code)+'" data-ok="1"','check')+btn('Отклонить','','data-apl="'+E(x.code)+'" data-ok="0"')+'</div>':'')+
+        (x.pid?'<a class="lnk" href="#/partner/'+E(x.pid)+'">Кабинет партнера</a>':'')+'</div></details>'}).join('')+'</div>';
+    $$('[data-apl]',w).forEach(function(b){b.addEventListener('click',function(){b.disabled=true;api('apl/decide',{code:b.getAttribute('data-apl'),ok:b.getAttribute('data-ok')==='1'}).then(function(){toast(b.getAttribute('data-ok')==='1'?'Доступ открыт, письмо отправлено':'Заявка отклонена');vPartners()}).catch(function(e){b.disabled=false;toast(e.message,'alert')})})});
+  }).catch(function(){})}
 document.addEventListener('click',function(e){var tr=e.target.closest&&e.target.closest('tr.prow[data-go]');if(!tr||e.target.closest('button,select,a,input,label,.menu'))return;location.hash=tr.getAttribute('data-go')});
 window.addEventListener('scroll',function(){$$('.menu-p').forEach(function(x){x.remove()})},{passive:true});
 function partnerMenu(el){

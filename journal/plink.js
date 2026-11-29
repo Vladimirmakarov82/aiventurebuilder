@@ -9,7 +9,7 @@
   var k=q.get('k'),p=q.get('p');
   if(k==='off'||p==='off'){LS.s('oj_k',null);LS.s('oj_p',null);return}
   if(k&&RK.test(k))LS.s('oj_k',k);else k=LS.g('oj_k');
-  if(p&&RP.test(p=String(p).toLowerCase()))LS.s('oj_p',p);else p=LS.g('oj_p');
+  if(p&&RP.test(p=String(p).toLowerCase())){LS.s('oj_p',p);LS.s('oj_pt',String(Date.now()))}else{p=LS.g('oj_p');if(p&&!(Date.now()-(+LS.g('oj_pt')||0)<30*864e5)){LS.s('oj_p',null);LS.s('oj_pt',null);p=null}} // ссылка партнера помнится 30 дней
   if(q.get('k')||q.get('p')){q.delete('k');q.delete('p');var qs=q.toString();try{history.replaceState(history.state,'',location.pathname+(qs?'?'+qs:'')+location.hash)}catch(e){}}
   var once=false;try{once=!sessionStorage.getItem('oj_ko');sessionStorage.setItem('oj_ko','1')}catch(e){}
   var MODE='',INFO=null;
@@ -68,8 +68,8 @@
           else{g.disabled=false;g.textContent='Повторить';er.hidden=false;er.textContent=r._s===429?'Слишком много запросов. Можно повторить завтра.':(r.error||'Запрос не отправился. Можно повторить.')}})})}
   function start(d){
     INFO=d;var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
-    var go=function(){fixAll();var r=document.createElement('button');r.type='button';r.className='plk-rib';r.innerHTML='<i></i><span>'+(MODE==='user'?'Ваш партнер в Orbiq: ':MODE==='p'?'Ваш эксперт Orbiq: ':'Личная подборка · ваш партнер ')+esc(d.name)+'</span>';document.body.appendChild(r);
-      r.addEventListener('click',function(){var x=document.createElement('a');x.setAttribute('data-gen','1');ask(x)});
+    var go=function(){fixAll();if(MODE==='user'){var r=document.createElement('button');r.type='button';r.className='plk-rib';r.innerHTML='<i></i><span>'+(MODE==='user'?'Ваш партнер в Orbiq: ':MODE==='p'?'Ваш эксперт Orbiq: ':'Личная подборка · ваш партнер ')+esc(d.name)+'</span>';document.body.appendChild(r);
+      r.addEventListener('click',function(){var x=document.createElement('a');x.setAttribute('data-gen','1');ask(x)})} // плашка с именем партнера только у вошедшего клиента
       var prev=window.OJ_after;window.OJ_after=function(id,el){if(prev)prev(id,el);fixAll()};
       document.addEventListener('click',function(e){var a=e.target.closest('a.cta');if(!a||!INFO)return;e.preventDefault();e.stopPropagation();ask(a)},true)};
     if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()}

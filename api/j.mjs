@@ -71,7 +71,7 @@ function content() { return CONTENT || (CONTENT = JSON.parse(fs.readFileSync(pat
 const ACH = JSON.parse(fs.readFileSync(path.join(DIR, '_data', 'achievements.json')));
 
 async function statusMap() { return (STORE_OK && await sget('content/status.json').catch(() => null)) || {}; }
-function isLive(id, st) { const a = content().articles[id]; if (!a) return false; return artLive(st[id] || { status: a.status || 'published' }); }
+function isLive(id, st) { const a = content().articles[id]; if (!a) return false; if (a.until && Date.parse(a.until) < Date.now()) return false; return artLive(st[id] || { status: a.status || 'published' }); }
 function statusOf(id, st) { const a = content().articles[id]; return (st[id] && st[id].status) || (a && a.status) || 'published'; }
 
 // ---------- пользователи ----------

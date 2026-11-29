@@ -456,7 +456,7 @@ export function articleFacts(html) {
 export const CATALOG_HIDE = new Set(['cars-rolls-starlight']);
 export const journalUrl = (id) => `/journal/a/${id}/`;
 export function catalogFromContent(content) {
-  return Object.entries((content && content.articles) || {}).filter(([id]) => !CATALOG_HIDE.has(id)).map(([id, a]) => { const f = articleFacts(a.facts);
+  return Object.entries((content && content.articles) || {}).filter(([id, a]) => !CATALOG_HIDE.has(id) && !(a.until && Date.parse(a.until) < Date.now())).map(([id, a]) => { const f = articleFacts(a.facts);
     return {
       id, title: a.title, themes: DIR_THEMES[a.dir] || [a.dir], format: 'journal', region: a.geo || '', online: false, terms: '', cost: f['Стоимость'] || '', dates: f['Подготовка'] || '', deadline: '',
       verifiedAt: '', status: (a.status || 'published') === 'published' ? 'available' : 'idea', deliver: f['Повторить'] || a.hook || '', guests: f['Гости'] || '', hook: a.hook || '', url: journalUrl(id), confirmBy: 'Orbiq', prepDays: 14,

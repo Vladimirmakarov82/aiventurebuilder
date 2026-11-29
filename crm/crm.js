@@ -620,7 +620,8 @@ function loginStats(){var box=$('#lst');if(!box)return;
     var tk=(d.ticker||[]).map(function(x){return '<span>'+E(x.catTitle||CATS[x.cat]||'Запрос')+'<i>·</i>'+E(capL(x.capital))+'<i>·</i>'+E(ageL(x.age))+'<i>·</i><em>'+E(x.ago||'')+'</em></span>'}).join('');
     if(tk){var t=document.createElement('div');t.className='ltk';t.setAttribute('aria-label','Последние запросы в сети');t.innerHTML='<div class="ltk-in" style="--d:'+Math.max(20,(d.ticker||[]).length*5)+'s">'+tk+tk+'</div>';$('.lgn').appendChild(t)}
   }).catch(function(){box.innerHTML=''})}
-function signupStage(){var box=$('#lgm');if(!box)return;var su=$('.lg-su');if(su)su.hidden=true;
+function signupStage(){var box=$('#lgm');if(!box)return;setTimeout(function(){api('pp/pre').then(function(r){if(!r)return;var n=$('#sun'),e=$('#sue');if(n&&!n.value&&r.name)n.value=r.name;if(e&&!e.value&&r.email)e.value=r.email}).catch(function(){})},0); // имя и почта из письма со страницей партнеров
+var su=$('.lg-su');if(su)su.hidden=true;
   var opts=Object.keys(CATS).map(function(k){return '<option value="'+k+'">'+E(CATS[k])+'</option>'}).join('');
   box.innerHTML='<form id="suf" class="lg-fs" novalidate><p class="lg-p">Кабинет Orbiq: ваш сайт с вашим контактом и CRM без контактов клиентов. В системе нужно только имя</p>'+
    '<input class="lg-in" id="sun" name="given-name" autocomplete="given-name" placeholder="Имя, без фамилии" required>'+
@@ -1083,7 +1084,7 @@ function vPartners(){
 }
 function vApl(){var w=$('#aplw');if(!w)return;
   api('apl/list').then(function(d){w=$('#aplw');if(!w)return;var it=(d&&d.items)||[];
-    var st={open:['Страница открыта','ok'],review:['Ждет решения','dark'],rejected:['Отказано','line'],draft:['Отвечает','line']};
+    var st={open:['Ссылка на почте','ok'],review:['Ждет решения','dark'],rejected:['Отказано','line'],draft:['Отвечает','line']};
     w.innerHTML='<div class="row" style="justify-content:space-between;margin-bottom:12px"><h2 class="sec-h">Доступ к странице партнеров</h2><span class="row" style="gap:8px">'+btn('Ссылка-приглашение','','data-pplink="1"','link')+'</span></div>'+(it.length?'<div style="display:grid;gap:10px;margin-bottom:22px">'+it.map(function(x,i){var a=x.a||{},s=st[x.status]||[x.status,'line'];
       return '<div class="card rv" style="--i:'+i+';padding:14px 16px;display:grid;gap:8px"><div class="row" style="gap:10px;flex-wrap:wrap;align-items:center"><b>'+(a.tg?'@'+E(a.tg):'Telegram')+'</b><span class="chip '+s[1]+'">'+E(s[0])+'</span>'+(a.contacts!=null?'<span class="chip">Клиентов от $5 млн: '+E(String(a.contacts))+'</span>':'')+'<small class="mu">'+E(relDay(x.done||x.at))+'</small></div><p style="margin:0;font-size:14px;line-height:1.5">'+E(a.about||'—')+'</p>'+
         (x.status==='review'?'<div class="row" style="gap:8px">'+btn('Открыть страницу','pri','data-apl="'+E(x.code)+'" data-ok="1"','check')+btn('Отказать','','data-apl="'+E(x.code)+'" data-ok="0"')+'</div>':'')+'</div>'}).join('')+'</div>':'<p class="mu" style="margin:0 0 22px">Запросов из бота пока нет</p>');

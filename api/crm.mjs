@@ -1784,58 +1784,68 @@ post('tg/webhook', async (req, res) => {
   await tgApi('sendMessage', { chat_id: m.chat.id, text: 'Orbiq: уведомления подключены. Сюда будут приходить заявки с вашего сайта и запросы клиентов: имя, что интересует и комментарий.' }); send(res, 200, { ok: true });
 });
 // ===== Доступ к странице партнеров через бота Orbiq =====
-// Решение Владимира: страница /partners/ закрыта. Бот задает 2 вопроса и выдает ссылку на страницу; регистрация и онбординг — на сайте после чтения страницы
+// Решение Владимира: страница /partners/ закрыта. Бот спрашивает, кто это, и обязательную почту; ссылка на страницу приходит письмом.
+// По ссылке из письма открывается страница, а регистрация в кабинет уже знает имя и почту
 const PP_TTL = 7 * 864e5, PP_COOKIE = 60 * 86400;
 const APL_Q1 = 'Как вас зовут и чем вы занимаетесь? Одним сообщением.';
-const APL_Q2 = 'Сколько у вас клиентов с капиталом от $5 млн? Напишите числом.';
+const APL_Q2 = 'Ваша электронная почта. На нее придет ссылка на страницу для партнеров и дальше доступ в кабинет.';
 const aplKey = (chat) => `crm/apl/${String(chat).replace(/[^0-9-]/g, '')}.json`;
 const numOf = (s) => { const m = String(s || '').replace(/\s/g, '').replace(',', '.').match(/\d+(\.\d+)?/); return m ? +m[0] : NaN; };
-const ppLink = (req, lang = 'ru') => `https://${linkHost(req)}/api/crm/?r=pp/open&t=${encodeURIComponent(sign({ k: 'ppi', l: lang === 'en' ? 'en' : 'ru', exp: Date.now() + PP_TTL }))}`;
+const aplName = (about) => { const w = String(about || '').replace(/^(меня зовут|я)\s+/i, '').match(/[A-Za-zА-Яа-яЁё-]{2,30}/); return w ? w[0].charAt(0).toUpperCase() + w[0].slice(1) : ''; };
+const ppLink = (req, lang = 'ru', who) => `https://${linkHost(req)}/api/crm/?r=pp/open&t=${encodeURIComponent(sign({ k: 'ppi', l: lang === 'en' ? 'en' : 'ru', ...(who ? { n: who.n || '', e: who.e || '' } : {}), exp: Date.now() + PP_TTL }))}`;
 async function aplSay(chat, text, url) { await tgApi('sendMessage', { chat_id: chat, text, disable_web_page_preview: true, ...(url ? { reply_markup: { inline_keyboard: [[{ text: 'Открыть страницу партнеров', url }]] } } : {}) }); }
 async function aplOwner(text) { const o = await sget('crm/owner.json'); if (o && o.tg && o.tg.chatId) await tgApi('sendMessage', { chat_id: o.tg.chatId, text: String(text).slice(0, 4000) }); }
-const aplCard = (d) => `Запрос доступа к странице партнеров ${d.code}\n${d.a.tg ? '@' + d.a.tg : 'tg id ' + d.chat}\n\n${String(d.a.about || '').slice(0, 1500)}\n\nКлиентов от $5 млн: ${d.a.contacts ?? '—'}`;
-const APL_OPEN_TEXT = 'Доступ к странице для партнеров Orbiq открыт. На странице модель, условия и регистрация в кабинет. Ссылка действует 7 дней.';
+const aplCard = (d) => `Запрос доступа к странице партнеров ${d.code}\n${d.a.tg ? '@' + d.a.tg : 'tg id ' + d.chat}${d.a.email ? ' · ' + d.a.email : ''}\n\n${String(d.a.about || '').slice(0, 1500)}`;
+async function aplMail(req, x) { // письмо со ссылкой на страницу для партнеров
+  const url = ppLink(req, 'ru', { n: aplName(x.a.about), e: x.a.email });
+  await mail(x.a.email, 'Страница для партнеров Orbiq', mailBox('Страница для партнеров Orbiq', 'На странице модель сети, условия для партнеров и регистрация в кабинет. Ссылка действует 7 дней.', url, 'Открыть страницу')).catch(() => null);
+}
+const aplSent = (e) => `Ссылка на страницу для партнеров отправлена на ${e}. Письмо от Orbiq с темой «Страница для партнеров Orbiq». Ссылка действует 7 дней.\n\nДругая почта: пришлите адрес сообщением. Отправить письмо еще раз: /start`;
 async function aplHandle(req, m) {
   const chat = m.chat.id, text = String(m.text || '').trim(), k = aplKey(chat); let d = await sget(k);
   const own = await sget('crm/owner.json'); const isOwner = own && own.tg && String(own.tg.chatId) === String(chat);
   if (isOwner && /^\/invite\b/.test(text)) return aplSay(chat, 'Ссылка на страницу партнеров для пересылки. Действует 7 дней:\n' + ppLink(req));
   const cmd = /^\/(approve|reject)\s+([A-Za-z0-9]{6,12})$/.exec(text);
   if (cmd && isOwner) { const ch = await sget(`crm/aplc/${cmd[2]}`); const x = ch && await sget(aplKey(ch)); if (!x) return aplSay(chat, 'Запрос не найден');
-    if (cmd[1] === 'approve') { await sput(aplKey(x.chat), { ...x, status: 'open', done: nowIso() }); await aplSay(x.chat, APL_OPEN_TEXT, ppLink(req)); return aplSay(chat, 'Доступ открыт: ' + String(x.a.about || '').slice(0, 60)); }
+    if (cmd[1] === 'approve') { await sput(aplKey(x.chat), { ...x, status: 'open', done: nowIso() }); if (x.a.email) { await aplMail(req, x); await aplSay(x.chat, aplSent(x.a.email)); } return aplSay(chat, 'Доступ открыт'); }
     await sput(aplKey(x.chat), { ...x, status: 'rejected', done: nowIso() }); await aplSay(x.chat, 'Сейчас страница для партнеров Orbiq закрыта для вашего профиля.'); return aplSay(chat, 'Отклонено'); }
   if (/^\/start\b/.test(text)) {
-    if (d && d.status === 'open') return aplSay(chat, APL_OPEN_TEXT, ppLink(req));
-    if (d && d.status === 'review') return aplSay(chat, 'Запрос у основателя Orbiq. Ответ придет сюда.');
+    if (d && d.status === 'open' && d.a && d.a.email) { if (!(await rateLimit('apl-mail:' + chat, 3, 1440))) return aplSay(chat, 'Письмо уже отправлено. Повтор завтра.'); await aplMail(req, d); return aplSay(chat, aplSent(d.a.email)); }
+    if (d && d.status === 'rejected') return aplSay(chat, 'Сейчас страница для партнеров Orbiq закрыта для вашего профиля.');
     if (!(await rateLimit('apl-start:' + chat, 5, 1440))) return;
-    d = { chat, code: rid(8), step: 'about', a: { tg: String((m.from && m.from.username) || '').slice(0, 32) }, status: 'draft', at: nowIso() };
+    d = { chat, code: (d && d.code) || rid(8), step: 'about', a: { tg: String((m.from && m.from.username) || '').slice(0, 32) }, status: 'draft', at: nowIso() };
     await sput(k, d); await setAdd('crm/apl/list', String(chat)); await sput(`crm/aplc/${d.code}`, String(chat));
-    return aplSay(chat, `Orbiq — сеть консультантов для клиентов с капиталом от $5 млн. Страница для партнеров открыта по приглашению.\n\n${APL_Q1}`);
+    return aplSay(chat, `Orbiq — сеть консультантов для клиентов с капиталом от $5 млн. Страница для партнеров открыта по приглашению: ссылка приходит на почту.\n\n1/2. ${APL_Q1}`);
   }
-  if (!d || d.status !== 'draft') return aplSay(chat, d && d.status === 'open' ? 'Ссылка на страницу партнеров: /start' : 'Бот Orbiq. Доступ к странице партнеров: /start');
+  if (d && d.status === 'open' && EMAIL_RE.test(text.toLowerCase())) { const e = text.toLowerCase().slice(0, 120); if (!(await rateLimit('apl-mail:' + chat, 3, 1440))) return aplSay(chat, 'Слишком много писем за сутки. Повтор завтра.'); const x = { ...d, a: { ...d.a, email: e } }; await sput(k, x); await aplMail(req, x); return aplSay(chat, aplSent(e)); }
+  if (!d || d.status !== 'draft') return aplSay(chat, 'Бот Orbiq. Доступ к странице для партнеров: /start');
   if (!text || text.startsWith('/')) return aplSay(chat, 'Ответ нужен текстом. ' + (d.step === 'about' ? APL_Q1 : APL_Q2));
-  if (d.step === 'about') { await sput(k, { ...d, a: { ...d.a, about: text.slice(0, 2000) }, step: 'contacts' }); return aplSay(chat, APL_Q2); }
-  const n = numOf(text); if (!Number.isFinite(n)) return aplSay(chat, 'Нужно число. ' + APL_Q2);
-  const x = { ...d, a: { ...d.a, contacts: n }, step: null, done: nowIso(), status: n >= 1 ? 'open' : 'review' };
-  await sput(k, x);
-  if (x.status === 'open') { await aplOwner(aplCard(x) + '\n\nСсылка на страницу выдана.'); return aplSay(chat, APL_OPEN_TEXT, ppLink(req)); }
-  await aplOwner(aplCard(x) + `\n\nОткрыть страницу: /approve ${x.code}\nОтказать: /reject ${x.code}`);
-  return aplSay(chat, 'Страница для партнеров открыта консультантам с клиентами от $5 млн. Запрос передан основателю Orbiq, ответ придет сюда.');
+  if (d.step === 'about') { await sput(k, { ...d, a: { ...d.a, about: text.slice(0, 2000) }, step: 'email' }); return aplSay(chat, '2/2. ' + APL_Q2); }
+  const e = text.toLowerCase(); if (!EMAIL_RE.test(e) || e.length > 120) return aplSay(chat, 'Адрес почты с ошибкой. Пример: name@company.com');
+  const x = { ...d, a: { ...d.a, email: e }, step: null, done: nowIso(), status: 'open' }; await sput(k, x);
+  await aplMail(req, x); await aplOwner(aplCard(x) + '\n\nСсылка на страницу отправлена на почту.');
+  return aplSay(chat, aplSent(e));
 }
-get('pp/open', async (req, res) => { // ссылка из бота: ставит доступ к странице партнеров на 60 дней
+get('pp/open', async (req, res) => { // ссылка из письма: доступ к странице партнеров на 60 дней и имя с почтой для регистрации
   const t = unsign(query(req).get('t') || ''); const lang = t && t.l === 'en' ? '' : '/ru';
   if (!t || t.k !== 'ppi') { res.statusCode = 302; res.setHeader('Location', `${lang || '/ru'}/#partners`); return res.end(); }
   setCookie(res, 'opp', sign({ k: 'ppc', exp: Date.now() + PP_COOKIE * 1000 }), PP_COOKIE);
-  const prev = res.getHeader('Set-Cookie') || []; res.setHeader('Set-Cookie', [].concat(prev, `opp_ok=1; Path=/; Secure; SameSite=Lax; Max-Age=${PP_COOKIE}`));
-  res.statusCode = 302; res.setHeader('Cache-Control', 'no-store'); res.setHeader('Location', `${lang}/partners/`); res.end();
+  const ck = [].concat(res.getHeader('Set-Cookie') || [], `opp_ok=1; Path=/; Secure; SameSite=Lax; Max-Age=${PP_COOKIE}`);
+  if (t.e) ck.push(`opp_pre=${encodeURIComponent(sign({ k: 'ppp', n: String(t.n || '').slice(0, 30), e: String(t.e).slice(0, 120), exp: Date.now() + PP_COOKIE * 1000 }))}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${PP_COOKIE}`);
+  res.setHeader('Set-Cookie', ck); res.statusCode = 302; res.setHeader('Cache-Control', 'no-store'); res.setHeader('Location', `${lang}/partners/`); res.end();
+});
+get('pp/pre', async (req, res) => { // имя и почта из письма-приглашения для формы регистрации
+  const m = String(req.headers.cookie || '').match(/(?:^|;\s*)opp_pre=([^;]+)/); const t = m && unsign(decodeURIComponent(m[1]));
+  send(res, 200, t && t.k === 'ppp' ? { name: t.n || '', email: t.e || '' } : {});
 });
 get('apl/list', async (req, res) => { // Founder: запросы доступа из бота
   await need(req, 'owner.admin'); const ids = await setGet('crm/apl/list'); const out = [];
-  for (const c of ids.slice(-300)) { const d = await sget(aplKey(c)); if (d && d.a) out.push({ code: d.code, status: d.status, a: { tg: d.a.tg || '', about: d.a.about || '', contacts: d.a.contacts ?? null }, at: d.at, done: d.done || null }); }
+  for (const c of ids.slice(-300)) { const d = await sget(aplKey(c)); if (d && d.a) out.push({ code: d.code, status: d.status, a: { tg: d.a.tg || '', about: d.a.about || '', email: d.a.email || '', contacts: d.a.contacts ?? null }, at: d.at, done: d.done || null }); }
   out.sort((x, y) => String(y.done || y.at).localeCompare(String(x.done || x.at))); send(res, 200, { items: out });
 });
 post('apl/decide', async (req, res) => {
   await need(req, 'owner.admin'); const b = await body(req); const ch = /^[A-Za-z0-9]{6,12}$/.test(String(b.code || '')) && await sget(`crm/aplc/${b.code}`); const x = ch && await sget(aplKey(ch)); if (!x) return send(res, 404, { error: 'Запрос не найден' });
-  if (b.ok) { await sput(aplKey(x.chat), { ...x, status: 'open', done: nowIso() }); await aplSay(x.chat, APL_OPEN_TEXT, ppLink(req)); return send(res, 200, { ok: true }); }
+  if (b.ok) { await sput(aplKey(x.chat), { ...x, status: 'open', done: nowIso() }); if (x.a.email) { await aplMail(req, x); await aplSay(x.chat, aplSent(x.a.email)); } return send(res, 200, { ok: true }); }
   await sput(aplKey(x.chat), { ...x, status: 'rejected', done: nowIso() }); await aplSay(x.chat, 'Сейчас страница для партнеров Orbiq закрыта для вашего профиля.'); send(res, 200, { ok: true });
 });
 get('pp/link', async (req, res) => { await need(req, 'owner.admin'); send(res, 200, { link: ppLink(req, query(req).get('l') || 'ru') }); });

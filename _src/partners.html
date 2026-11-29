@@ -832,7 +832,7 @@ function renderCli(){
  var c=S.clients[S.cur];if(!c){S.view='cab';render();return}
  $('asT').textContent='Так доступ видит клиент: '+c.name;
  $('kH').textContent=c.name+' · закрытый доступ в Orbiq';
- $('kP').textContent='Личный консьерж: '+S.name+'. Первые 3 месяца в подарок, дальше $10 000 в год. Любая задача одним сообщением, AI-помощник передаст ее сразу.';
+ $('kP').textContent='Консультант: '+S.name+'. Первые 3 месяца в подарок, дальше $10 000 в год. Любая задача одним сообщением, AI-помощник передаст ее сразу.';
  if(!log.length)log=[{b:1,t:'Здравствуйте, '+c.name+'. Задачу можно написать или сказать голосом. Orbiq подключит нужного эксперта.'}];
  $('chat').innerHTML=log.map(function(m){return '<div class="msg '+(m.b?'b':'u')+'">'+esc(m.t)+'</div>'}).join('');
  setTimeout(function(){var x=$('chat').lastElementChild;if(x&&log.length>1)x.scrollIntoView({block:'center',behavior:'smooth'})},50);

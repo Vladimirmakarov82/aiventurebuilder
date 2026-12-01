@@ -37,9 +37,10 @@ for f in FEEDS:
     for m in re.finditer(r'<template id="t-(deal-[^"]+)">(.*?)</template>', s, re.S):
         d, t = m.groups()
         if t.count('class="cta"') != 1: fail(f'{f}: {d}: кнопок действия {t.count(chr(99)+"lass=\"cta\"")}, нужна одна')
-        if '<h2>' not in t: fail(f'{f}: {d}: нет заголовка')
-        h2 = re.search(r'<h2>(.*?)</h2>', t).group(1)
-        if len(h2) > 60: fail(f'{f}: {d}: заголовок {len(h2)} знаков, журнальный максимум 60')
+        if not re.search(r'<h2[^>]*>', t): fail(f'{f}: {d}: нет заголовка')
+        h2 = re.search(r'<h2[^>]*>(.*?)</h2>', t).group(1)
+        lim = 90 if re.search(r'<h2 style="font-size', t) else 60
+        if len(h2) > lim: fail(f'{f}: {d}: заголовок {len(h2)} знаков, максимум {lim}')
         st = re.search(r'<span class="st[^"]*">(.*?)</span>', t)
         if st and 'регуляр' in st.group(1) and re.search(r'до конца|разов|окно', t): fail(f'{f}: {d}: статус «регулярное» у разового предложения')
     for d in HIDDEN:

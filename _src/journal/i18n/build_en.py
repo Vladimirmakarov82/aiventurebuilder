@@ -100,7 +100,7 @@ def links(s):
     s = re.sub(r'/img/journal/(deal-(?:usdt-recovery|btc-unwind|preipo-discord|defi-credit|developer-discount)(?:-bg)?\.webp)(?:\?v=\d+)?', r'/img/journal/en/\1?v=1', s)
     return s
 
-SKIP = ('/admin/', 'editorial-report')
+SKIP = ('/admin/', 'editorial-report', '/journal/journal/')
 files = [f for f in glob.glob(ROOT + 'journal/**/*.html', recursive=True) if not any(x in f for x in SKIP)]
 left = {}
 def url_of(rel):

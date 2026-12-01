@@ -3,6 +3,16 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/en/journal/journal/:path*",
+      "destination": "/en/journal/",
+      "permanent": true
+    },
+    {
+      "source": "/journal/journal/:path*",
+      "destination": "/journal/",
+      "permanent": true
+    },
+    {
       "source": "/journal-c0f4ba",
       "destination": "/journal/",
       "permanent": true

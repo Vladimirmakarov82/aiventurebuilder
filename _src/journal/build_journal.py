@@ -7,6 +7,11 @@ import json, html, os, re, urllib.parse
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.environ.get('JOURNAL_SITE') or os.path.join(ROOT, '..', 'site')
 SLUG = 'journal'
+_live = os.path.join(SITE, SLUG, 'index.html')
+if os.path.exists(_live) and 'window.OJ_IDX' in open(_live).read():
+    # с 21.11.2026 /journal/ — живой журнал; старый шаблон его не перезаписывает. Выпуск публикует add_issue.py
+    print('journal: live /journal/ found, skip old template (use add_issue.py)')
+    raise SystemExit(0)
 TG = 'https://t.me/vladimir82makarov?text='
 
 items = json.load(open(os.path.join(ROOT, 'items.json')))

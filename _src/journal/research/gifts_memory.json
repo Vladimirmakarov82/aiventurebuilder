@@ -1,0 +1,353 @@
+{
+  "title": "Подарки, которые помнят годами: что говорит наука о впечатлениях и вещах",
+  "blocks": [
+    {
+      "name": "Впечатления и вещи: с чего началось",
+      "items": [
+        {
+          "claim_ru": "После мысли о покупке-впечатлении людям становится лучше, чем после мысли о покупке-вещи",
+          "quote": "participants experienced more positive feelings after pondering an experiential purchase",
+          "quote_ru": "участники испытывали больше приятных чувств, когда вспоминали покупку-впечатление",
+          "source": "To Do or to Have? That Is the Question, Journal of Personality and Social Psychology 85(6)",
+          "authors": "Leaf Van Boven, Thomas Gilovich",
+          "year": 2003,
+          "date": "2003-12",
+          "url": "https://cdn.vanderbilt.edu/vu-wp0/wp-content/uploads/sites/59/2011/05/06143905/to-do-or-to-have.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Впечатление со временем вспоминается лучше, чем было: память его приукрашивает",
+          "quote": "experiences make people happier because they are more open to positive reinterpretations",
+          "quote_ru": "впечатления делают людей счастливее, потому что их легче переосмыслить в лучшую сторону",
+          "source": "To Do or to Have? That Is the Question, Journal of Personality and Social Psychology 85(6)",
+          "authors": "Leaf Van Boven, Thomas Gilovich",
+          "year": 2003,
+          "date": "2003-12",
+          "url": "https://cdn.vanderbilt.edu/vu-wp0/wp-content/uploads/sites/59/2011/05/06143905/to-do-or-to-have.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Впечатления сильнее работают на отношения между людьми",
+          "quote": "contribute more to successful social relationships",
+          "quote_ru": "сильнее способствуют удачным отношениям с людьми",
+          "source": "To Do or to Have? That Is the Question, Journal of Personality and Social Psychology 85(6)",
+          "authors": "Leaf Van Boven, Thomas Gilovich",
+          "year": 2003,
+          "date": "2003-12",
+          "url": "https://cdn.vanderbilt.edu/vu-wp0/wp-content/uploads/sites/59/2011/05/06143905/to-do-or-to-have.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Поправка 2023 года: вещь и впечатление не противники, лучшая покупка сочетает оба качества",
+          "quote": "there is no inherent trade-off between experiential and material qualities",
+          "quote_ru": "между качествами впечатления и вещи нет неизбежного выбора одного за счет другого",
+          "source": "What makes people happy? Decoupling the experiential-material continuum, Journal of Consumer Psychology 33",
+          "authors": "Evan Weingarten, Kristen Duke, Wendy Liu, Rebecca W. Hamilton, On Amir и др.",
+          "year": 2023,
+          "date": "2023-01",
+          "url": "https://people.bu.edu/monic/happy.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Покупка может быть сильной и как вещь, и как переживание одновременно",
+          "quote": "consumers can enjoy consumption that is high on both",
+          "quote_ru": "люди могут получать удовольствие от покупки, сильной в обоих отношениях",
+          "source": "What makes people happy? Decoupling the experiential-material continuum, Journal of Consumer Psychology 33",
+          "authors": "Evan Weingarten, Kristen Duke, Wendy Liu, Rebecca W. Hamilton, On Amir и др.",
+          "year": 2023,
+          "date": "2023-01",
+          "url": "https://people.bu.edu/monic/happy.pdf",
+          "type": "study"
+        }
+      ]
+    },
+    {
+      "name": "Подарок-впечатление сближает: исследование Чан и Моджилнер",
+      "items": [
+        {
+          "claim_ru": "Подарок-впечатление сильнее укрепляет отношения с тем, кто подарил",
+          "quote": "experiential gifts are more effective than material gifts at improving relationships from the recipient's perspective.",
+          "quote_ru": "с точки зрения получателя подарки-впечатления лучше улучшают отношения, чем подарки-вещи.",
+          "source": "University of Toronto News о статье в Journal of Consumer Research",
+          "authors": "Cindy Chan, Cassie Mogilner",
+          "year": 2016,
+          "date": "2016-12",
+          "url": "https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Получатель впечатления чувствует себя ближе к дарителю",
+          "quote": "feel more connected to the gift-giver as a result of it, compared to receiving a material gift",
+          "quote_ru": "чувствуют себя ближе к дарителю, чем после подарка-вещи",
+          "source": "Knowledge at Wharton, The Science of Gifting (слова Кэсси Моджилнер)",
+          "authors": "Cindy Chan, Cassie Mogilner",
+          "year": 2015,
+          "date": "2015-12",
+          "url": "https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Эффект работает, даже если даритель не участвует во впечатлении",
+          "quote": "regardless of whether they share in that experience with the gift-giver",
+          "quote_ru": "независимо от того, разделяют ли они это впечатление с дарителем",
+          "source": "Knowledge at Wharton, The Science of Gifting (слова Кэсси Моджилнер)",
+          "authors": "Cindy Chan, Cassie Mogilner",
+          "year": 2015,
+          "date": "2015-12",
+          "url": "https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Причина эффекта — эмоция в момент, когда подарок проживают",
+          "quote": "the thing that seems to be driving the effect is the emotion that gets evoked when you're consuming the gift",
+          "quote_ru": "эффект, судя по всему, создает эмоция, которая возникает, когда человек пользуется подарком",
+          "source": "Knowledge at Wharton, The Science of Gifting (слова Кэсси Моджилнер)",
+          "authors": "Cindy Chan, Cassie Mogilner",
+          "year": 2015,
+          "date": "2015-12",
+          "url": "https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Нравятся оба вида подарков одинаково, разница видна в отношениях",
+          "quote": "People like material gifts just as well as experiential gifts.",
+          "quote_ru": "Подарки-вещи нравятся людям так же, как подарки-впечатления.",
+          "source": "Knowledge at Wharton, The Science of Gifting (слова Кэсси Моджилнер)",
+          "authors": "Cindy Chan, Cassie Mogilner",
+          "year": 2015,
+          "date": "2015-12",
+          "url": "https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "name": "Ожидание и рассказ: впечатление живет до и после",
+      "items": [
+        {
+          "claim_ru": "Ждать впечатление приятнее, чем ждать вещь",
+          "quote": "Consumers derive value from anticipation, and that value tends to be greater for experiential than for material purchases.",
+          "quote_ru": "Люди получают ценность от ожидания, и для впечатлений она обычно больше, чем для вещей.",
+          "source": "Waiting for Merlot: Anticipatory Consumption of Experiential and Material Purchases, Psychological Science 25(10)",
+          "authors": "Amit Kumar, Matthew A. Killingsworth, Thomas Gilovich",
+          "year": 2014,
+          "date": "2014-10",
+          "url": "https://sites.broadviewpress.com/source/wp-content/uploads/sites/115/2020/05/KumarEtAl_Waiting-for-Merlot.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Ожидание впечатления дает больше удовольствия и волнения",
+          "quote": "waiting for an experience tends to be more pleasurable and exciting than waiting to receive a material good",
+          "quote_ru": "ожидание впечатления обычно приятнее и волнительнее, чем ожидание вещи",
+          "source": "Waiting for Merlot: Anticipatory Consumption of Experiential and Material Purchases, Psychological Science 25(10)",
+          "authors": "Amit Kumar, Matthew A. Killingsworth, Thomas Gilovich",
+          "year": 2014,
+          "date": "2014-10",
+          "url": "https://sites.broadviewpress.com/source/wp-content/uploads/sites/115/2020/05/KumarEtAl_Waiting-for-Merlot.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Впечатление продолжает жить в памяти и историях",
+          "quote": "Experiences live on in our memories and in the stories we tell",
+          "quote_ru": "Впечатления продолжают жить в нашей памяти и в историях, которые мы рассказываем",
+          "source": "Cornell Chronicle, To feel happier, talk about experiences, not things (слова Амита Кумара; доклад на SPSP 2013)",
+          "authors": "Amit Kumar, Thomas Gilovich",
+          "year": 2013,
+          "date": "2013-01",
+          "url": "https://news.cornell.edu/stories/2013/01/feel-happier-talk-about-experiences-not-things",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Рассказ о впечатлении помогает пережить его снова",
+          "quote": "Talking about an experience facilitates the reliving of it, encourages embellishment",
+          "quote_ru": "Рассказ о впечатлении помогает пережить его заново и подталкивает приукрасить",
+          "source": "Cornell Chronicle, To feel happier, talk about experiences, not things",
+          "authors": "Amit Kumar, Thomas Gilovich",
+          "year": 2013,
+          "date": "2013-01",
+          "url": "https://news.cornell.edu/stories/2013/01/feel-happier-talk-about-experiences-not-things",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "name": "Где ошибаются дарители",
+      "items": [
+        {
+          "claim_ru": "Даритель думает о моменте вручения",
+          "quote": "givers primarily focus on the ‘moment of exchange’",
+          "quote_ru": "дарители в первую очередь думают о «моменте вручения»",
+          "source": "Why Certain Gifts Are Great to Give But Not to Get, Current Directions in Psychological Science",
+          "authors": "Jeff Galak, Julian Givi, Elanor F. Williams",
+          "year": 2016,
+          "date": "2016-12",
+          "url": "https://static1.squarespace.com/static/50a5e160e4b0e80bad9bfe3d/t/5761a5b1cf80a1289cc58ad9/1466017202681/CDPS_GiftGiving+Round+2+FINAL.pdf",
+          "type": "review"
+        },
+        {
+          "claim_ru": "Получатель думает, чем подарок будет ему полезен потом",
+          "quote": "recipients primarily focus on how valuable a gift will be once owned",
+          "quote_ru": "получатели в первую очередь думают, насколько ценным подарок будет, когда станет их собственностью",
+          "source": "Why Certain Gifts Are Great to Give But Not to Get, Current Directions in Psychological Science",
+          "authors": "Jeff Galak, Julian Givi, Elanor F. Williams",
+          "year": 2016,
+          "date": "2016-12",
+          "url": "https://static1.squarespace.com/static/50a5e160e4b0e80bad9bfe3d/t/5761a5b1cf80a1289cc58ad9/1466017202681/CDPS_GiftGiving+Round+2+FINAL.pdf",
+          "type": "review"
+        },
+        {
+          "claim_ru": "Цена подарка важна дарителю больше, чем получателю",
+          "quote": "Givers think that more expensive gifts seem more thoughtful; recipients do not",
+          "quote_ru": "Дарители думают, что дорогой подарок выглядит более продуманным; получатели так не думают",
+          "source": "Why Certain Gifts Are Great to Give But Not to Get, Current Directions in Psychological Science",
+          "authors": "Jeff Galak, Julian Givi, Elanor F. Williams",
+          "year": 2016,
+          "date": "2016-12",
+          "url": "https://static1.squarespace.com/static/50a5e160e4b0e80bad9bfe3d/t/5761a5b1cf80a1289cc58ad9/1466017202681/CDPS_GiftGiving+Round+2+FINAL.pdf",
+          "type": "review"
+        },
+        {
+          "claim_ru": "Исследование Стэнфорда: дорогой подарок почти не добавляет благодарности",
+          "quote": "receivers don't appreciate expensive gifts that much more",
+          "quote_ru": "получатели ценят дорогие подарки ненамного больше",
+          "source": "Stanford GSB Insights о статье Money can't buy love: Asymmetric beliefs about the link between gift price and feelings of appreciation",
+          "authors": "Francis J. Flynn, Gabrielle S. Adams",
+          "year": 2008,
+          "date": "2008-12",
+          "url": "https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Подарок, о котором попросили, ценят выше",
+          "quote": "gift recipients are more appreciative of gifts they request, because they think such gifts are more thoughtful",
+          "quote_ru": "получатели больше ценят подарки, о которых сами просили: такие подарки кажутся им более продуманными",
+          "source": "Why Certain Gifts Are Great to Give But Not to Get, Current Directions in Psychological Science",
+          "authors": "Jeff Galak, Julian Givi, Elanor F. Williams",
+          "year": 2016,
+          "date": "2016-12",
+          "url": "https://static1.squarespace.com/static/50a5e160e4b0e80bad9bfe3d/t/5761a5b1cf80a1289cc58ad9/1466017202681/CDPS_GiftGiving+Round+2+FINAL.pdf",
+          "type": "review"
+        }
+      ]
+    },
+    {
+      "name": "Память в вещи: сентиментальный подарок и видимая мысль",
+      "items": [
+        {
+          "claim_ru": "Больше всего получатели хотят подарок с сентиментальной ценностью",
+          "quote": "what recipients truly desire are sentimentally valuable gifts.",
+          "quote_ru": "на самом деле получатели хотят подарков с сентиментальной ценностью.",
+          "source": "ScienceDaily о статье в Journal of Consumer Psychology: Sentimental value and gift giving",
+          "authors": "Julian Givi, Jeff Galak",
+          "year": 2017,
+          "date": "2017-07",
+          "url": "https://sciencedaily.com/releases/2017/07/170725100701.htm",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Дарители выбирают безопасный подарок по вкусу и упускают сентиментальный",
+          "quote": "Rather than risking a strikeout, they go for the sure thing.",
+          "quote_ru": "Чтобы не промахнуться, они выбирают беспроигрышный вариант.",
+          "source": "ScienceDaily (слова Джулиана Гиви)",
+          "authors": "Julian Givi, Jeff Galak",
+          "year": 2017,
+          "date": "2017-07",
+          "url": "https://sciencedaily.com/releases/2017/07/170725100701.htm",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Пример сентиментального подарка из исследования",
+          "quote": "a photo of the couple with carved initials in the frame",
+          "quote_ru": "фотография пары в рамке с вырезанными инициалами",
+          "source": "ScienceDaily",
+          "authors": "Julian Givi, Jeff Galak",
+          "year": 2017,
+          "date": "2017-07",
+          "url": "https://sciencedaily.com/releases/2017/07/170725100701.htm",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Сколько сил вложил даритель, получатель обычно не видит",
+          "quote": "To the recipients, the givers' thoughtfulness was invisible.",
+          "quote_ru": "Для получателей продуманность подарка оставалась невидимой.",
+          "source": "Chicago Booth Review о работе Exaggerated, mispredicted, and misplaced: When it's the thought that counts in gift exchanges",
+          "authors": "Yan Zhang, Nicholas Epley",
+          "year": 2012,
+          "date": "2013-08",
+          "url": "https://www.chicagobooth.edu/review/2013/august/2012-12-10-gift",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Мысль за подарком надо показать",
+          "quote": "One thing that works is to make the thoughtfulness transparent and obvious.",
+          "quote_ru": "Работает одно: сделать продуманность подарка явной и очевидной.",
+          "source": "Chicago Booth Review",
+          "authors": "Yan Zhang, Nicholas Epley",
+          "year": 2012,
+          "date": "2013-08",
+          "url": "https://www.chicagobooth.edu/review/2013/august/2012-12-10-gift",
+          "type": "press"
+        }
+      ]
+    },
+    {
+      "name": "Что из этого следует для подарка в декабре",
+      "items": [
+        {
+          "claim_ru": "Подарить в декабре впечатление на весну или лето: ожидание само становится частью подарка, и получатель живет им несколько месяцев",
+          "quote": "Consumers derive value from anticipation, and that value tends to be greater for experiential than for material purchases.",
+          "quote_ru": "Люди получают ценность от ожидания, и для впечатлений она обычно больше, чем для вещей.",
+          "source": "Kumar, Killingsworth, Gilovich, Psychological Science, 2014",
+          "date": "2014-10",
+          "url": "https://sites.broadviewpress.com/source/wp-content/uploads/sites/115/2020/05/KumarEtAl_Waiting-for-Merlot.pdf",
+          "type": "conclusion"
+        },
+        {
+          "claim_ru": "Ехать вместе необязательно: впечатление сближает с дарителем, даже если получатель проживает его без него. Детям и родителям можно дарить поездку для двоих",
+          "quote": "regardless of whether they share in that experience with the gift-giver",
+          "quote_ru": "независимо от того, разделяют ли они это впечатление с дарителем",
+          "source": "Chan, Mogilner, Knowledge at Wharton, 2015",
+          "date": "2015-12",
+          "url": "https://knowledge.wharton.upenn.edu/article/the-science-of-gifting-how-to-pick-a-better-present/",
+          "type": "conclusion"
+        },
+        {
+          "claim_ru": "Соединить вещь и впечатление: например, вещь, сделанную мастером при получателе, или украшение с гравировкой даты общей поездки. Тогда подарок силен в обоих смыслах",
+          "quote": "consumers can enjoy consumption that is high on both",
+          "quote_ru": "люди могут получать удовольствие от покупки, сильной в обоих отношениях",
+          "source": "Weingarten и др., Journal of Consumer Psychology, 2023",
+          "date": "2023-01",
+          "url": "https://people.bu.edu/monic/happy.pdf",
+          "type": "conclusion"
+        },
+        {
+          "claim_ru": "Цену не показывать и на нее не рассчитывать: получатель благодарен за смысл, сумма почти ничего не добавляет",
+          "quote": "receivers don't appreciate expensive gifts that much more",
+          "quote_ru": "получатели ценят дорогие подарки ненамного больше",
+          "source": "Flynn, Adams, Stanford GSB, 2008",
+          "date": "2008-12",
+          "url": "https://www.gsb.stanford.edu/insights/research-confirms-its-thought-counts",
+          "type": "conclusion"
+        },
+        {
+          "claim_ru": "Вложить в подарок общую память и показать работу за ним: короткое письмо о том, почему выбран именно этот мастер, место или дата",
+          "quote": "One thing that works is to make the thoughtfulness transparent and obvious.",
+          "quote_ru": "Работает одно: сделать продуманность подарка явной и очевидной.",
+          "source": "Zhang, Epley, Chicago Booth Review, 2013; Givi, Galak, ScienceDaily, 2017",
+          "date": "2013-08",
+          "url": "https://www.chicagobooth.edu/review/2013/august/2012-12-10-gift",
+          "type": "conclusion"
+        },
+        {
+          "claim_ru": "Если человек сам назвал желание, исполнить его: такие подарки ценят выше сюрприза. Сюрприз важнее дарителю, чем получателю",
+          "quote": "gift recipients are more appreciative of gifts they request, because they think such gifts are more thoughtful",
+          "quote_ru": "получатели больше ценят подарки, о которых сами просили: такие подарки кажутся им более продуманными",
+          "source": "Galak, Givi, Williams, Current Directions in Psychological Science, 2016",
+          "date": "2016-12",
+          "url": "https://static1.squarespace.com/static/50a5e160e4b0e80bad9bfe3d/t/5761a5b1cf80a1289cc58ad9/1466017202681/CDPS_GiftGiving+Round+2+FINAL.pdf",
+          "type": "conclusion"
+        }
+      ]
+    }
+  ]
+}

@@ -2,6 +2,3 @@ User-agent: *
 Disallow: /model/
 Disallow: /ru/model/
 Disallow: /en/model/
-Disallow: /special/
-Disallow: /ru/special/
-Disallow: /en/special/

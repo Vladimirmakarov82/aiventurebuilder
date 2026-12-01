@@ -41,6 +41,15 @@ for f in FEEDS:
         h2 = re.search(r'<h2[^>]*>(.*?)</h2>', t).group(1)
         lim = 130 if re.search(r'<h2 style="font-size', t) else 60
         if len(h2) > lim: fail(f'{f}: {d}: заголовок {len(h2)} знаков, максимум {lim}')
+        if re.search(r'<dt>(Статус|Status)</dt>', t): fail(f'{f}: {d}: статус продублирован строкой в фактах, он уже есть плашкой у кнопки')
+        plain = re.sub(r'<[^>]+>', ' ', re.sub(r'<span class="st[^"]*">.*?</span>', '', t))
+        words = re.findall(r'[\wа-яА-Я%€$.,-]+', plain.lower())
+        seen = {}
+        for i in range(len(words) - 5):
+            g = ' '.join(words[i:i+6])
+            if g in seen and i - seen[g] > 6: fail(f'{f}: {d}: повтор фразы «{g}»'); break
+            seen.setdefault(g, i)
+        if len(re.findall(r'актуально|\blive\b', plain, re.I)) > 0: fail(f'{f}: {d}: слово «актуально» в тексте, статус только плашкой')
         st = re.search(r'<span class="st[^"]*">(.*?)</span>', t)
         if st and 'регуляр' in st.group(1) and re.search(r'до конца|разов|окно', t): fail(f'{f}: {d}: статус «регулярное» у разового предложения')
     for d in HIDDEN:

@@ -1,0 +1,309 @@
+{
+ "date": "2026-12-01",
+ "window": "2026-11-28..2026-12-01",
+ "published": [],
+ "apify": "skipped",
+ "candidates": [
+  {
+   "source_url": "https://t.me/distress_24sold/180",
+   "posted_at": "2026-11-28",
+   "price": "AED 1,085,000",
+   "market_price": "AED 1,300,000",
+   "discount": "16.5%",
+   "score": 3,
+   "decision": "reject",
+   "why": "1BR JVC, дисконт ниже 30%, массовый сегмент"
+  },
+  {
+   "source_url": "https://t.me/distress_24sold/181",
+   "posted_at": "2026-11-28",
+   "price": "AED 1,700,000",
+   "market_price": "AED 1,900,000",
+   "discount": "10.5%",
+   "score": 2,
+   "decision": "reject",
+   "why": "2BR DLRC, дисконт ниже 30%"
+  },
+  {
+   "source_url": "https://t.me/distress_24sold/182",
+   "posted_at": "2026-11-30",
+   "price": "AED 620,000",
+   "market_price": "AED 660,000",
+   "discount": "6.1%",
+   "score": 1,
+   "decision": "reject",
+   "why": "студия, дисконт 6%"
+  },
+  {
+   "source_url": "https://t.me/distress_deal/2434",
+   "posted_at": "2026-11-30",
+   "price": "AED 2,499,000",
+   "market_price": "AED 2,599,000",
+   "discount": "3.8%",
+   "score": 2,
+   "decision": "reject",
+   "why": "Aqua Arc RAK, спонсорский пост, дисконт 4%"
+  },
+  {
+   "source_url": "https://telegra.ph/Pereustupka-ZHK-Kvartal-Domashnij-Samolet-novyh-2-11-29",
+   "posted_at": "2026-11-28",
+   "price": "8 970 000 RUB (277 709/м2)",
+   "market_price": "~280-320 тыс RUB/м2 по району",
+   "discount": "~0%",
+   "score": 1,
+   "decision": "reject",
+   "why": "-52.6% посчитан к ошибочной цене застройщика, по м2 это рынок; лот ~$110k"
+  },
+  {
+   "source_url": "https://telegra.ph/Pereustupka-ZHK-Skaj-Garden-FSK-novyh-2-11-30",
+   "posted_at": "2026-11-30",
+   "price": "н/д",
+   "market_price": "н/д",
+   "discount": "26.7% (авто)",
+   "score": 2,
+   "decision": "reject",
+   "why": "автоматический расчет канала, массовый сегмент, ниже 30%"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Palm Central Private Residences 2BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 4.41M",
+   "market_price": "запусковая цена Nakheel ~AED 4-5M",
+   "discount": "0% к рынку (-42.8% к прежнему запросу)",
+   "score": 3,
+   "decision": "reject",
+   "why": "снижение завышенного запроса, к рынку дисконта нет"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (The Residence Burj Khalifa 3BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 20.4M",
+   "market_price": "~AED 12-18M по сделкам",
+   "discount": "нет",
+   "score": 2,
+   "decision": "reject",
+   "why": "прежний запрос AED 34M был завышен, новая цена не ниже рынка"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Palm Central 1BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 2.39M",
+   "market_price": "запусковая цена",
+   "discount": "нет",
+   "score": 2,
+   "decision": "reject",
+   "why": "то же, коррекция запроса"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Palm Jebel Ali 5BR villa)",
+   "posted_at": "2026-11-30",
+   "price": "AED 18.5M",
+   "market_price": "AED 18-22M",
+   "discount": "до 10%",
+   "score": 4,
+   "decision": "reject",
+   "why": "-40% к прежнему запросу, к рынку слабо; нет фото от продавца, листинг агентства"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Emerald Hills 9BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 189M",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 3,
+   "decision": "reject",
+   "why": "снижение запроса, рынок не подтвержден"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Beach Collection 6BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 19M",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 3,
+   "decision": "reject",
+   "why": "-26.9% к запросу, к рынку не подтверждено"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Mira Villas Bentley 5BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 20.7M",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 3,
+   "decision": "reject",
+   "why": "-26% к запросу, ниже порога"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/distress-sales/ (Sobha Seahaven 6BR)",
+   "posted_at": "2026-11-30",
+   "price": "AED 105.33M",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 3,
+   "decision": "reject",
+   "why": "-22% к запросу, ниже порога"
+  },
+  {
+   "source_url": "https://birkinbagstock.com/listing/fairluxo-d4926222-44af-44d1-6506-4050e264e869",
+   "posted_at": "2026-11-30",
+   "price": "$11,467",
+   "market_price": "$30-36k",
+   "discount": "68%",
+   "score": 2,
+   "decision": "reject",
+   "why": "Birkin 25 Rose Sakura у магазина, цена в 3 раза ниже рынка, нет кожи и деталей: признак подделки или ошибки"
+  },
+  {
+   "source_url": "https://birkinbagstock.com/listing/okura-japan-9328506732803",
+   "posted_at": "2026-11-30",
+   "price": "$12,410",
+   "market_price": "~$15-18k реальные сделки",
+   "discount": "15-25%",
+   "score": 4,
+   "decision": "reject",
+   "why": "Birkin 30 Vert Comics Togo у магазина, медиана сайта завышена"
+  },
+  {
+   "source_url": "https://birkinbagstock.com/listing/vintage-qoo-240802223008",
+   "posted_at": "2026-11-30",
+   "price": "$5,628",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 1,
+   "decision": "reject",
+   "why": "Birkin 29 не существует как размер, ошибка классификации"
+  },
+  {
+   "source_url": "https://birkinbagstock.com/deals/today (Constance/Kelly picks 2-6,8)",
+   "posted_at": "2026-11-30",
+   "price": "$7-8k",
+   "market_price": "свой рынок Constance/Kelly",
+   "discount": "нет",
+   "score": 1,
+   "decision": "reject",
+   "why": "сайт сравнил Constance и Kelly с медианой Birkin, дисконт ложный"
+  },
+  {
+   "source_url": "https://birkinbagstock.com/deals/today (Birkin 35 Noir Box)",
+   "posted_at": "2026-11-30",
+   "price": "$6,696",
+   "market_price": "~$10-14k vintage box",
+   "discount": "~40%?",
+   "score": 4,
+   "decision": "reject",
+   "why": "магазин, состояние и год неизвестны, обычный ресейл"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale/125671",
+   "posted_at": "2026-11-30",
+   "price": "88 000 RUB",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 1,
+   "decision": "reject",
+   "why": "Lady Dior, лот дешевле $3000"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale/125677",
+   "posted_at": "2026-11-30",
+   "price": "140 000 RUB",
+   "market_price": "6000 EUR бутик",
+   "discount": "~70% к бутику",
+   "score": 2,
+   "decision": "reject",
+   "why": "Bottega Veneta, дешевле $3000, обычный ресейл"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale/125673",
+   "posted_at": "2026-11-30",
+   "price": "77 000 RUB",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 1,
+   "decision": "reject",
+   "why": "пальто Chanel, дешевле $3000"
+  },
+  {
+   "source_url": "https://www.autowin.com/blogs/news/porsche-carrera-gt-owned-by-michael-schumacher-resurfaces-daily-car-news-2026-11-29",
+   "posted_at": "2026-09-09 (лот объявлен), 2026-11-29 повтор",
+   "price": "эстимейт до $6.5M",
+   "market_price": "аукцион Mecum 16.01.2027",
+   "discount": "нет",
+   "score": 5,
+   "decision": "reject",
+   "why": "редкость есть, но лот объявлен в сентябре, старше 72 часов; аукцион, не дисконт"
+  },
+  {
+   "source_url": "https://t.me/avtobayer/100949",
+   "posted_at": "2026-11-30",
+   "price": "н/д",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 1,
+   "decision": "reject",
+   "why": "Mercedes-AMG GT 53 2019 после ДТП, обычный авто"
+  },
+  {
+   "source_url": "https://t.me/mospodbor/13371",
+   "posted_at": "2026-11-30",
+   "price": "н/д",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 1,
+   "decision": "reject",
+   "why": "скидки автосалона, промо"
+  },
+  {
+   "source_url": "https://www.chrono24.com/patekphilippe/patek-philippe-nautilus--id49308371.htm",
+   "posted_at": "н/д",
+   "price": "$191,125",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 2,
+   "decision": "reject",
+   "why": "дилерский листинг, дата не подтверждена, цена рыночная"
+  },
+  {
+   "source_url": "https://stupiddope.com/2026/11/1973-porsche-911t-coupe-charity-no-reserve-bring-a-trailer/",
+   "posted_at": "2026-11",
+   "price": "аукцион BaT",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 3,
+   "decision": "reject",
+   "why": "BaT без резерва, итог неизвестен, дисконт не доказан, рядом уже есть 911 T 1971"
+  },
+  {
+   "source_url": "https://stupiddope.com/2026/11/1982-porsche-911sc-targa-no-reserve-bring-a-trailer/",
+   "posted_at": "2026-11",
+   "price": "аукцион BaT",
+   "market_price": "н/д",
+   "discount": "н/д",
+   "score": 2,
+   "decision": "reject",
+   "why": "обычный 911 SC"
+  },
+  {
+   "source_url": "https://www.threads.com/@cheweeey/post/DUaDkCpAet-",
+   "posted_at": "2026 ранее",
+   "price": "AED 6200",
+   "market_price": "—",
+   "discount": "—",
+   "score": 0,
+   "decision": "reject",
+   "why": "жалоба на цены, не продажа"
+  },
+  {
+   "source_url": "https://t.me/dubai_tickets/18",
+   "posted_at": "2026-11-28",
+   "price": "—",
+   "market_price": "—",
+   "discount": "—",
+   "score": 0,
+   "decision": "reject",
+   "why": "канал продается, крипто-реклама"
+  }
+ ],
+ "notes": "Порог 8/10 не прошел никто. Reddit отдает 403, tgstat блокирует поиск."
+}

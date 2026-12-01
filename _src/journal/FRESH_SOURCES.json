@@ -1,1 +1,88 @@
-{"telegram":[],"facebook_groups":[],"note":"Каналы и группы добавляет агент свежих находок, см. FRESH.md"}
+{
+ "telegram": [
+  {
+   "channel": "distress_24sold",
+   "topic": "Дубай distress, дисконт к рынку указан",
+   "active": true,
+   "note": "обычно 5-17%"
+  },
+  {
+   "channel": "distress_deal",
+   "topic": "Дубай distress off-plan",
+   "active": true,
+   "note": "много спонсорских постов"
+  },
+  {
+   "channel": "pereustupka_msk",
+   "topic": "переуступки Москва, авто-дисконт к застройщику",
+   "active": true,
+   "note": "процент считается к ошибочной базе, проверять по м2"
+  },
+  {
+   "channel": "luxury_resale",
+   "topic": "ресейл одежды и сумок",
+   "active": true,
+   "note": "лоты в основном дешевле $3000"
+  },
+  {
+   "channel": "torgiruMsk",
+   "topic": "торги по банкротству Москва",
+   "active": true,
+   "note": "подборки без цен в превью"
+  },
+  {
+   "channel": "oskelly",
+   "topic": "маркетплейс ресейла",
+   "active": false,
+   "note": "только промо"
+  },
+  {
+   "channel": "Art_resale",
+   "topic": "техника",
+   "active": false,
+   "note": "мусор"
+  },
+  {
+   "channel": "supercars",
+   "topic": "новости суперкаров EN",
+   "active": false,
+   "note": "нет продаж"
+  },
+  {
+   "channel": "avtobayer",
+   "topic": "частные авто",
+   "active": false,
+   "note": "масс-маркет"
+  },
+  {
+   "channel": "mospodbor",
+   "topic": "автосалон",
+   "active": false,
+   "note": "промо салона"
+  },
+  {
+   "channel": "bezel",
+   "topic": "часы",
+   "active": true,
+   "note": "последний пост 25.11, проверить"
+  },
+  {
+   "channel": "dubai_tickets",
+   "topic": "билеты Дубай",
+   "active": false,
+   "note": "юзернейм продается, спам"
+  }
+ ],
+ "facebook_groups": [],
+ "web": [
+  {
+   "url": "https://www.luxurypricedrops.com/dubai/distress-sales/",
+   "note": "снижения запросов Bayut 3 раза в день; дисконт к прежнему запросу, не к рынку"
+  },
+  {
+   "url": "https://birkinbagstock.com/deals/today",
+   "note": "ежедневные Hermes пики; медиана смешивает Constance/Kelly с Birkin, проверять вручную"
+  }
+ ],
+ "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"
+}

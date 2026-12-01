@@ -306,7 +306,7 @@ R['discovery'] = async (req, res) => {
   const s = await me(req); if (!s) return send(res, 401, { error: 'login' });
   const b = await body(req); if (b.website) return send(res, 200, { ok: true });
   const f = (k, n) => String(b[k] || '').trim().slice(0, n);
-  const rec = { id: Date.now() + '-' + rid(5), uid: s.u, title: f('title', 160), desc: f('desc', 1500), why: f('why', 1000), link: f('link', 500), note: f('note', 1000), credit: !!b.credit, status: 'new', at: new Date().toISOString() };
+  const rec = { id: Date.now() + '-' + rid(5), uid: s.u, title: f('title', 160), desc: f('desc', 1500), why: f('why', 1000), link: (/^https?:\/\//i.test(f('link', 500)) ? f('link', 500) : ''), note: f('note', 1000), credit: !!b.credit, status: 'new', at: new Date().toISOString() };
   if (!rec.title || !rec.desc) return send(res, 400, { error: 'Заполните название и описание' });
   try { if (!(await rateLimit('rec:' + s.u, 5, 1440))) return send(res, 429, { error: 'Не больше пяти рекомендаций в сутки' }); }
   catch (e) { if (e instanceof NoStore) return send(res, 503, { error: 'Хранилище не подключено' }); throw e; }
@@ -321,7 +321,7 @@ R['tip/create'] = async (req, res) => {
   const u = await loadUser(s.u); if (!u || u.blocked) return send(res, 403, { error: 'member' });
   const f = (k, n) => String(b[k] || '').trim().slice(0, n);
   if (!TIP_CATS.includes(b.cat)) return send(res, 400, { error: 'Выберите тип рекомендации' });
-  const tip = { id: Date.now() + '-' + rid(5), kind: 'tip', uid: s.u, cat: b.cat, title: f('title', 140), city: f('city', 80), why: f('why', 1200), link: f('link', 500), price: f('price', 80), until: f('until', 20), credit: !!b.credit, author: b.credit ? [u.first, u.last].filter(Boolean).join(' ') : '', status: 'new', at: new Date().toISOString() };
+  const tip = { id: Date.now() + '-' + rid(5), kind: 'tip', uid: s.u, cat: b.cat, title: f('title', 140), city: f('city', 80), why: f('why', 1200), link: (/^https?:\/\//i.test(f('link', 500)) ? f('link', 500) : ''), price: f('price', 80), until: f('until', 20), credit: !!b.credit, author: b.credit ? [u.first, u.last].filter(Boolean).join(' ') : '', status: 'new', at: new Date().toISOString() };
   if (!tip.title || !tip.why) return send(res, 400, { error: 'Заполните название и почему это стоит своих денег' });
   if (!(await rateLimit('tip:' + s.u, 5, 1440))) return send(res, 429, { error: 'Не больше пяти рекомендаций в сутки' });
   await sput(`rec/${tip.id}.json`, tip); await logEvent('tip_created', '', tip.cat); send(res, 200, { ok: true });
@@ -340,6 +340,8 @@ R['og'] = async (req, res) => { // обложка для мессенджеро�
 // ----- админ -----
 R['admin/login'] = async (req, res) => {
   const b = await body(req); const k = String(b.key || '');
+  const aip = (req.headers['x-forwarded-for'] || '').split(',')[0].trim() || 'na';
+  if (!(await rateLimit('admlogin:' + aip, 10, 60).catch(() => true))) return send(res, 429, { error: 'Слишком много попыток, попробуйте через час' });
   const good = ENV.ADMIN_KEY || ''; if (!good || k.length !== good.length || !crypto.timingSafeEqual(Buffer.from(k), Buffer.from(good))) { await new Promise(r => setTimeout(r, 800)); return send(res, 403, { error: 'Неверный ключ' }); }
   setCookie(res, 'oja', sign({ adm: 1, exp: Date.now() + 7 * 864e5 }), 7 * 86400); send(res, 200, { ok: true });
 };

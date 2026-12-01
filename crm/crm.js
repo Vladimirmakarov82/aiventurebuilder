@@ -745,7 +745,7 @@ function ringSVG(cells,selSec,anim){
     s.q.forEach(function(q,j){var k=s.id+'.'+q[0],c=cells[k];var r1=44+j*17.5,r2=r1+15.2;var kind=c&&c.kind;
       var fill=kind==='fact'?s.hex:kind==='hypothesis'?'url(#h-'+s.id+')':null;
       var ce=fill?' style="--d:'+(d++)+'"':'';
-      g+='<path class="cell'+(fill?(anim?' in':''):(kind==='na'?' na':' e'))+'" d="'+arc(r1,r2,a1,a2)+'"'+(fill?' fill="'+fill+'"':'')+ce+'><title>'+E(q[1])+(c&&c.v?' — '+c.v:'')+'</title></path>'});
+      g+='<path class="cell'+(fill?(anim?' in':''):(kind==='na'?' na':' e'))+'" d="'+arc(r1,r2,a1,a2)+'"'+(fill?' fill="'+fill+'"':'')+ce+'><title>'+E(q[1])+(c&&c.v?' — '+E(c.v):'')+'</title></path>'});
     var lp=pol(103.5,(a1+a2)/2);
     g+='</g>';
   });

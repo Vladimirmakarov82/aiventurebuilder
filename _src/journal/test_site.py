@@ -105,8 +105,11 @@ def run_browser():
                 n = pg.evaluate("document.querySelectorAll('#ovin .cta').length")
                 if n != 1: fail(f'{tag}: на странице сделки кнопок действия {n}')
                 if who == 'client':
-                    posts.clear(); pg.click('#ovin .cta'); pg.wait_for_timeout(600)
-                    if not posts: fail(f'{tag}: кнопка на странице сделки не отправила запрос партнеру')
+                    posts.clear(); pg.click('#ovin .cta'); pg.wait_for_timeout(800)
+                    dlg = pg.evaluate("!!document.querySelector('dialog[open],[role=dialog]:not([hidden]),[aria-modal=true]')")
+                    if len(posts) > 1: fail(f'{tag}: одно нажатие отправило партнеру {len(posts)} запроса')
+                    if not posts and not dlg: fail(f'{tag}: кнопка на странице сделки ничего не сделала')
+                    if 'oj-want' in pg.content(): fail(f'{tag}: дублирующий обработчик oj-want')
                 ctx.close()
             ctx = b.new_context(); pg = ctx.new_page(); pg.route('**/api/**', lambda r, q: r.fulfill(status=401, body='{}'))
             pg.goto(base + '/journal/index.html'); pg.wait_for_timeout(1500)

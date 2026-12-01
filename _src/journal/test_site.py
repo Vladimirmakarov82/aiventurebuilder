@@ -98,6 +98,10 @@ def run_browser():
                 tag = f'{who}/{lang}'
                 if errs: fail(f'{tag}: ошибки JS {errs[:2]}')
                 if pg.evaluate("document.querySelectorAll('.pz-a button').length"): fail(f'{tag}: под карточками есть кнопки')
+                vis = pg.evaluate("document.body.innerText")
+                import re as _re
+                if who == 'client' and _re.search(r'подборк|Персональный выпуск|Подходит вам|Ваши разделы|your selection|Personal issue|for you first', vis, _re.I):
+                    fail(f'{tag}: клиенту видна надпись про персональную подборку')
                 first = pg.evaluate("(document.querySelector('.pz-w,a.sp,.sp')||{}).outerHTML||''")
                 if 'deal-kto-9f4c2a7e' not in first[:400]: fail(f'{tag}: по приватной ссылке сделка не первая в ленте')
                 pg.evaluate("document.querySelector('a.sp[href=\"#deal-kto-9f4c2a7e\"]').click()"); pg.wait_for_timeout(900)

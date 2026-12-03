@@ -1752,7 +1752,7 @@ async function ensureWebhook(req) {
   const url = `${ENV.SITE_URL || ('https://' + linkHost(req))}/api/crm/?r=tg/webhook`;
   const wh = await fetch(`https://api.telegram.org/bot${ENV.TG_BOT_TOKEN}/setWebhook`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, secret_token: ENV.TG_WEBHOOK_SECRET, allowed_updates: ['message'] }) }).then(r => r.json()).catch(() => ({}));
   if (!wh.ok) return false;
-  await tgApi('setMyDescription', { description: 'Orbiq — закрытая сеть консультантов для клиентов с капиталом от $5 млн. Бот открывает доступ к странице для партнеров. Партнерам Orbiq сюда приходят запросы клиентов.' });
+  await tgApi('setMyDescription', { description: 'Orbiq — децентрализованный консьерж-сервис: посредники быстрее закрывают сделки и зарабатывают комиссию через доступ к 150+ контактам HNWI. Бот открывает доступ к странице для партнеров. Партнерам Orbiq сюда приходят запросы клиентов.' });
   await tgApi('setMyShortDescription', { short_description: 'Заявка в сеть партнеров Orbiq и запросы клиентов' });
   await sput('crm/tgwh.json', { mark, at: nowIso(), url }); return true;
 }
@@ -1767,7 +1767,7 @@ post('tg/setup', async (req, res) => { // Founder: подключить бота
   const me = await fetch(`https://api.telegram.org/bot${ENV.TG_BOT_TOKEN}/getMe`).then(r => r.json()).catch(() => ({}));
   const url = `${ENV.SITE_URL || ('https://' + linkHost(req))}/api/crm/?r=tg/webhook`;
   const wh = await fetch(`https://api.telegram.org/bot${ENV.TG_BOT_TOKEN}/setWebhook`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ url, secret_token: ENV.TG_WEBHOOK_SECRET, allowed_updates: ['message'] }) }).then(r => r.json()).catch(() => ({}));
-  await fetch(`https://api.telegram.org/bot${ENV.TG_BOT_TOKEN}/setMyDescription`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ description: 'Orbiq — закрытая сеть консультантов для клиентов с капиталом от $5 млн. Бот открывает доступ к странице для партнеров. Партнерам Orbiq сюда приходят запросы клиентов.' }) }).catch(() => {});
+  await fetch(`https://api.telegram.org/bot${ENV.TG_BOT_TOKEN}/setMyDescription`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ description: 'Orbiq — децентрализованный консьерж-сервис: посредники быстрее закрывают сделки и зарабатывают комиссию через доступ к 150+ контактам HNWI. Бот открывает доступ к странице для партнеров. Партнерам Orbiq сюда приходят запросы клиентов.' }) }).catch(() => {});
   send(res, 200, { ok: !!wh.ok, bot: me.result && me.result.username, name: (ENV.TG_BOT_NAME || 'Orbiqgroup_bot') || '', webhook: wh });
 });
 post('tg/off', async (req, res) => { const c = await need(req, 'tg'); const k = c.role === 'owner' ? 'crm/owner.json' : `crm/p/${c.p.id}.json`; await update(k, (d) => ({ doc: { ...(d || {}), tg: { on: (d && d.tg && d.tg.on) || {} } } })); send(res, 200, { ok: true }); });
@@ -1787,8 +1787,10 @@ post('tg/webhook', async (req, res) => {
 // Решение Владимира: страница /partners/ закрыта. Бот спрашивает, кто это, и обязательную почту; ссылка на страницу приходит письмом.
 // По ссылке из письма открывается страница, а регистрация в кабинет уже знает имя и почту
 const PP_TTL = 7 * 864e5, PP_COOKIE = 60 * 86400;
-const APL_Q1 = 'Как вас зовут и чем вы занимаетесь? Одним сообщением.';
-const APL_Q2 = 'Ваша электронная почта. На нее придет ссылка на страницу для партнеров и дальше доступ в кабинет.';
+const APL_Q1 = 'Одним сообщением напишите, как вас зовут, какая у вас компетенция и какую сделку вы хотите реализовать. Можно приложить документы в PDF.';
+const APL_HI = 'Orbiq — децентрализованный консьерж-сервис, который помогает посредникам быстро закрывать сделки и зарабатывать комиссию.\n\nВнутри — доступ через других консультантов к 150+ контактам HNWI с капиталом более $10 млн, которые быстро принимают решения.\n\nПартнеры Orbiq заносят в личный кабинет обезличенные данные своих потенциальных инвесторов: имя без фамилии, объем капитала, на чем заработал, возраст, регион проживания, интересы, увлечения, хобби.\n\nЭто позволит другому партнеру прийти к вам с предложением, от которого вашему контакту будет сложно отказаться.\n\nВашу текущую сделку, если она есть, мы рассмотрим и можем разместить в журнале Orbiq, если она соответствует нашим внутренним критериям.';
+const APL_Q2 = 'Последний шаг: ваша электронная почта. На нее придет ссылка на страницу для партнеров, с нее же регистрация в личном кабинете.';
+const aplDocs = async (d) => { const o = await sget('crm/owner.json'); if (!(o && o.tg && o.tg.chatId)) return; for (const f of (d.a.docs || [])) await tgApi('sendDocument', { chat_id: o.tg.chatId, document: f.id, caption: `${d.code} · ${d.a.tg ? '@' + d.a.tg : d.chat}`.slice(0, 200) }).catch(() => null); };
 const aplKey = (chat) => `crm/apl/${String(chat).replace(/[^0-9-]/g, '')}.json`;
 const numOf = (s) => { const m = String(s || '').replace(/\s/g, '').replace(',', '.').match(/\d+(\.\d+)?/); return m ? +m[0] : NaN; };
 const aplName = (about) => { const w = String(about || '').replace(/^(меня зовут|я)\s+/i, '').match(/[A-Za-zА-Яа-яЁё-]{2,30}/); return w ? w[0].charAt(0).toUpperCase() + w[0].slice(1) : ''; };
@@ -1802,7 +1804,8 @@ async function aplMail(req, x) { // письмо со ссылкой на стр
 }
 const aplSent = (e) => `Ссылка на страницу для партнеров отправлена на ${e}. Письмо от Orbiq с темой «Страница для партнеров Orbiq». Ссылка действует 7 дней.\n\nДругая почта: пришлите адрес сообщением. Отправить письмо еще раз: /start`;
 async function aplHandle(req, m) {
-  const chat = m.chat.id, text = String(m.text || '').trim(), k = aplKey(chat); let d = await sget(k);
+  const chat = m.chat.id, text = String(m.text || m.caption || '').trim(), k = aplKey(chat); let d = await sget(k);
+  const doc = m.document && m.document.file_id ? { id: m.document.file_id, name: String(m.document.file_name || 'document').slice(0, 120), mime: String(m.document.mime_type || '') } : null;
   const own = await sget('crm/owner.json'); const isOwner = own && own.tg && String(own.tg.chatId) === String(chat);
   if (isOwner && /^\/invite\b/.test(text)) return aplSay(chat, 'Ссылка на страницу партнеров для пересылки. Действует 7 дней:\n' + ppLink(req));
   const cmd = /^\/(approve|reject)\s+([A-Za-z0-9]{6,12})$/.exec(text);
@@ -1815,15 +1818,20 @@ async function aplHandle(req, m) {
     if (!(await rateLimit('apl-start:' + chat, 5, 1440))) return;
     d = { chat, code: (d && d.code) || rid(8), step: 'about', a: { tg: String((m.from && m.from.username) || '').slice(0, 32) }, status: 'draft', at: nowIso() };
     await sput(k, d); await setAdd('crm/apl/list', String(chat)); await sput(`crm/aplc/${d.code}`, String(chat));
-    return aplSay(chat, `Orbiq — сеть консультантов для клиентов с капиталом от $5 млн. Страница для партнеров открыта по приглашению: ссылка приходит на почту.\n\n1/2. ${APL_Q1}`);
+    return aplSay(chat, `${APL_HI}\n\n${APL_Q1}`);
   }
   if (d && d.status === 'open' && EMAIL_RE.test(text.toLowerCase())) { const e = text.toLowerCase().slice(0, 120); if (!(await rateLimit('apl-mail:' + chat, 3, 1440))) return aplSay(chat, 'Слишком много писем за сутки. Повтор завтра.'); const x = { ...d, a: { ...d.a, email: e } }; await sput(k, x); await aplMail(req, x); return aplSay(chat, aplSent(e)); }
+  if (doc && d && d.status !== 'rejected' && (d.a.docs || []).length < 10) { // документы по сделке: сохраняем и пересылаем Founder
+    d = { ...d, a: { ...d.a, docs: [...(d.a.docs || []), doc] } }; await sput(k, d);
+    if (d.status === 'open') { await aplDocs({ ...d, a: { ...d.a, docs: [doc] } }); return aplSay(chat, `Документ «${doc.name}» получен и передан команде Orbiq.`); }
+    if (!text) return aplSay(chat, `Документ «${doc.name}» получен.` + (d.step === 'about' && !d.a.about ? ' Теперь одним сообщением: как вас зовут, ваша компетенция и какую сделку вы хотите реализовать.' : ''));
+  }
   if (!d || d.status !== 'draft') return aplSay(chat, 'Бот Orbiq. Доступ к странице для партнеров: /start');
   if (!text || text.startsWith('/')) return aplSay(chat, 'Ответ нужен текстом. ' + (d.step === 'about' ? APL_Q1 : APL_Q2));
-  if (d.step === 'about') { await sput(k, { ...d, a: { ...d.a, about: text.slice(0, 2000) }, step: 'email' }); return aplSay(chat, '2/2. ' + APL_Q2); }
+  if (d.step === 'about') { await sput(k, { ...d, a: { ...d.a, about: text.slice(0, 3000) }, step: 'email' }); return aplSay(chat, 'Спасибо, получили.' + (d.a.docs && d.a.docs.length ? ` Документов получено: ${d.a.docs.length}.` : '') + '\n\n' + APL_Q2); }
   const e = text.toLowerCase(); if (!EMAIL_RE.test(e) || e.length > 120) return aplSay(chat, 'Адрес почты с ошибкой. Пример: name@company.com');
   const x = { ...d, a: { ...d.a, email: e }, step: null, done: nowIso(), status: 'open' }; await sput(k, x);
-  await aplMail(req, x); await aplOwner(aplCard(x) + '\n\nСсылка на страницу отправлена на почту.');
+  await aplMail(req, x); await aplOwner(aplCard(x) + (x.a.docs && x.a.docs.length ? `\n\nДокументы: ${x.a.docs.length}, ниже.` : '') + '\n\nСсылка на страницу отправлена на почту.'); await aplDocs(x);
   return aplSay(chat, aplSent(e));
 }
 get('pp/open', async (req, res) => { // ссылка из письма: доступ к странице партнеров на 60 дней и имя с почтой для регистрации
@@ -1840,7 +1848,7 @@ get('pp/pre', async (req, res) => { // имя и почта из письма-п
 });
 get('apl/list', async (req, res) => { // Founder: запросы доступа из бота
   await need(req, 'owner.admin'); const ids = await setGet('crm/apl/list'); const out = [];
-  for (const c of ids.slice(-300)) { const d = await sget(aplKey(c)); if (d && d.a) out.push({ code: d.code, status: d.status, a: { tg: d.a.tg || '', about: d.a.about || '', email: d.a.email || '', contacts: d.a.contacts ?? null }, at: d.at, done: d.done || null }); }
+  for (const c of ids.slice(-300)) { const d = await sget(aplKey(c)); if (d && d.a) out.push({ code: d.code, status: d.status, a: { tg: d.a.tg || '', about: d.a.about || '', email: d.a.email || '', contacts: d.a.contacts ?? null, docs: (d.a.docs || []).map((f) => f.name) }, at: d.at, done: d.done || null }); }
   out.sort((x, y) => String(y.done || y.at).localeCompare(String(x.done || x.at))); send(res, 200, { items: out });
 });
 post('apl/decide', async (req, res) => {

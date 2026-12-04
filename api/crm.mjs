@@ -326,6 +326,7 @@ post('auth/signup', async (req, res) => { // саморегистрация па
       const p = { id, email, name, tier: 'new', kind: role === 'clients' ? 'networker' : 'supplier', role, product, suspended: false, sessVer: 1, created: nowIso(), invitedBy: 'self', categories: cats, tg: {}, ical: {}, paid: null, activated: null, lastSeen: null, contact: { phone: phoneOf(b.phone), tg: '' } };
       await sput(`crm/p/${id}.json`, p); await setAdd('crm/plist', id); if (product) await pushHist(id, 'product', null, product, 'саморегистрация');
       await audit('partner', id, 'partner_signup', { cat: b.cat || null, role }); pid = id;
+      await aplOwner(`Новый партнер зарегистрировался в кабинете: ${name} · ${email}\nРоль: ${role === 'clients' ? 'Агент' : 'Партнер'}${b.cat && CATS[b.cat] ? ' · ' + CATS[b.cat] : ''}\nCRM → Партнеры`).catch(() => {});
     } else pid = await sget(`crm/pidx/${sha(email).slice(0, 32)}`);
   }
   const p = pid && await sget(`crm/p/${pid}.json`); if (!p || p.suspended) return send(res, 200, { ok: true });
@@ -1790,6 +1791,20 @@ const PP_TTL = 7 * 864e5, PP_COOKIE = 60 * 86400;
 const APL_Q1 = 'Одним сообщением напишите, как вас зовут, какая у вас компетенция.\n\nКакую сделку вы хотите реализовать. Можете приложить документы в PDF.\n\nОбязательно укажите email — на него придет ссылка для доступа в личный кабинет.';
 const APL_HI = 'Orbiq — децентрализованный консьерж-сервис, который помогает посредникам быстро закрывать сделки и зарабатывать комиссию.\n\nВнутри — доступ через других консультантов к 150+ контактам HNWI с капиталом более $10 млн, которые быстро принимают решения.\n\nПартнеры Orbiq заносят в личный кабинет обезличенные данные своих потенциальных инвесторов: имя без фамилии, объем капитала, на чем заработал, возраст, регион проживания, интересы, увлечения, хобби.\n\nЭто позволит другому партнеру прийти к вам с предложением, от которого вашему контакту будет сложно отказаться.\n\nВашу текущую сделку, если она есть, мы рассмотрим и можем разместить в журнале Orbiq, если она соответствует нашим внутренним критериям.';
 const APL_Q2 = 'Не хватает email. Пришлите его сообщением — на него придет ссылка для доступа в личный кабинет.';
+const aplMKey = (e) => `crm/aplm/${sha(String(e || '').toLowerCase()).slice(0, 32)}`;
+async function aplByEmail(e) { // заявка из бота по почте партнера: индекс, для старых заявок — поиск по списку
+  if (!e) return null; const ch = await sget(aplMKey(e)); if (ch) { const d = await sget(aplKey(ch)); if (d && d.a && d.a.email === e) return d; }
+  for (const c of (await setGet('crm/apl/list')).slice(-500)) { const d = await sget(aplKey(c)); if (d && d.a && d.a.email === e) { await sput(aplMKey(e), String(c)); return d; } }
+  return null;
+}
+async function tgFile(res, id, name) { // отдает файл из Telegram по file_id, токен бота не уходит в браузер
+  const r = await fetch(`https://api.telegram.org/bot${ENV.TG_BOT_TOKEN}/getFile`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ file_id: id }) }).then(x => x.json()).catch(() => null);
+  const fp = r && r.ok && r.result && r.result.file_path; if (!fp) return send(res, 404, { error: 'Файл недоступен' });
+  const f = await fetch(`https://api.telegram.org/file/bot${ENV.TG_BOT_TOKEN}/${fp}`).catch(() => null); if (!f || !f.ok) return send(res, 404, { error: 'Файл недоступен' });
+  const buf = Buffer.from(await f.arrayBuffer()); const nm = String(name || 'document.pdf');
+  res.statusCode = 200; res.setHeader('Content-Type', /\.pdf$/i.test(nm) ? 'application/pdf' : (f.headers.get('content-type') || 'application/octet-stream'));
+  res.setHeader('Content-Disposition', `inline; filename*=UTF-8''${encodeURIComponent(nm)}`); res.setHeader('Cache-Control', 'private, no-store'); res.end(buf);
+}
 const mailIn = (t) => { const m = String(t || '').match(/[^\s@<>,;:()«»"']+@[^\s@<>,;:()«»"']+\.[A-Za-z]{2,}/); return m ? m[0].toLowerCase().replace(/[.]+$/, '') : ''; };
 const aplDocs = async (d) => { const o = await sget('crm/owner.json'); if (!(o && o.tg && o.tg.chatId)) return; for (const f of (d.a.docs || [])) await tgApi('sendDocument', { chat_id: o.tg.chatId, document: f.id, caption: `${d.code} · ${d.a.tg ? '@' + d.a.tg : d.chat}`.slice(0, 200) }).catch(() => null); };
 const aplKey = (chat) => `crm/apl/${String(chat).replace(/[^0-9-]/g, '')}.json`;
@@ -1821,7 +1836,7 @@ async function aplHandle(req, m) {
     await sput(k, d); await setAdd('crm/apl/list', String(chat)); await sput(`crm/aplc/${d.code}`, String(chat));
     return aplSay(chat, `${APL_HI}\n\n${APL_Q1}`);
   }
-  if (d && d.status === 'open' && EMAIL_RE.test(text.toLowerCase())) { const e = text.toLowerCase().slice(0, 120); if (!(await rateLimit('apl-mail:' + chat, 3, 1440))) return aplSay(chat, 'Слишком много писем за сутки. Повтор завтра.'); const x = { ...d, a: { ...d.a, email: e } }; await sput(k, x); await aplMail(req, x); return aplSay(chat, aplSent(e)); }
+  if (d && d.status === 'open' && EMAIL_RE.test(text.toLowerCase())) { const e = text.toLowerCase().slice(0, 120); if (!(await rateLimit('apl-mail:' + chat, 3, 1440))) return aplSay(chat, 'Слишком много писем за сутки. Повтор завтра.'); const x = { ...d, a: { ...d.a, email: e } }; await sput(k, x); await sput(aplMKey(e), String(chat)); await aplMail(req, x); return aplSay(chat, aplSent(e)); }
   if (doc && d && d.status !== 'rejected' && (d.a.docs || []).length < 10) { // документы по сделке: сохраняем и пересылаем Founder
     d = { ...d, a: { ...d.a, docs: [...(d.a.docs || []), doc] } }; await sput(k, d);
     if (d.status === 'open') { await aplDocs({ ...d, a: { ...d.a, docs: [doc] } }); return aplSay(chat, `Документ «${doc.name}» получен и передан команде Orbiq.`); }
@@ -1832,7 +1847,7 @@ async function aplHandle(req, m) {
   const found = mailIn(text);
   if (d.step === 'about') { d = { ...d, a: { ...d.a, about: text.slice(0, 3000) }, step: 'email' }; await sput(k, d); if (!found || found.length > 120) return aplSay(chat, 'Спасибо, получили.' + (d.a.docs && d.a.docs.length ? ` Документов получено: ${d.a.docs.length}.` : '') + '\n\n' + APL_Q2); }
   const e = found || text.toLowerCase(); if (!EMAIL_RE.test(e) || e.length > 120) return aplSay(chat, 'Адрес почты с ошибкой. Пример: name@company.com');
-  const x = { ...d, a: { ...d.a, email: e }, step: null, done: nowIso(), status: 'open' }; await sput(k, x);
+  const x = { ...d, a: { ...d.a, email: e }, step: null, done: nowIso(), status: 'open' }; await sput(k, x); await sput(aplMKey(e), String(chat));
   await aplMail(req, x); await aplOwner(aplCard(x) + (x.a.docs && x.a.docs.length ? `\n\nДокументы: ${x.a.docs.length}, ниже.` : '') + '\n\nСсылка на страницу отправлена на почту.'); await aplDocs(x);
   return aplSay(chat, aplSent(e));
 }
@@ -1850,8 +1865,18 @@ get('pp/pre', async (req, res) => { // имя и почта из письма-п
 });
 get('apl/list', async (req, res) => { // Founder: запросы доступа из бота
   await need(req, 'owner.admin'); const ids = await setGet('crm/apl/list'); const out = [];
-  for (const c of ids.slice(-300)) { const d = await sget(aplKey(c)); if (d && d.a) out.push({ code: d.code, status: d.status, a: { tg: d.a.tg || '', about: d.a.about || '', email: d.a.email || '', contacts: d.a.contacts ?? null, docs: (d.a.docs || []).map((f) => f.name) }, at: d.at, done: d.done || null }); }
+  for (const c of ids.slice(-300)) { const d = await sget(aplKey(c)); if (d && d.a) { const pid = d.a.email ? await sget(`crm/pidx/${sha(d.a.email).slice(0, 32)}`) : null; out.push({ code: d.code, status: d.status, pid: pid || null, a: { tg: d.a.tg || '', about: d.a.about || '', email: d.a.email || '', contacts: d.a.contacts ?? null, docs: (d.a.docs || []).map((f) => f.name) }, at: d.at, done: d.done || null }); } }
   out.sort((x, y) => String(y.done || y.at).localeCompare(String(x.done || x.at))); send(res, 200, { items: out });
+});
+get('p/deal', async (req, res) => { // партнер: сделка и документы, которые он прислал в бот Orbiq
+  const c = await need(req); if (c.role !== 'partner') return send(res, 200, { deal: null });
+  const d = await aplByEmail(c.p.email); if (!d || !d.a) return send(res, 200, { deal: null });
+  send(res, 200, { deal: { about: d.a.about || '', docs: (d.a.docs || []).map((f, i) => ({ i, name: f.name })), at: d.done || d.at } });
+});
+get('p/deal/doc', async (req, res) => {
+  const c = await need(req); const i = +query(req).get('i');
+  let d = null; if (c.role === 'partner') d = await aplByEmail(c.p.email); else if (c.role === 'owner') { const ch = await sget(`crm/aplc/${String(query(req).get('code') || '').replace(/[^A-Za-z0-9]/g, '')}`); d = ch && await sget(aplKey(ch)); }
+  const f = d && d.a && (d.a.docs || [])[i]; if (!f) return send(res, 404, { error: 'Файл не найден' }); return tgFile(res, f.id, f.name);
 });
 post('apl/decide', async (req, res) => {
   await need(req, 'owner.admin'); const b = await body(req); const ch = /^[A-Za-z0-9]{6,12}$/.test(String(b.code || '')) && await sget(`crm/aplc/${b.code}`); const x = ch && await sget(aplKey(ch)); if (!x) return send(res, 404, { error: 'Запрос не найден' });

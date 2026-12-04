@@ -22,7 +22,7 @@
    "channel": "luxury_resale",
    "topic": "ресейл одежды и сумок",
    "active": true,
-   "note": "лоты в основном дешевле $3000"
+   "note": "лоты дешевле $3000, ювелирка без бренда; Graff изредка"
   },
   {
    "channel": "torgiruMsk",
@@ -63,14 +63,38 @@
   {
    "channel": "bezel",
    "topic": "часы",
-   "active": true,
-   "note": "последний пост 25.11, проверить"
+   "active": false,
+   "note": "нет постов с 25.11"
   },
   {
    "channel": "dubai_tickets",
    "topic": "билеты Дубай",
    "active": false,
    "note": "юзернейм продается, спам"
+  },
+  {
+   "channel": "CarsSaleMSK",
+   "topic": "частные авто Москва",
+   "active": false,
+   "note": "масс-маркет и реклама казино"
+  },
+  {
+   "channel": "dubaidistress",
+   "topic": "Дубай distress",
+   "active": false,
+   "note": "последний пост 02.10.2026"
+  },
+  {
+   "channel": "rarecars",
+   "topic": "классика",
+   "active": false,
+   "note": "мертвый с 2024"
+  },
+  {
+   "channel": "ticketsresale",
+   "topic": "билеты",
+   "active": false,
+   "note": "мертвый с 2024"
   }
  ],
  "facebook_groups": [],
@@ -82,6 +106,14 @@
   {
    "url": "https://birkinbagstock.com/deals/today",
    "note": "ежедневные Hermes пики; медиана смешивает Constance/Kelly с Birkin, проверять вручную"
+  },
+  {
+   "url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/",
+   "note": "топ снижений виллы; дисконт к запросу, не к рынку"
+  },
+  {
+   "url": "https://moregroupestate.ru/pereustupki/",
+   "note": "переуступки Пхукет, дисконт к застройщику до 34%, без дат, обновляется редко"
   }
  ],
  "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"

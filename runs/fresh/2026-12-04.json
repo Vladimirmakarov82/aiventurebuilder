@@ -1,0 +1,489 @@
+{
+ "date": "2026-12-04",
+ "window": "2026-12-01..2026-12-04",
+ "published": [],
+ "apify": "skipped by prompt",
+ "candidates": [
+  {
+   "source_url": "https://t.me/distress_24sold/183",
+   "posted_at": "2026-12-01",
+   "price": "AED 5,300,000",
+   "market_price": "AED 5,900,000",
+   "discount": "10.2%",
+   "score": 3,
+   "decision": "reject",
+   "why": "3BR Media City, дисконт ниже 30%"
+  },
+  {
+   "source_url": "https://t.me/distress_24sold/185",
+   "posted_at": "2026-12-01",
+   "price": "AED 450,000",
+   "market_price": "AED 620,000 (контракт)",
+   "discount": "27.4% к контракту",
+   "score": 1,
+   "decision": "reject",
+   "why": "студия Dubai South, дешевле $3000-порога по смыслу ЦА, массовый сегмент"
+  },
+  {
+   "source_url": "https://t.me/distress_24sold/186",
+   "posted_at": "2026-12-02",
+   "price": "AED 1,250,000",
+   "market_price": "AED 1,400,000",
+   "discount": "10.7%",
+   "score": 2,
+   "decision": "reject",
+   "why": "1BR DIP2, массовый сегмент"
+  },
+  {
+   "source_url": "https://t.me/distress_deal/2438",
+   "posted_at": "2026-12-01",
+   "price": "-",
+   "market_price": "-",
+   "discount": "-",
+   "score": 0,
+   "decision": "reject",
+   "why": "запрос на покупку, не продажа"
+  },
+  {
+   "source_url": "https://t.me/pereustupka_msk/1298",
+   "posted_at": "2026-12-01",
+   "price": "-",
+   "market_price": "-",
+   "discount": "13.9% авто",
+   "score": 1,
+   "decision": "reject",
+   "why": "сводка подорожаний"
+  },
+  {
+   "source_url": "https://t.me/pereustupka_msk/1299",
+   "posted_at": "2026-12-01",
+   "price": "-",
+   "market_price": "-",
+   "discount": "28.9% авто",
+   "score": 2,
+   "decision": "reject",
+   "why": "автодисконт к цене застройщика, массовый сегмент"
+  },
+  {
+   "source_url": "https://t.me/pereustupka_msk/1307",
+   "posted_at": "2026-12-01",
+   "price": "-",
+   "market_price": "-",
+   "discount": "10-12% авто",
+   "score": 1,
+   "decision": "reject",
+   "why": "массовый сегмент"
+  },
+  {
+   "source_url": "https://t.me/pereustupka_msk/1309",
+   "posted_at": "2026-12-02",
+   "price": "-",
+   "market_price": "-",
+   "discount": "10-21% авто",
+   "score": 2,
+   "decision": "reject",
+   "why": "массовый сегмент, ниже 30%"
+  },
+  {
+   "source_url": "https://t.me/pereustupka_msk/1313",
+   "posted_at": "2026-12-03",
+   "price": "-",
+   "market_price": "-",
+   "discount": "52.9% авто (Квартал Домашний)",
+   "score": 1,
+   "decision": "reject",
+   "why": "тот же ошибочный расчет к базе, что в c4; по м2 рынок"
+  },
+  {
+   "source_url": "https://t.me/torgiruMsk/27566#1 (Терехово 101,5 м2)",
+   "posted_at": "2026-12-01",
+   "price": "41 011 110 RUB",
+   "market_price": "~40-50 млн по району",
+   "discount": "~0-15%",
+   "score": 4,
+   "decision": "reject",
+   "why": "-30% от стартовой цены торгов, к рынку по м2 слабо"
+  },
+  {
+   "source_url": "https://t.me/torgiruMsk/27566#2 (офис 742,9 м2 Корчагина)",
+   "posted_at": "2026-12-01",
+   "price": "360 000 000 RUB",
+   "market_price": "н/д",
+   "discount": "14% за неделю",
+   "score": 3,
+   "decision": "reject",
+   "why": "коммерция, вне вкуса ЦА"
+  },
+  {
+   "source_url": "https://t.me/torgiruMsk/27566#3 (Нахимовский 71,3 м2)",
+   "posted_at": "2026-12-01",
+   "price": "18 585 000 RUB",
+   "market_price": "~20-23 млн",
+   "discount": "~10-20%",
+   "score": 3,
+   "decision": "reject",
+   "why": "ниже 30%"
+  },
+  {
+   "source_url": "https://t.me/torgiruMsk/27566#4 (М. Патриарший 123,5 м2)",
+   "posted_at": "2026-12-01",
+   "price": "16 450 000 RUB",
+   "market_price": "рынок Патриарших 600k-1M RUB/м2",
+   "discount": "на бумаге 70%+",
+   "score": 5,
+   "decision": "reject",
+   "why": "цена ниже рынка в 4+ раза: почти наверняка подвал, доля или обременение; пост лота закрыт, фото нет, лот выставлен 05.11"
+  },
+  {
+   "source_url": "https://t.me/torgiruMsk/27566#5 (Нахимовский 421,6 м2)",
+   "posted_at": "2026-12-01",
+   "price": "95 171 040 RUB",
+   "market_price": "н/д",
+   "discount": "20% от старта",
+   "score": 2,
+   "decision": "reject",
+   "why": "коммерция"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Жакет Dior)",
+   "posted_at": "2026-12-03",
+   "price": "83000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Свитер Chanel)",
+   "posted_at": "2026-12-03",
+   "price": "61000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Шапка Saint Laurent)",
+   "posted_at": "2026-12-03",
+   "price": "34000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Ключница Gucci)",
+   "posted_at": "2026-12-03",
+   "price": "33000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Шарф Gucci)",
+   "posted_at": "2026-12-03",
+   "price": "26000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Кошелек Gucci)",
+   "posted_at": "2026-12-03",
+   "price": "37000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Кольцо бриллиант 0.82ct)",
+   "posted_at": "2026-12-03",
+   "price": "190000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Кольцо бриллиант 0.50ct)",
+   "posted_at": "2026-12-03",
+   "price": "210000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale (Кольцо изумруд 7.44ct)",
+   "posted_at": "2026-12-03",
+   "price": "575000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "дешевле $3000 за лот или без бренда"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale/126334",
+   "posted_at": "2026-12-03",
+   "price": "585 000 RUB",
+   "market_price": "ретейл Graff ~ $9-11k",
+   "discount": "~25-30% (не проверено)",
+   "score": 4,
+   "decision": "reject",
+   "why": "подвеска, около $7.5k, мало для ЦА, нет подтверждения подлинности"
+  },
+  {
+   "source_url": "https://t.me/luxury_resale/126338",
+   "posted_at": "2026-12-03",
+   "price": "960 000 RUB",
+   "market_price": "~ рынок",
+   "discount": "нет",
+   "score": 2,
+   "decision": "reject",
+   "why": "безымянный теннисный браслет"
+  },
+  {
+   "source_url": "https://t.me/CarsSaleMSK/43087",
+   "posted_at": "2026-12-03",
+   "price": "~2.5 млн RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 0,
+   "decision": "reject",
+   "why": "масс-маркет"
+  },
+  {
+   "source_url": "https://t.me/CarsSaleMSK/43094",
+   "posted_at": "2026-12-03",
+   "price": "490 000 RUB",
+   "market_price": "-",
+   "discount": "-",
+   "score": 0,
+   "decision": "reject",
+   "why": "масс-маркет"
+  },
+  {
+   "source_url": "https://t.me/CarsSaleMSK/43102",
+   "posted_at": "2026-12-03",
+   "price": "-",
+   "market_price": "-",
+   "discount": "-",
+   "score": 0,
+   "decision": "reject",
+   "why": "масс-маркет"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Palm Jebel Ali 5BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 18.5M",
+   "market_price": "прежний запрос AED 30.81M",
+   "discount": "40% к прежнему запросу",
+   "score": 3,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Emerald Hills 9BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 189M",
+   "market_price": "прежний запрос AED 277M",
+   "discount": "31.8% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Hayat 8 4BR TH)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 6.5M",
+   "market_price": "прежний запрос AED 9M",
+   "discount": "27.8% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Beach Collection 6BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 19M",
+   "market_price": "прежний запрос AED 26M",
+   "discount": "26.9% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Expo Golf Villas 5 4BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 2.85M",
+   "market_price": "прежний запрос AED 3.4M",
+   "discount": "16.2% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Western Residence North 3BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 5.1M",
+   "market_price": "прежний запрос AED 5.99M",
+   "discount": "15% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Cavalli Estates 6BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 18.99M",
+   "market_price": "прежний запрос AED 21.99M",
+   "discount": "13.6% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (La Avenida 2 6BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 22.5M",
+   "market_price": "прежний запрос AED 26M",
+   "discount": "13.5% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Bali 3 5BR TH)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 3.1M",
+   "market_price": "прежний запрос AED 3.58M",
+   "discount": "13.5% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://www.luxurypricedrops.com/dubai/villas-for-sale/ (Pearl Jumeirah 7BR)",
+   "posted_at": "2026-12-03 скан",
+   "price": "AED 39M",
+   "market_price": "прежний запрос AED 45M",
+   "discount": "13.3% к прежнему запросу",
+   "score": 2,
+   "decision": "reject",
+   "why": "дисконт к прежнему запросу, не к рынку; Palm Jebel Ali и Emerald Hills уже в SEEN c9/c10"
+  },
+  {
+   "source_url": "https://moregroupestate.ru/pereustupki/",
+   "posted_at": "2026-09-15 (данные)",
+   "price": "3-8 млн THB",
+   "market_price": "цена застройщика",
+   "discount": "до 34%",
+   "score": 2,
+   "decision": "reject",
+   "why": "не свежее 72 часов, студии и 1BR, лоты $95-250k"
+  },
+  {
+   "source_url": "https://www.businessday.co.za/motoring/2026-12-02-mclaren-to-auction-2027-f1-car-in-abu-dhabi/",
+   "posted_at": "2026-12-02",
+   "price": "эстимейт ~$9-11M",
+   "market_price": "н/д",
+   "discount": "редкость",
+   "score": 7,
+   "decision": "near",
+   "why": "McLaren MCL41 2027 до презентации, RM Sotheby's Абу-Даби 9.12, выбор шасси Норриса или Пиастри, поставка в конце 2029; публичный аукцион без дисконта, новость во всех СМИ, фото машины нет (не представлена)"
+  },
+  {
+   "source_url": "https://nukta.com/rare-cars-auction-abu-dhabi (Ferrari Scuderia Spider 16M)",
+   "posted_at": "2026-10-27",
+   "price": "$700-850k",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 3,
+   "decision": "reject",
+   "why": "анонс от 27.10, старше 72 часов, аукцион без дисконта"
+  },
+  {
+   "source_url": "https://nukta.com/rare-cars-auction-abu-dhabi (Lancia Delta Integrale Evo Martini 5, без резерва)",
+   "posted_at": "2026-10-27",
+   "price": "$120-150k",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 3,
+   "decision": "reject",
+   "why": "анонс от 27.10, старше 72 часов, аукцион без дисконта"
+  },
+  {
+   "source_url": "https://nukta.com/rare-cars-auction-abu-dhabi (Ferrari 612 Scaglietti HGTC, без резерва)",
+   "posted_at": "2026-10-27",
+   "price": "$80-120k",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 3,
+   "decision": "reject",
+   "why": "анонс от 27.10, старше 72 часов, аукцион без дисконта"
+  },
+  {
+   "source_url": "https://nukta.com/rare-cars-auction-abu-dhabi (Ferrari 360 Challenge Stradale)",
+   "posted_at": "2026-10-27",
+   "price": "$450-550k",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 3,
+   "decision": "reject",
+   "why": "анонс от 27.10, старше 72 часов, аукцион без дисконта"
+  },
+  {
+   "source_url": "https://nukta.com/rare-cars-auction-abu-dhabi (Lamborghini Murcielago 2004)",
+   "posted_at": "2026-10-27",
+   "price": "$400-450k",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 3,
+   "decision": "reject",
+   "why": "анонс от 27.10, старше 72 часов, аукцион без дисконта"
+  },
+  {
+   "source_url": "https://nukta.com/rare-cars-auction-abu-dhabi (Ferrari 599 GTB)",
+   "posted_at": "2026-10-27",
+   "price": "$140-200k",
+   "market_price": "рынок",
+   "discount": "нет",
+   "score": 3,
+   "decision": "reject",
+   "why": "анонс от 27.10, старше 72 часов, аукцион без дисконта"
+  },
+  {
+   "source_url": "https://augment.market/pulse/what-anthropics-350b-round-means-for-secondary-pricing",
+   "posted_at": "2026-09-29",
+   "price": "~$300/акция",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "старое, нет оффера"
+  },
+  {
+   "source_url": "https://www.sno.co.uk/ski-holidays/last-minute-chalets/",
+   "posted_at": "-",
+   "price": "-",
+   "market_price": "-",
+   "discount": "-",
+   "score": 1,
+   "decision": "reject",
+   "why": "туроператор, промо"
+  }
+ ],
+ "notes": "WebFetch на t.me, birkinbagstock и luxurypricedrops/distress-sales требовал подтверждения, недоступно в фоне; Telegram читался curl t.me/s. Почти прошли: McLaren MCL41 (7/10)."
+}

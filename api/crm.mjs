@@ -1787,9 +1787,10 @@ post('tg/webhook', async (req, res) => {
 // Решение Владимира: страница /partners/ закрыта. Бот спрашивает, кто это, и обязательную почту; ссылка на страницу приходит письмом.
 // По ссылке из письма открывается страница, а регистрация в кабинет уже знает имя и почту
 const PP_TTL = 7 * 864e5, PP_COOKIE = 60 * 86400;
-const APL_Q1 = 'Одним сообщением напишите, как вас зовут, какая у вас компетенция и какую сделку вы хотите реализовать. Можно приложить документы в PDF.';
+const APL_Q1 = 'Одним сообщением напишите, как вас зовут, какая у вас компетенция, какую сделку вы хотите реализовать и вашу электронную почту. На почту придет ссылка на страницу для партнеров, с нее же регистрация в личном кабинете. Можно приложить документы в PDF.';
 const APL_HI = 'Orbiq — децентрализованный консьерж-сервис, который помогает посредникам быстро закрывать сделки и зарабатывать комиссию.\n\nВнутри — доступ через других консультантов к 150+ контактам HNWI с капиталом более $10 млн, которые быстро принимают решения.\n\nПартнеры Orbiq заносят в личный кабинет обезличенные данные своих потенциальных инвесторов: имя без фамилии, объем капитала, на чем заработал, возраст, регион проживания, интересы, увлечения, хобби.\n\nЭто позволит другому партнеру прийти к вам с предложением, от которого вашему контакту будет сложно отказаться.\n\nВашу текущую сделку, если она есть, мы рассмотрим и можем разместить в журнале Orbiq, если она соответствует нашим внутренним критериям.';
-const APL_Q2 = 'Последний шаг: ваша электронная почта. На нее придет ссылка на страницу для партнеров, с нее же регистрация в личном кабинете.';
+const APL_Q2 = 'Не хватает электронной почты. Пришлите ее сообщением: на нее придет ссылка на страницу для партнеров, с нее же регистрация в личном кабинете.';
+const mailIn = (t) => { const m = String(t || '').match(/[^\s@<>,;:()«»"']+@[^\s@<>,;:()«»"']+\.[A-Za-z]{2,}/); return m ? m[0].toLowerCase().replace(/[.]+$/, '') : ''; };
 const aplDocs = async (d) => { const o = await sget('crm/owner.json'); if (!(o && o.tg && o.tg.chatId)) return; for (const f of (d.a.docs || [])) await tgApi('sendDocument', { chat_id: o.tg.chatId, document: f.id, caption: `${d.code} · ${d.a.tg ? '@' + d.a.tg : d.chat}`.slice(0, 200) }).catch(() => null); };
 const aplKey = (chat) => `crm/apl/${String(chat).replace(/[^0-9-]/g, '')}.json`;
 const numOf = (s) => { const m = String(s || '').replace(/\s/g, '').replace(',', '.').match(/\d+(\.\d+)?/); return m ? +m[0] : NaN; };
@@ -1824,12 +1825,13 @@ async function aplHandle(req, m) {
   if (doc && d && d.status !== 'rejected' && (d.a.docs || []).length < 10) { // документы по сделке: сохраняем и пересылаем Founder
     d = { ...d, a: { ...d.a, docs: [...(d.a.docs || []), doc] } }; await sput(k, d);
     if (d.status === 'open') { await aplDocs({ ...d, a: { ...d.a, docs: [doc] } }); return aplSay(chat, `Документ «${doc.name}» получен и передан команде Orbiq.`); }
-    if (!text) return aplSay(chat, `Документ «${doc.name}» получен.` + (d.step === 'about' && !d.a.about ? ' Теперь одним сообщением: как вас зовут, ваша компетенция и какую сделку вы хотите реализовать.' : ''));
+    if (!text) return aplSay(chat, `Документ «${doc.name}» получен.` + (d.step === 'about' && !d.a.about ? ' Теперь одним сообщением: как вас зовут, ваша компетенция, какую сделку вы хотите реализовать и ваша электронная почта.' : ''));
   }
   if (!d || d.status !== 'draft') return aplSay(chat, 'Бот Orbiq. Доступ к странице для партнеров: /start');
   if (!text || text.startsWith('/')) return aplSay(chat, 'Ответ нужен текстом. ' + (d.step === 'about' ? APL_Q1 : APL_Q2));
-  if (d.step === 'about') { await sput(k, { ...d, a: { ...d.a, about: text.slice(0, 3000) }, step: 'email' }); return aplSay(chat, 'Спасибо, получили.' + (d.a.docs && d.a.docs.length ? ` Документов получено: ${d.a.docs.length}.` : '') + '\n\n' + APL_Q2); }
-  const e = text.toLowerCase(); if (!EMAIL_RE.test(e) || e.length > 120) return aplSay(chat, 'Адрес почты с ошибкой. Пример: name@company.com');
+  const found = mailIn(text);
+  if (d.step === 'about') { d = { ...d, a: { ...d.a, about: text.slice(0, 3000) }, step: 'email' }; await sput(k, d); if (!found || found.length > 120) return aplSay(chat, 'Спасибо, получили.' + (d.a.docs && d.a.docs.length ? ` Документов получено: ${d.a.docs.length}.` : '') + '\n\n' + APL_Q2); }
+  const e = found || text.toLowerCase(); if (!EMAIL_RE.test(e) || e.length > 120) return aplSay(chat, 'Адрес почты с ошибкой. Пример: name@company.com');
   const x = { ...d, a: { ...d.a, email: e }, step: null, done: nowIso(), status: 'open' }; await sput(k, x);
   await aplMail(req, x); await aplOwner(aplCard(x) + (x.a.docs && x.a.docs.length ? `\n\nДокументы: ${x.a.docs.length}, ниже.` : '') + '\n\nСсылка на страницу отправлена на почту.'); await aplDocs(x);
   return aplSay(chat, aplSent(e));

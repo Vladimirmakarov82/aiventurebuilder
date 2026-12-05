@@ -10577,5 +10577,395 @@
   "status": "published",
   "img": "/img/journal/wenwan-walnuts-laishui.webp",
   "cat": "Коллекции"
+ },
+ {
+  "id": "gala-amfar-cannes",
+  "sec": "charity",
+  "title": "Ужин amfAR в Hôtel du Cap в последний четверг Канн",
+  "hook": "Самый доступный билет на гала amfAR в 2026 году стоил €17 500. Лучшие столы уходили намного дороже.",
+  "text": "Гала amfAR в Каннах придумала Элизабет Тейлор в 1993 году, и с тех пор вечер собрал на исследования ВИЧ больше $300 млн. Каждый год он проходит в последний четверг Каннского фестиваля в Hôtel du Cap-Eden-Roc на мысе Антиб. На время фестиваля отель закрыт для публики, к воротам пускают только машины с пропуском. Гостю на входе выдают браслет с номером стола, затем красная дорожка, ужин в шатре, аукцион искусства и ювелирных лотов и концерт между раундами торгов. 21 мая 2026 года вечер вела Джина Дэвис, пели Робби Уильямс, Зара Ларссон и Lizzo. После ужина гости уходят танцевать к бассейну отеля. Один из лотов аукциона — пять ночей в самом Hôtel du Cap на время гала.",
+  "geo": "Франция, Кап-д'Антиб",
+  "publication": "Associated Press; Malay Mail; amfAR",
+  "article_title": "What it's like inside the amfAR Gala, which has raised millions for AIDS research",
+  "pub_date": "2026-05",
+  "source_url": "https://www.wsls.com/entertainment/2026/05/21/what-its-like-inside-the-amfar-gala-which-has-raised-millions-for-aids-research/",
+  "object_url": "https://www.amfar.org/events/amfar-gala-cannes-2026/",
+  "facts": [
+   [
+    "Билет",
+    "от €17 500 в 2026 году, лучшие столы дороже"
+   ],
+   [
+    "Дата",
+    "последний четверг Каннского фестиваля, май 2027"
+   ],
+   [
+    "Место",
+    "Hôtel du Cap-Eden-Roc, Кап-д'Антиб"
+   ],
+   [
+    "Контакт",
+    "amfarcannes@amfar.org"
+   ]
+  ],
+  "repeat": "купить место или стол на гала amfAR в Каннах",
+  "make": "Orbiq может связаться с командой amfAR, забронировать места или стол и собрать проживание на время фестиваля.",
+  "fact": "Отель Hôtel du Cap-Eden-Roc на время Каннского фестиваля закрыт для публики, и в эти дни попасть туда проще всего через гала amfAR.",
+  "for": "оба",
+  "theme": "благотворительность",
+  "archetype": "гала-ужин с аукционом",
+  "kind": "event",
+  "vis": "скалы и море мыса Антиб",
+  "img_url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Antibesbordmer.JPG",
+  "img_page": "https://commons.wikimedia.org/wiki/File:Antibesbordmer.JPG",
+  "img_credit": "Фото: Gilbert Bochenek, CC BY 3.0, Wikimedia Commons",
+  "img_usage": "cc",
+  "last_seen": "2026-05",
+  "last_seen_url": "https://www.malaymail.com/amp/news/showbiz/2026/05/22/geena-davis-leads-star-studded-amfar-gala-on-cannes-sidelines/220935",
+  "live": "active",
+  "live_note": "Гала проходит ежегодно; 32-я гала прошла 21.05.2026, страница amfAR открыта",
+  "score": {
+   "R": 5,
+   "D": 4,
+   "I": 4,
+   "L": 5,
+   "V": 5
+  },
+  "verified_on": "2026-12-05",
+  "issue": "2026-12",
+  "filters": {
+   "fails": [],
+   "hard_fails": [],
+   "score": 38,
+   "judged_on": "2026-12-05"
+  },
+  "status": "published",
+  "img": "/img/journal/gala-amfar-cannes.webp",
+  "cat": "Благотворительность"
+ },
+ {
+  "id": "gala-monaco-red-cross",
+  "sec": "charity",
+  "title": "Гала Красного Креста Монако за столом князя Альбера",
+  "hook": "Ужин от шефа с тремя звездами Michelin, фейерверк над морем и концерт в Salle des Étoiles: место стоит €1 900.",
+  "text": "Гала Красного Креста Монако — главный летний вечер княжества. Благотворительные вечера Красный Крест Монако проводит с 1948 года, председатель — князь Альбер II, вице-председатель — княгиня Шарлен. 77-я гала прошла 18 июля 2026 года в Salle des Étoiles клуба Sporting Monte-Carlo. Ужин готовил Марсель Равен, шеф с тремя звездами Michelin, вместе с шефом Sporting. Каждый год художник дарит Красному Кресту работу: в 2026 году бельгийский скульптор Йохан Кретен передал керамическую стену «Похвала надежде». Вечер закрывают фейерверк над морем, концерт и розыгрыш лотерейных призов. Дресс-код black tie. Следующая гала ожидается в июле 2027 года.",
+  "geo": "Монако",
+  "publication": "Visit Monaco; Monte-Carlo SBM; Monaco Life",
+  "article_title": "A new format for the 77th Croix Rouge Monégasque Gala",
+  "pub_date": "2026-07",
+  "source_url": "https://media-trade.visitmonaco.com/en/editorial-resources/press-releases/a-new-format-for-the-77th-croix-rouge-monegasque-gala",
+  "object_url": "https://www.montecarlosbm.com/en/agenda/monaco-red-cross-gala",
+  "facts": [
+   [
+    "Билет",
+    "€1 900 на человека: ужин и половина бутылки шампанского Grand Cru"
+   ],
+   [
+    "Дата",
+    "июль 2027, дату объявят весной"
+   ],
+   [
+    "Место",
+    "Salle des Étoiles, Sporting Monte-Carlo"
+   ],
+   [
+    "Дресс-код",
+    "black tie"
+   ]
+  ],
+  "repeat": "купить места на гала Красного Креста Монако",
+  "make": "Orbiq может забронировать места на гала, номер в отеле Монте-Карло и стол на соседние вечера сезона.",
+  "fact": "Каждый год на гала художник дарит Красному Кресту Монако свою работу, ее показывают гостям в тот же вечер.",
+  "for": "оба",
+  "theme": "благотворительность",
+  "archetype": "гала-ужин с монаршей семьей",
+  "kind": "event",
+  "vis": "клуб Sporting Monte-Carlo у моря",
+  "img_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Monte_Carlo_Sporting_Club_in_2023.jpg",
+  "img_page": "https://commons.wikimedia.org/wiki/File:Monte_Carlo_Sporting_Club_in_2023.jpg",
+  "img_credit": "Фото: Resilentos, CC BY 3.0, Wikimedia Commons",
+  "img_usage": "cc",
+  "last_seen": "2026-07",
+  "last_seen_url": "https://www.palais.mc/en/news/h-s-h-prince-albert-ii/event/2025/july/76th-monaco-red-cross-gala-3598.html",
+  "live": "active",
+  "live_note": "Ежегодная гала; 77-я прошла 18.07.2026, цена €1 900 по пресс-релизу Visit Monaco",
+  "score": {
+   "R": 5,
+   "D": 5,
+   "I": 4,
+   "L": 5,
+   "V": 4
+  },
+  "verified_on": "2026-12-05",
+  "issue": "2026-12",
+  "filters": {
+   "fails": [],
+   "hard_fails": [],
+   "score": 38,
+   "judged_on": "2026-12-05"
+  },
+  "status": "published",
+  "img": "/img/journal/gala-monaco-red-cross.webp",
+  "cat": "Благотворительность"
+ },
+ {
+  "id": "gala-bal-de-la-rose",
+  "sec": "charity",
+  "title": "Бал роз в Монако: вечер, который придумывает Кристиан Лубутен",
+  "hook": "Бал создала княгиня Грейс в 1954 году. Билет на 70-й бал стоил €1 800, все деньги ушли в фонд ее имени.",
+  "text": "Бал роз княгиня Грейс провела впервые в 1954 году, а с 1964 года он работает на Фонд княгини Грейс. Бал проходит каждый март в Salle des Étoiles клуба Sporting Monte-Carlo. Председатель фонда и бала — принцесса Ганноверская Каролина, тему вечера она доверяет своему другу Кристиану Лубутену. В 2025 году бал назывался «Закат» и звучал карибской музыкой. Юбилейный 70-й бал 21 марта 2026 года увел гостей в космос. За одним столом с семьей князя сидят гости, которые купили билет, поэтому бал считается одним из самых открытых светских вечеров Европы. Дресс-код: black tie и вечернее платье. Следующий бал ожидается в марте 2027 года.",
+  "geo": "Монако",
+  "publication": "Monte-Carlo SBM; Monaco Life; Paris Match",
+  "article_title": "Bal de la Rose 2026",
+  "pub_date": "2026-03",
+  "source_url": "https://www.montecarlosbm-corporate.com/wp-content/uploads/2026/03/mcsbm-press-release-bal-de-la-rose-2026.pdf",
+  "object_url": "https://www.montecarlosbm.com/fr/agenda/bal-de-la-rose",
+  "facts": [
+   [
+    "Билет",
+    "€1 800 на человека в 2025 и 2026 годах"
+   ],
+   [
+    "Дата",
+    "март 2027"
+   ],
+   [
+    "Место",
+    "Salle des Étoiles, Sporting Monte-Carlo"
+   ],
+   [
+    "Бронирование",
+    "+377 98 06 63 40"
+   ]
+  ],
+  "repeat": "купить билеты на Бал роз в Монако",
+  "make": "Orbiq может забронировать билеты на бал, номер в Hôtel de Paris и подобрать вечернее платье к теме года.",
+  "fact": "Тему каждого Бала роз выбирает принцесса Каролина, а оформление последние годы придумывает Кристиан Лубутен.",
+  "for": "оба",
+  "theme": "благотворительность",
+  "archetype": "бал с монаршей семьей",
+  "kind": "event",
+  "vis": "порт Эркюль в Монако",
+  "img_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Port_Hercules%2C_Monaco.jpg",
+  "img_page": "https://commons.wikimedia.org/wiki/File:Port_Hercules,_Monaco.jpg",
+  "img_credit": "Фото: Uhooep, CC BY-SA 4.0, Wikimedia Commons",
+  "img_usage": "cc",
+  "last_seen": "2026-03",
+  "last_seen_url": "https://monacolife.net/photos-inside-the-jaw-dropping-galaxy-themed-rose-ball-of-2026",
+  "live": "active",
+  "live_note": "Ежегодный бал; 70-й прошел 21.03.2026, €1 800 по пресс-релизу Monte-Carlo SBM",
+  "score": {
+   "R": 5,
+   "D": 5,
+   "I": 4,
+   "L": 5,
+   "V": 4
+  },
+  "verified_on": "2026-12-05",
+  "issue": "2026-12",
+  "filters": {
+   "fails": [],
+   "hard_fails": [],
+   "score": 38,
+   "judged_on": "2026-12-05"
+  },
+  "status": "published",
+  "img": "/img/journal/gala-bal-de-la-rose.webp",
+  "cat": "Благотворительность"
+ },
+ {
+  "id": "gala-lacma-art-film",
+  "sec": "charity",
+  "title": "Стол на гала LACMA, которую 15 лет ведет Леонардо Ди Каприо",
+  "hook": "Стол на 10 человек стоит $125 000, отдельный билет от $10 000. В 2026 году вечер собрал почти $7 млн, рекорд гала.",
+  "text": "Гала Art+Film Музея искусства округа Лос-Анджелес соединяет искусство и кино: каждый год вечер чествует одного художника и одного режиссера. 15-я гала прошла 7 ноября 2026 года, в ней чествовали художницу Вию Целминьш и режиссера Дени Вильнева. Председатели вечера — попечитель музея Ева Чоу и Леонардо Ди Каприо, оба ведут гала пятнадцатый год подряд. Gucci спонсирует вечер с первой гала 2011 года. Пришли больше 600 гостей из искусства, кино и моды, вечер собрал почти $7 млн, рекорд за всю историю. Деньги идут на кинопрограммы музея, выставки и покупку работ. Столы и билеты продает сам музей по почте, без посредников. Следующая гала ожидается в ноябре 2027 года.",
+  "geo": "США, Лос-Анджелес",
+  "publication": "LACMA; Haute Living",
+  "article_title": "LACMA's 15th Annual Art+Film Gala Honors Vija Celmins and Denis Villeneuve and Raises a Record-Breaking Near $7 Million",
+  "pub_date": "2026-11",
+  "source_url": "https://www.lacma.org/node/51066",
+  "object_url": "https://www.lacma.org/artandfilmgala",
+  "facts": [
+   [
+    "Столы",
+    "Platinum на 10 мест $125 000, Gold на 8 мест $75 000"
+   ],
+   [
+    "Билеты",
+    "Platinum $15 000, Gold $10 000"
+   ],
+   [
+    "Дата",
+    "ноябрь 2027"
+   ],
+   [
+    "Контакт",
+    "artandfilm@lacma.org, +1 323 857-4770"
+   ]
+  ],
+  "repeat": "купить стол или билет на гала LACMA Art+Film",
+  "make": "Orbiq может связаться с отделом гала LACMA, купить стол или места и собрать поездку в Лос-Анджелес на эти даты.",
+  "fact": "Gucci спонсирует гала LACMA Art+Film с первого вечера в 2011 году.",
+  "for": "оба",
+  "theme": "благотворительность",
+  "archetype": "музейная гала",
+  "kind": "event",
+  "vis": "фасад музея LACMA",
+  "img_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/LACMA-Los-Angeles-County-Museum-of-Art-04-2014.jpg",
+  "img_page": "https://commons.wikimedia.org/wiki/File:LACMA-Los-Angeles-County-Museum-of-Art-04-2014.jpg",
+  "img_credit": "Фото: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons",
+  "img_usage": "cc",
+  "last_seen": "2026-11",
+  "last_seen_url": "https://www.lacma.org/node/51066",
+  "live": "active",
+  "live_note": "Ежегодная гала; 15-я прошла 07.11.2026, цены столов и билетов на странице LACMA",
+  "score": {
+   "R": 5,
+   "D": 4,
+   "I": 4,
+   "L": 5,
+   "V": 4
+  },
+  "verified_on": "2026-12-05",
+  "issue": "2026-12",
+  "filters": {
+   "fails": [],
+   "hard_fails": [],
+   "score": 38,
+   "judged_on": "2026-12-05"
+  },
+  "status": "published",
+  "img": "/img/journal/gala-lacma-art-film.webp",
+  "cat": "Благотворительность"
+ },
+ {
+  "id": "gala-elton-john-oscar-party",
+  "sec": "charity",
+  "title": "Оскаровская вечеринка Элтона Джона в год 35-летия его фонда",
+  "hook": "14 марта 2027 года фонд Элтона Джона празднует 35 лет. В 2026 году вечер собрал $10,6 млн.",
+  "text": "С 1993 года Элтон Джон и Дэвид Ферниш смотрят церемонию «Оскар» вместе с гостями и собирают деньги на борьбу со СПИДом. Сейчас вечер проходит в парке Западного Голливуда: красная дорожка, ужин, трансляция церемонии, концерт и аукцион. В 2025 году пришли больше 1 000 гостей: актеры, музыканты, дизайнеры, спортсмены. В 2026 году вечер собрал $10,6 млн, а за всю историю больше $125 млн. 14 марта 2027 года фонд отмечает 35 лет. Билеты и столы фонд продает только напрямую, перепродажа запрещена. В форме заявки 2025 года пара мест уровня Grand Benefactor стоила $25 000, пакет хозяина стола $65 000.",
+  "geo": "США, Западный Голливуд",
+  "publication": "Elton John AIDS Foundation; Digital Music News",
+  "article_title": "2027 Academy Awards Viewing Party",
+  "pub_date": "2026-11",
+  "source_url": "https://www.digitalmusicnews.com/2026/03/16/elton-john-aids-foundation-oscars-party-raise/",
+  "object_url": "https://www.eltonjohnaidsfoundation.org/event/2027-academy-awards-viewing-party/",
+  "facts": [
+   [
+    "Дата",
+    "14 марта 2027, вечер церемонии «Оскар»"
+   ],
+   [
+    "Билеты",
+    "пара Grand Benefactor $25 000, пакет хозяина $65 000 по форме 2025 года"
+   ],
+   [
+    "Место",
+    "West Hollywood Park"
+   ],
+   [
+    "Продажа",
+    "только через фонд, перепродажа запрещена"
+   ]
+  ],
+  "repeat": "купить места на оскаровскую вечеринку фонда Элтона Джона",
+  "make": "Orbiq может подать заявку в фонд на места или стол, собрать поездку в Лос-Анджелес и проживание на неделю «Оскара».",
+  "fact": "По словам Элтона Джона, 98% денег с этого вечера уходят в фонд.",
+  "for": "оба",
+  "theme": "благотворительность",
+  "archetype": "вечеринка в ночь «Оскара»",
+  "kind": "event",
+  "vis": "знак Hollywood над Лос-Анджелесом",
+  "img_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Hollywood_sign_%288485145044%29.jpg",
+  "img_page": "https://commons.wikimedia.org/wiki/File:Hollywood_sign_(8485145044).jpg",
+  "img_credit": "Фото: Gnaphron, CC BY-SA 2.0, Wikimedia Commons",
+  "img_usage": "cc",
+  "last_seen": "2026-11",
+  "last_seen_url": "https://www.eltonjohnaidsfoundation.org/event/2027-academy-awards-viewing-party/",
+  "live": "active",
+  "live_note": "Страница вечера 14.03.2027 открыта на сайте фонда",
+  "score": {
+   "R": 5,
+   "D": 4,
+   "I": 4,
+   "L": 5,
+   "V": 4
+  },
+  "verified_on": "2026-12-05",
+  "issue": "2026-12",
+  "filters": {
+   "fails": [],
+   "hard_fails": [],
+   "score": 38,
+   "judged_on": "2026-12-05"
+  },
+  "status": "published",
+  "img": "/img/journal/gala-elton-john-oscar-party.webp",
+  "cat": "Благотворительность"
+ },
+ {
+  "id": "gala-robin-hood-benefit",
+  "sec": "charity",
+  "title": "Благотворительный вечер Robin Hood: $73 млн за одну ночь в Нью-Йорке",
+  "hook": "Крупнейший благотворительный вечер Нью-Йорка собирает больше 3 000 гостей. Билет стоит $5 000, все расходы фонда оплачивает его совет.",
+  "text": "Фонд Robin Hood с 1988 года вложил почти $3 млрд в программы против бедности в Нью-Йорке. Больше половины денег на гранты за год фонд собирает за один вечер в мае в Javits Center. Под вечер перестраивают больше 300 тысяч квадратных футов выставочного центра. 11 мая 2026 года пришли больше 3 000 гостей с Уолл-стрит, из шоу-бизнеса и медиа, выступали P!NK и The Lumineers, вечер собрал $73 млн. Рекорд вечера — $126 млн в 2022 году. Все накладные расходы покрывает совет фонда, поэтому все собранные деньги идут в программы: еда, жилье, образование, работа. Отдельный билет фонд продает за $5 000 через свою форму, в 2025 году билеты закончились.",
+  "geo": "США, Нью-Йорк",
+  "publication": "Robin Hood; BizBash",
+  "article_title": "May 12, 2026 Press Release",
+  "pub_date": "2026-05",
+  "source_url": "https://robinhood.org/news/robin-hood-endowment-launch-benefit-2026/",
+  "object_url": "https://www.robinhood.org/benefit/",
+  "facts": [
+   [
+    "Билет",
+    "$5 000, продажа через форму фонда"
+   ],
+   [
+    "Дата",
+    "май 2027, дату объявит фонд"
+   ],
+   [
+    "Место",
+    "Javits Center, Нью-Йорк"
+   ],
+   [
+    "Контакт",
+    "benefit@robinhood.org, +1 212-245-6570"
+   ]
+  ],
+  "repeat": "купить билеты или стол на вечер Robin Hood",
+  "make": "Orbiq может купить билеты через офис вечера Robin Hood, как только фонд откроет продажу на 2027 год.",
+  "fact": "Совет Robin Hood сам оплачивает все расходы фонда, поэтому все деньги с вечера уходят в программы.",
+  "for": "оба",
+  "theme": "благотворительность",
+  "archetype": "крупнейший городской благотворительный вечер",
+  "kind": "event",
+  "vis": "Манхэттен и Эмпайр-стейт-билдинг",
+  "img_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_%28cropped%29.jpg",
+  "img_page": "https://commons.wikimedia.org/wiki/File:View_of_Empire_State_Building_from_Rockefeller_Center_New_York_City_dllu_(cropped).jpg",
+  "img_credit": "Фото: Dllu, CC BY-SA 4.0, Wikimedia Commons",
+  "img_usage": "cc",
+  "last_seen": "2026-05",
+  "last_seen_url": "https://robinhood.org/news/robin-hood-endowment-launch-benefit-2026/",
+  "live": "active",
+  "live_note": "Ежегодный вечер; 11.05.2026 собрал $73 млн, страница benefit открыта, дата 2027 TBD",
+  "score": {
+   "R": 4,
+   "D": 4,
+   "I": 4,
+   "L": 5,
+   "V": 4
+  },
+  "verified_on": "2026-12-05",
+  "issue": "2026-12",
+  "filters": {
+   "fails": [],
+   "hard_fails": [],
+   "score": 37,
+   "judged_on": "2026-12-05"
+  },
+  "status": "published",
+  "img": "/img/journal/gala-robin-hood-benefit.webp",
+  "cat": "Благотворительность"
  }
 ]

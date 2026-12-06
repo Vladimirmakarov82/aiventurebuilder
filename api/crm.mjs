@@ -1372,6 +1372,34 @@ async function maybeBackup(force) {
 }
 get('backup/status', async (req, res) => { await need(req, 'owner.admin'); const l = ((await kv(['LRANGE', 'crm/bklog', '0', '9'])) || []).map(x => { const o = JSON.parse(x); return { at: o.at, ok: o.ok, keys: o.keys, bytes: o.bytes }; }); send(res, 200, { backups: l }); });
 post('backup/now', async (req, res) => { await need(req, 'owner.admin'); if (!(await rateLimit('crm-bk', 6, 60))) return send(res, 429, { error: 'Слишком часто' }); send(res, 200, await maybeBackup(true)); });
+// ===== воронка партнеров: лиды лидгена (api/_data/leads.json) + статусы Founder (crm/lead/<id>) + регистрации в кабинете
+const LEAD_STAGES = ['comment', 'reply', 'email', 'access', 'cabinet', 'product', 'deal', 'paid', 'lost'];
+function leadsFile() { try { return JSON.parse(fs.readFileSync(path.join(DIR, '_data', 'leads.json'), 'utf8')); } catch { return { leads: [] }; } }
+get('leads', async (req, res) => {
+  await need(req, 'owner.admin'); const f = leadsFile(); const base = f.leads || [];
+  const ov = await many(base.map(l => `crm/lead/${l.id}.json`));
+  const extra = (await setGet('crm/leadx')) || []; const ex = (await many(extra.map(i => `crm/lead/${i}.json`))).filter(Boolean);
+  const ps = (await many((await setGet('crm/plist')).map(i => `crm/p/${i}.json`))).filter(Boolean);
+  const byMail = {}; ps.forEach(p => { if (p.email) byMail[String(p.email).toLowerCase()] = p; });
+  const rows = base.map((l, i) => ({ ...l, ...(ov[i] || {}) })).concat(ex);
+  const used = new Set();
+  const out = rows.map(l => { const em = String(l.email || '').toLowerCase(); const p = em && byMail[em]; let stage = l.stage || 'comment';
+    if (p) { used.add(p.id); const auto = p.paid ? 'paid' : (p.product && p.product.summary) ? 'product' : (p.activated || p.lastSeen) ? 'cabinet' : 'access';
+      if (stage !== 'lost' && LEAD_STAGES.indexOf(auto) > LEAD_STAGES.indexOf(stage)) stage = auto; }
+    return { ...l, stage, pid: p ? p.id : '', lastSeen: p ? p.lastSeen : null, tier: p ? normTier(p.tier) : '' }; });
+  ps.filter(p => !used.has(p.id)).forEach(p => out.push({ id: 'p:' + p.id, name: p.name, email: p.email, src: p.invitedBy === 'self' ? 'self' : 'invite', stage: p.paid ? 'paid' : (p.product && p.product.summary) ? 'product' : (p.activated || p.lastSeen) ? 'cabinet' : 'access', at: String(p.created || '').slice(0, 10), pid: p.id, lastSeen: p.lastSeen, tier: normTier(p.tier), note: p.product && p.product.summary ? String(p.product.summary).slice(0, 300) : '' }));
+  send(res, 200, { updated: f.updated, stages: LEAD_STAGES, leads: out });
+});
+post('lead/set', async (req, res) => {
+  await need(req, 'owner.admin'); const b = await body(req); let id = String(b.id || '').slice(0, 80);
+  if (b.create) { id = 'm_' + rid(10); await setAdd('crm/leadx', id); }
+  if (!/^[\w.\-:]+$/.test(id) || id.startsWith('p:')) return send(res, 400, { error: 'Нет такого лида' });
+  const patch = {}; if (b.stage) { if (!LEAD_STAGES.includes(b.stage)) return send(res, 400, { error: 'Нет такого статуса' }); patch.stage = b.stage; }
+  ['name', 'email', 'note', 'next', 'url'].forEach(k => { if (b[k] != null) patch[k] = String(b[k]).slice(0, k === 'note' ? 2000 : 300); });
+  if (b.create) Object.assign(patch, { id, src: 'manual', at: nowIso().slice(0, 10), stage: patch.stage || 'email' });
+  const out = await update(`crm/lead/${id}.json`, (cur) => ({ doc: { ...(cur || {}), ...patch, upd: nowIso() } }));
+  await audit('owner', 'owner', 'lead_set', { id, stage: patch.stage || '' }); send(res, 200, { ok: true, lead: out.doc || patch });
+});
 get('partners', async (req, res) => {
   await need(req, 'owner.admin'); await maybeBackup(false).catch(() => {}); const ps = (await many((await setGet('crm/plist')).map(i => `crm/p/${i}.json`))).filter(Boolean); const out = [];
   for (const p of ps) { const n = (await setGet(`crm/cidx/p/${p.id}`)).length; const pf = await sget(`crm/pf/${p.id}.json`);

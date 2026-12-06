@@ -1,0 +1,434 @@
+{
+ "updated": "2026-12-06T18:30:00+03:00",
+ "leads": [
+  {
+   "id": "roman-ramahatma",
+   "name": "Роман",
+   "src": "threads",
+   "url": "",
+   "stage": "email",
+   "email": "ramahatma1@gmail.com",
+   "at": "2026-12-06",
+   "note": "Ответил на комментарий: «возможность уходит, уже, к сожалению» — объект из поста почти продан. Прислал почту для доступа. В Threads это @romanshumara или @roman.dubai.broker",
+   "next": "Выдать доступ в кабинет на ramahatma1@gmail.com и попросить следующие объекты"
+  },
+  {
+   "id": "zzador",
+   "name": "@zzador",
+   "src": "threads",
+   "url": "https://www.threads.com/@zzador",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "missis_realestate",
+   "name": "@missis_realestate",
+   "src": "threads",
+   "url": "https://www.threads.com/@missis_realestate",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "t_m_rieltor",
+   "name": "@t_m_rieltor",
+   "src": "threads",
+   "url": "https://www.threads.com/@t_m_rieltor",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "daiynbusiness",
+   "name": "@daiynbusiness",
+   "src": "threads",
+   "url": "https://www.threads.com/@daiynbusiness",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "pushkova_incannes",
+   "name": "@pushkova_incannes",
+   "src": "threads",
+   "url": "https://www.threads.com/@pushkova_incannes",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "dymo_dt",
+   "name": "@dymo_dt",
+   "src": "threads",
+   "url": "https://www.threads.com/@dymo_dt",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "roman.dubai.broker",
+   "name": "@roman.dubai.broker",
+   "src": "threads",
+   "url": "https://www.threads.com/@roman.dubai.broker",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "dana.seitayeva",
+   "name": "@dana.seitayeva",
+   "src": "threads",
+   "url": "https://www.threads.com/@dana.seitayeva",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "burjuy.invest",
+   "name": "@burjuy.invest",
+   "src": "threads",
+   "url": "https://www.threads.com/@burjuy.invest",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "safronov_aurum",
+   "name": "@safronov_aurum",
+   "src": "threads",
+   "url": "https://www.threads.com/@safronov_aurum",
+   "stage": "lost",
+   "at": "2026-12-03",
+   "note": "Коттеджи под Минском без цены. Владимир: не подходит"
+  },
+  {
+   "id": "atlas_newriga",
+   "name": "@atlas_newriga",
+   "src": "threads",
+   "url": "https://www.threads.com/@atlas_newriga",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "seffopulentia",
+   "name": "@seffopulentia",
+   "src": "threads",
+   "url": "https://www.threads.com/@seffopulentia",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "lara_borovska",
+   "name": "@lara_borovska",
+   "src": "threads",
+   "url": "https://www.threads.com/@lara_borovska",
+   "stage": "comment",
+   "at": "2026-12-03",
+   "note": ""
+  },
+  {
+   "id": "uya_astana",
+   "name": "@uya_astana",
+   "src": "threads",
+   "url": "https://www.threads.com/@uya_astana",
+   "stage": "comment",
+   "at": "2026-12-04",
+   "note": "Караоке-ресторан со зданием, 650 млн тг, закрытая продажа"
+  },
+  {
+   "id": "sayazhan.realtor",
+   "name": "@sayazhan.realtor",
+   "src": "threads",
+   "url": "https://www.threads.com/@sayazhan.realtor",
+   "stage": "comment",
+   "at": "2026-12-04",
+   "note": "Закрытая продажа здания 4500 м² в Алматы с прибылью, 3,5 млрд тг"
+  },
+  {
+   "id": "yulia_24_04",
+   "name": "@yulia_24_04",
+   "src": "threads",
+   "url": "https://www.threads.com/@yulia_24_04",
+   "stage": "comment",
+   "at": "2026-12-04",
+   "note": "Дистресс Address Bayview, 6,5 млн AED"
+  },
+  {
+   "id": "pvdmit",
+   "name": "@pvdmit",
+   "src": "threads",
+   "url": "https://www.threads.com/@pvdmit",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "gadzhimurad.strateg",
+   "name": "@gadzhimurad.strateg",
+   "src": "threads",
+   "url": "https://www.threads.com/@gadzhimurad.strateg",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "alex_vizi_club",
+   "name": "@alex_vizi_club",
+   "src": "threads",
+   "url": "https://www.threads.com/@alex_vizi_club",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "romanshumara",
+   "name": "@romanshumara",
+   "src": "threads",
+   "url": "https://www.threads.com/@romanshumara",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "isaeva_valusha",
+   "name": "@isaeva_valusha",
+   "src": "threads",
+   "url": "https://www.threads.com/@isaeva_valusha",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "gazpromstroy",
+   "name": "@gazpromstroy",
+   "src": "threads",
+   "url": "https://www.threads.com/@gazpromstroy",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "koshelev.estate",
+   "name": "Сергей Кошелев · GROSVILLE",
+   "src": "threads",
+   "url": "https://www.threads.com/@koshelev.estate",
+   "stage": "email",
+   "at": "2026-12-06",
+   "note": "Бутик-агентство премиальной недвижимости, Санкт-Петербург. Сооснователи Алексей Тюлькин и Сергей Кошелев. Ответил на комментарий и прислал почту 06.12",
+   "email": "info@grosville.ru",
+   "company": "GROSVILLE",
+   "site": "https://grosville.ru",
+   "next": "Выдать доступ в кабинет на info@grosville.ru"
+  },
+  {
+   "id": "arturogatti_z",
+   "name": "@arturogatti_z",
+   "src": "threads",
+   "url": "https://www.threads.com/@arturogatti_z",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "bell.rielt",
+   "name": "@bell.rielt",
+   "src": "threads",
+   "url": "https://www.threads.com/@bell.rielt",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "pavelaliushkin",
+   "name": "@pavelaliushkin",
+   "src": "threads",
+   "url": "https://www.threads.com/@pavelaliushkin",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "aidaralmagambetov",
+   "name": "@aidaralmagambetov",
+   "src": "threads",
+   "url": "https://www.threads.com/@aidaralmagambetov",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "dmitrijburmistr",
+   "name": "@dmitrijburmistr",
+   "src": "threads",
+   "url": "https://www.threads.com/@dmitrijburmistr",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "mikhailovich_capital",
+   "name": "@mikhailovich_capital",
+   "src": "threads",
+   "url": "https://www.threads.com/@mikhailovich_capital",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "nurgulya_gg",
+   "name": "@nurgulya_gg",
+   "src": "threads",
+   "url": "https://www.threads.com/@nurgulya_gg",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "absattar.k",
+   "name": "@absattar.k",
+   "src": "threads",
+   "url": "https://www.threads.com/@absattar.k",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "ptgbrand",
+   "name": "@ptgbrand",
+   "src": "threads",
+   "url": "https://www.threads.com/@ptgbrand",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "sergio_del_mare",
+   "name": "@sergio_del_mare",
+   "src": "threads",
+   "url": "https://www.threads.com/@sergio_del_mare",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "sweetdi_",
+   "name": "@sweetdi_",
+   "src": "threads",
+   "url": "https://www.threads.com/@sweetdi_",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "nazarov.aleksandr",
+   "name": "@nazarov.aleksandr",
+   "src": "threads",
+   "url": "https://www.threads.com/@nazarov.aleksandr",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "mba.cre",
+   "name": "@mba.cre",
+   "src": "threads",
+   "url": "https://www.threads.com/@mba.cre",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "alesya.most",
+   "name": "@alesya.most",
+   "src": "threads",
+   "url": "https://www.threads.com/@alesya.most",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "pravo_dubai",
+   "name": "@pravo_dubai",
+   "src": "threads",
+   "url": "https://www.threads.com/@pravo_dubai",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "alex_roi_counter",
+   "name": "@alex_roi_counter",
+   "src": "threads",
+   "url": "https://www.threads.com/@alex_roi_counter",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "andrey.plakhotnyuk",
+   "name": "@andrey.plakhotnyuk",
+   "src": "threads",
+   "url": "https://www.threads.com/@andrey.plakhotnyuk",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "arbitr39",
+   "name": "@arbitr39",
+   "src": "threads",
+   "url": "https://www.threads.com/@arbitr39",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "zhumadil.kadyr",
+   "name": "@zhumadil.kadyr",
+   "src": "threads",
+   "url": "https://www.threads.com/@zhumadil.kadyr",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "land_pick",
+   "name": "@land_pick",
+   "src": "threads",
+   "url": "https://www.threads.com/@land_pick",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "zyimmocapital",
+   "name": "@zyimmocapital",
+   "src": "threads",
+   "url": "https://www.threads.com/@zyimmocapital",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "ermolaevlive",
+   "name": "@ermolaevlive",
+   "src": "threads",
+   "url": "https://www.threads.com/@ermolaevlive",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  },
+  {
+   "id": "polezinsv_",
+   "name": "@polezinsv_",
+   "src": "threads",
+   "url": "https://www.threads.com/@polezinsv_",
+   "stage": "comment",
+   "at": "2026-12-05",
+   "note": ""
+  }
+ ]
+}

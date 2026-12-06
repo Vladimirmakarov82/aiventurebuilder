@@ -552,7 +552,7 @@ function initials(n){return String(n||'?').trim().slice(0,1).toUpperCase()}
 
 /* ================= Каркас ================= */
 function navItems(){
-  if(isOwner())return [['partners','Партнеры','handshake'],['inbox','Входящие','inbox'],['asks','Запросы клиентов','msg'],['mine','Мои клиенты','users'],['clients','Вся сеть','chart'],['catalog','Каталог','spark'],['reviews','Проверки','shield'],['archive','Архив','archive'],['audit','Журнал','list'],['notify','Уведомления','bell']];
+  if(isOwner())return [['leads','Воронка','chart'],['partners','Партнеры','handshake'],['inbox','Входящие','inbox'],['asks','Запросы клиентов','msg'],['mine','Мои клиенты','users'],['clients','Вся сеть','chart'],['catalog','Каталог','spark'],['reviews','Проверки','shield'],['archive','Архив','archive'],['audit','Журнал','list'],['notify','Уведомления','bell']];
   var t=ptier();
   if(t==='networker')return [['site','Мой сайт','spark'],['clients','Мои клиенты','users'],['reco','Рекомендации','gift'],['asym','Асимметрии','star'],['help','Помощник','note']];
   return [['site','Мой сайт','spark'],['fit','Лиды','spark'],['clients','Мои клиенты','users'],['reco','Рекомендации','gift'],['asym','Асимметрии','star'],['help','Помощник','note']]}
@@ -1058,6 +1058,34 @@ function vNotify(){
     $$('[data-tgp]',m).forEach(function(c){c.addEventListener('change',function(){var o={};$$('[data-tgp]',m).forEach(function(x){o[x.getAttribute('data-tgp')]=x.checked});api('tg/events',{on:o}).then(function(){toast('Сохранено')}).catch(function(e){toast(e.message,'alert')})})})});
 }
 
+
+/* ================= Владелец: воронка партнеров ================= */
+var LST={comment:['Комментарий',''],reply:['Ответил','warn'],email:['Прислал почту','warn'],access:['Доступ выдан','dark'],cabinet:['В кабинете','ok'],product:['Продукт заведен','ok'],deal:['Сделка в работе','ok'],paid:['Оплатил','ok'],lost:['Отказ','line']};
+var LORD=['email','reply','access','cabinet','product','deal','paid','comment','lost'];
+function vLeads(){
+  loading('leads');
+  return api('leads').then(function(r){var L=r.leads||[];S.leads=L;var f=S.lf||'work';
+    var cnt={};L.forEach(function(x){cnt[x.stage]=(cnt[x.stage]||0)+1});
+    var work=function(x){return ['reply','email','access'].indexOf(x.stage)>=0};
+    var vis=L.filter(function(x){return f==='all'?true:f==='work'?work(x):x.stage===f}).sort(function(a,b){return LORD.indexOf(a.stage)-LORD.indexOf(b.stage)||String(b.at||'').localeCompare(String(a.at||''))});
+    var chips='<div class="row lchips" style="gap:8px;flex-wrap:wrap;margin-bottom:16px">'+[['work','Ждут действия',L.filter(work).length]].concat(['comment','reply','email','access','cabinet','product','deal','paid','lost'].map(function(k){return [k,LST[k][0],cnt[k]||0]})).concat([['all','Все',L.length]]).map(function(c){return '<button type="button" class="chip lch'+(f===c[0]?' on':'')+'" data-lf="'+c[0]+'">'+E(c[1])+' <b class="num">'+c[2]+'</b></button>'}).join('')+'</div>';
+    var opts=Object.keys(LST).map(function(k){return [k,LST[k][0]]});
+    var rows=vis.map(function(x,i){var st=LST[x.stage]||[x.stage,''];var auto=String(x.id).indexOf('p:')===0;
+      return '<div class="card rv lrow" style="--i:'+i+'"><div class="lr-a"><b>'+(x.url?'<a href="'+E(x.url)+'" target="_blank" rel="noopener">'+E(x.name)+'</a>':E(x.name))+'</b>'+
+        (x.email?'<small class="mu lr-m">'+E(x.email)+'</small>':'')+(x.site?'<a class="mu lr-m" href="'+E(x.site)+'" target="_blank" rel="noopener">'+E(x.site.replace(/^https?:\/\//,''))+'</a>':'')+
+        '<small class="mu lr-m">'+(x.src==='threads'?'Threads':x.src==='self'?'Сам зарегистрировался':x.src==='manual'?'Добавлен вручную':'Приглашение')+(x.at?' · '+E(fmtDate(x.at)):'')+(x.lastSeen?' · заходил '+E(relDay(x.lastSeen)):'')+'</small></div>'+
+        '<div class="lr-b">'+(x.note?'<p>'+E(x.note)+'</p>':'')+(x.next&&['email','reply','access'].indexOf(x.stage)>=0?'<p class="lr-n">'+ic('ar')+'<span>'+E(x.next)+'</span></p>':'')+'</div>'+
+        '<div class="lr-c"><span class="chip '+st[1]+'">'+E(st[0])+'</span>'+(auto?'':sel('st',opts,x.stage,null,'data-lid="'+E(x.id)+'" aria-label="Статус"'))+
+        (x.stage==='email'&&x.email&&!x.pid?btn('Выдать доступ','sm pri','data-lacc="'+E(x.id)+'"','send'):'')+(x.pid?'<a class="btn sm soft" href="#/partner/'+E(x.pid)+'">'+ic('al')+'<span>Кабинет</span></a>':'')+'</div></div>'}).join('');
+    page('leads',hd('Только Founder Orbiq · обновлено '+E(fmtDate(r.updated,true)),'Воронка партнеров',btn('Добавить лид','pri mag','data-ladd="1"','plus'))+chips+'<div class="lgrid">'+(rows||'<p class="mu">В этом статусе никого</p>')+'</div>',function(m){
+      $$('[data-lf]',m).forEach(function(b){b.addEventListener('click',function(){S.lf=b.getAttribute('data-lf');vLeads()})});
+      $$('[data-lid]',m).forEach(function(s2){s2.addEventListener('change',function(){api('lead/set',{id:s2.getAttribute('data-lid'),stage:s2.value}).then(function(){toast('Статус: '+LST[s2.value][0]);vLeads()}).catch(function(e){toast(e.message,'alert')})})});
+      $$('[data-lacc]',m).forEach(function(b){b.addEventListener('click',function(){var x=(S.leads||[]).find(function(y){return y.id===b.getAttribute('data-lacc')})||{};inviteSheet2();setTimeout(function(){var n=$('#pin'),e=$('#pie');if(n)n.value=String(x.name||'').split(/[ ·]/)[0].replace('@','');if(e)e.value=x.email||''},80)})});
+      var ad=$('[data-ladd]',m);if(ad)ad.addEventListener('click',function(){var el=sheet('<div class="kick">Воронка</div><h2>Новый лид</h2><form class="stack" id="lnf"><div class="grid2"><div class="fld"><label for="lnn">Имя</label><input class="in" id="lnn" required></div><div class="fld"><label for="lne">Почта</label><input class="in" id="lne" type="email"></div></div><div class="fld"><label for="lnu">Ссылка: Threads, Telegram, сайт</label><input class="in" id="lnu"></div><div class="fld"><label for="lnt">Заметка</label><textarea class="in" id="lnt" rows="3"></textarea></div><div class="row">'+btn('Добавить','pri','type="submit"','plus')+'</div></form>');
+        $('#lnf',el).addEventListener('submit',function(e){e.preventDefault();api('lead/set',{create:1,name:$('#lnn').value,email:$('#lne').value,url:$('#lnu').value,note:$('#lnt').value,stage:$('#lne').value?'email':'reply'}).then(function(){closeSheet();toast('Лид добавлен');vLeads()}).catch(function(e2){toast(e2.message,'alert')})})});
+    });
+  }).catch(function(e){page('leads',errBox(e))});
+}
 /* ================= Владелец: партнеры ================= */
 function pStatus(p){if(p.suspended)return '<span class="chip err">Приостановлен</span>';var iv=p.invite||{};
   if(p.activated||iv.status==='used')return '<span class="chip ok">Активен</span>';
@@ -2066,14 +2094,14 @@ function vPartner(args){var pid=(args||[])[0];loading('partners');
 }
 
 /* ================= Маршруты и запуск ================= */
-var ROUTES={mine:function(){return vClients('mine')},fit:vFit,product:vProduct,status:vStatus,clients:function(){return vClients('clients')},'new':vNew2,c:vCard,plans:vPlans,requests:vRequests,notify:vNotify,
+var ROUTES={leads:vLeads,mine:function(){return vClients('mine')},fit:vFit,product:vProduct,status:vStatus,clients:function(){return vClients('clients')},'new':vNew2,c:vCard,plans:vPlans,requests:vRequests,notify:vNotify,
   partners:vPartners,partner:vPartner,help:vHelp,asym:vAsym,reco:vReco,asks:vAsks,site:vSite,inbox:vInbox,catalog:vCatalog,reviews:vReviews,archive:vArchive,audit:vAudit};
-var OWNER_ONLY={partner:1,partners:1,inbox:1,reviews:1,archive:1,audit:1,catalog:1,mine:1};
+var OWNER_ONLY={leads:1,partner:1,partners:1,inbox:1,reviews:1,archive:1,audit:1,catalog:1,mine:1};
 function render(){
   stopRec();closeSheet();
   if(S.me&&S.me.needKey)return vKey();if(!S.me||!S.me.role)return vLogin();
   var h=location.hash.replace(/^#\/?/,'').split('?')[0];var parts=h.split('/').filter(Boolean);
-  var r=parts[0];if(!r||r==='login'){location.replace('#/'+(isOwner()?'partners':ptier()==='networker'?'site':'fit'));return}
+  var r=parts[0];if(!r||r==='login'){location.replace('#/'+(isOwner()?'leads':ptier()==='networker'?'site':'fit'));return}
   if(gated(r))return vGate(r);
   if(OWNER_ONLY[r]&&!isOwner())r='clients';if(r==='plans'&&isOwner())r='mine';
   if(r==='demand'||r==='portfolio'||r==='tariff')r=isOwner()?'mine':(r==='demand'?'fit':'status');

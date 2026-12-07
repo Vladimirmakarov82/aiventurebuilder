@@ -95,6 +95,42 @@
    "topic": "билеты",
    "active": false,
    "note": "мертвый с 2024"
+  },
+  {
+   "channel": "autommc",
+   "topic": "проверен 07.12",
+   "active": false,
+   "note": "последний пост 16.09.2026"
+  },
+  {
+   "channel": "AutoTrends82",
+   "topic": "проверен 07.12",
+   "active": false,
+   "note": "мертвый с 2024"
+  },
+  {
+   "channel": "birkinkelly",
+   "topic": "проверен 07.12",
+   "active": false,
+   "note": "мертвый с 2024"
+  },
+  {
+   "channel": "rarewatches",
+   "topic": "проверен 07.12",
+   "active": false,
+   "note": "последний пост 28.11.2025"
+  },
+  {
+   "channel": "elitnaya_nedvizhimost",
+   "topic": "проверен 07.12",
+   "active": false,
+   "note": "мертвый с 2021"
+  },
+  {
+   "channel": "dubai_distress",
+   "topic": "проверен 07.12",
+   "active": false,
+   "note": "мертвый с 2024"
   }
  ],
  "facebook_groups": [],
@@ -114,6 +150,14 @@
   {
    "url": "https://moregroupestate.ru/pereustupki/",
    "note": "переуступки Пхукет, дисконт к застройщику до 34%, без дат, обновляется редко"
+  },
+  {
+   "url": "https://birkinbagstock.com/",
+   "note": "блок Best Value Right Now на главной, снимок на дату; продавцы-магазины, дат листинга нет"
+  },
+  {
+   "url": "https://www.yahoo.com/ (новости price cut пентхаусов NYC)",
+   "note": "свежие снижения у знаменитостей; дисконт к запросу, не к рынку"
   }
  ],
  "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"

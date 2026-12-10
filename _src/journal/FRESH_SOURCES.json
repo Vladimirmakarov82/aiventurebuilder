@@ -28,7 +28,7 @@
    "channel": "torgiruMsk",
    "topic": "торги по банкротству Москва",
    "active": true,
-   "note": "подборки без цен в превью"
+   "note": "ГЛАВНЫЙ для квартир со скидкой: пост «Топ снижений недели» (пн) с этапами торгов на понижение; посты-лоты не читаются в t.me/s (медиа), адрес и этапы искать по названию"
   },
   {
    "channel": "oskelly",
@@ -131,6 +131,60 @@
    "topic": "проверен 07.12",
    "active": false,
    "note": "мертвый с 2024"
+  },
+  {
+   "channel": "hermes_reseller",
+   "topic": "Hermes Birkin/Kelly, шоу-рум Москва, цены в $",
+   "active": true,
+   "note": "ресейлер, цены около рынка; 2-3 поста в неделю"
+  },
+  {
+   "channel": "SellBuy_Couture",
+   "topic": "ресейл Hermes и люкса Москва",
+   "active": true,
+   "note": "ресейлер; бывают срочные продажи Kelly с дедлайном; дублирует hermesoriginalentrupy"
+  },
+  {
+   "channel": "hermesoriginalentrupy",
+   "topic": "Hermes Москва",
+   "active": false,
+   "note": "зеркало SellBuy_Couture"
+  },
+  {
+   "channel": "thecultt",
+   "topic": "магазин ресейла THE CULTT",
+   "active": true,
+   "note": "подборки новинок с ценами, магазин; Kelly/Birkin изредка ниже рынка"
+  },
+  {
+   "channel": "sale_2_automobil",
+   "topic": "конфискат авто",
+   "active": false,
+   "note": "мошенничество: предоплата на карту"
+  },
+  {
+   "channel": "autoclassikone",
+   "topic": "классика",
+   "active": false,
+   "note": "последний пост 02.10.2025"
+  },
+  {
+   "channel": "garageretrocars",
+   "topic": "ретро",
+   "active": false,
+   "note": "последний пост 31.12.2025"
+  },
+  {
+   "channel": "swisswatchtrade",
+   "topic": "часы",
+   "active": false,
+   "note": "последний пост 26.08.2025"
+  },
+  {
+   "channel": "hermes_birkin_kelly",
+   "topic": "Hermes",
+   "active": false,
+   "note": "последний пост 20.05.2026"
   }
  ],
  "facebook_groups": [],
@@ -158,6 +212,14 @@
   {
    "url": "https://www.yahoo.com/ (новости price cut пентхаусов NYC)",
    "note": "свежие снижения у знаменитостей; дисконт к запросу, не к рынку"
+  },
+  {
+   "url": "https://www.torgi-ru.ru/katalog/filter/Москва+18+to-SALE/",
+   "note": "каталог квартир Москвы с торгов (71 стр.), сайт отдает cookie-заглушку; агенту доступ запрещен политикой, использовать только через канал torgiruMsk и поиск"
+  },
+  {
+   "url": "https://www.classicdriver.com/en/article/cars/",
+   "note": "еженедельная пятерка коллекционных авто у дилеров, без дисконтов"
   }
  ],
  "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"

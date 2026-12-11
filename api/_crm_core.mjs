@@ -255,7 +255,7 @@ export const TIERS = ['new', 'basic', 'paid'];
 export const normTier = (t) => t === 'candidate' ? 'new' : t === 'trial' ? 'basic' : TIERS.includes(t) ? t : 'new';
 export function effTier(p, now = Date.now()) {
   if (!p) return null;
-  if (p.kind === 'networker') return normTier(p.tier) === 'new' ? 'networker_new' : 'networker'; // до 50 готовых карточек и проверки — как новый партнер
+  if (p.kind === 'networker' || p.kind === 'concierge') return normTier(p.tier) === 'new' ? 'networker_new' : 'networker'; // до 50 готовых карточек и проверки — как новый партнер
   const t = normTier(p.tier);
   if (t === 'paid') {
     const pd = p.paid || {};

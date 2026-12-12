@@ -241,6 +241,10 @@
   },
   "rewrites": [
     {
+      "source": "/j/:c([a-z0-9]{6})",
+      "destination": "/api/crm/?r=lg/go&c=:c"
+    },
+    {
       "source": "/:name([a-z][a-z0-9-]{1,23})",
       "destination": "/api/crm/?r=site/go&n=:name"
     },

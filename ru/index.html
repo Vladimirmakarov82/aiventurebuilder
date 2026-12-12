@@ -1103,4 +1103,5 @@ function op(ev){ev&&ev.preventDefault();last=d.activeElement;m.hidden=false;requ
 function cl(){m.classList.remove('on');setTimeout(function(){m.hidden=true;last&&last.focus&&last.focus()},250)}
 d.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href$="/partners/"],a[href$="/partners"]');if(a&&!/(^|; )opp_ok=1/.test(d.cookie))op(ev)});
 m.addEventListener('click',function(ev){if(ev.target===m||ev.target.closest('[data-inv-x]'))cl()});d.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden)cl()});
-if(location.hash==='#partners'){history.replaceState(null,'',location.pathname+location.search);op()}})();</script></body></html>
+if(location.hash==='#partners'){history.replaceState(null,'',location.pathname+location.search);op()}})();</script><script id="lg-src">(function(){try{var m=document.cookie.match(/(?:^|;\s*)oj_src=([a-z0-9]{6})/);if(!m)return;[].forEach.call(document.querySelectorAll('a[href*="Orbiqgroup_bot?start=apply"]'),function(a){a.href=a.href.replace(/start=apply(_[a-z0-9]{6})?/,"start=apply_"+m[1])})}catch(e){}})();</script>
+</body></html>

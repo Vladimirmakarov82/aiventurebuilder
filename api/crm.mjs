@@ -323,7 +323,7 @@ post('auth/signup', async (req, res) => { // саморегистрация па
     if (await createNX(`crm/pidx/${sha(email).slice(0, 32)}`, id)) {
       const noProd = role === 'clients' || role === 'concierge'; const cats = noProd ? [] : [b.cat];
       const product = noProd ? null : cleanProduct({ summary: String(b.about || '').slice(0, 600), categories: cats });
-      const p = { id, email, name, tier: 'new', kind: role === 'clients' ? 'networker' : role === 'concierge' ? 'concierge' : 'supplier', role, product, suspended: false, sessVer: 1, created: nowIso(), invitedBy: 'self', categories: cats, tg: {}, ical: {}, paid: null, activated: null, lastSeen: null, contact: { phone: phoneOf(b.phone), tg: '' } };
+      const p = { id, email, name, tier: 'new', kind: role === 'clients' ? 'networker' : role === 'concierge' ? 'concierge' : 'supplier', role, product, suspended: false, sessVer: 1, created: nowIso(), invitedBy: 'self', src: lgSrc(req) || null, categories: cats, tg: {}, ical: {}, paid: null, activated: null, lastSeen: null, contact: { phone: phoneOf(b.phone), tg: '' } };
       await sput(`crm/p/${id}.json`, p); await setAdd('crm/plist', id); if (product) await pushHist(id, 'product', null, product, 'саморегистрация');
       await audit('partner', id, 'partner_signup', { cat: b.cat || null, role }); pid = id;
       await aplOwner(`Новый партнер зарегистрировался в кабинете: ${name} · ${email}\nРоль: ${role === 'clients' ? 'Агент' : role === 'concierge' ? 'Консьерж' : 'Партнер'}${b.cat && CATS[b.cat] ? ' · ' + CATS[b.cat] : ''}\nCRM → Партнеры`).catch(() => {});
@@ -1298,6 +1298,46 @@ get('cc/list', async (req, res) => { // опубликованные консь�
   send(res, 200, { items: ps.map(p => { const pg = ccClean(p.cc.page); return { slug: p.site.slug, name: String(p.name || '').split(/\s+/)[0], headline: pg.headline, cities: pg.cities, hero: pg.hero, cases: pg.cases.length }; }) });
 });
 
+// ===== лидген: короткие ссылки комментариев и атрибуция регистраций =====
+// Каждый комментарий получает свою ссылку /j/<code>. Клик ставит cookie oj_src; регистрация на сайте и заявка в боте сохраняют src.
+const LG_CODE = /^[a-z0-9]{6}$/;
+const LG_TARGETS = ['/journal/asymmetry/', '/journal/', '/', '/#partners', '/crm/?signup=1', '/journal/c/?demo=1'];
+const lgSrc = (req) => { const v = String(cookies(req).oj_src || ''); return LG_CODE.test(v) ? v : ''; };
+post('lg/mk', async (req, res) => { // только Founder/ops: ссылка под конкретный комментарий
+  await need(req, 'owner.admin'); const b = await body(req);
+  const v = String(b.v || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 24); if (!v) return send(res, 400, { error: 'v: id варианта текста' });
+  const target = LG_TARGETS.includes(b.target) ? b.target : '/journal/asymmetry/';
+  let code = ''; for (let i = 0; i < 5 && !code; i++) { const c = rid(12).toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 6); if (c.length === 6 && !(await sget(`crm/lg/c/${c}`))) code = c; }
+  if (!code) return send(res, 500, { error: 'Код не создан, повтор' });
+  const rec = { code, v, seg: String(b.seg || '').slice(0, 24), author: String(b.author || '').replace(/^@/, '').slice(0, 40), post: String(b.post || '').slice(0, 200), target, at: nowIso(), clicks: 0, uniq: 0 };
+  await sput(`crm/lg/c/${code}`, rec); await setAdd('crm/lg/list', code); send(res, 200, { ok: true, code, url: `https://${String(req.headers.host || 'orbiqgroup.com')}/j/${code}` });
+});
+post('lg/meta', async (req, res) => { // только Founder/ops: id ответа в Threads и реакция под ним (ответы, лайки)
+  await need(req, 'owner.admin'); const b = await body(req); const code = String(b.code || ''); if (!LG_CODE.test(code)) return send(res, 400, { error: 'code' });
+  const out = await update(`crm/lg/c/${code}`, (d) => d ? { doc: { ...d, reply: String(b.reply || d.reply || '').slice(0, 40), permalink: String(b.permalink || d.permalink || '').slice(0, 200), likes: Number.isFinite(+b.likes) ? +b.likes : d.likes, replies: Number.isFinite(+b.replies) ? +b.replies : d.replies, neg: b.neg != null ? !!b.neg : d.neg } } : { err: 1 });
+  if (out.err) return send(res, 404, { error: 'Код не найден' }); send(res, 200, { ok: true });
+});
+get('lg/go', async (req, res) => { // переход по ссылке из комментария
+  const code = String(query(req).get('c') || '').toLowerCase(); const rec = LG_CODE.test(code) && await sget(`crm/lg/c/${code}`);
+  if (!rec) return redirect(res, '/journal/asymmetry/');
+  const ua = String(req.headers['user-agent'] || ''); const bot = /bot|crawl|spider|preview|facebookexternalhit|meta-externalagent|threads|telegram|whatsapp|slack|discord|curl|python/i.test(ua);
+  if (!bot) { const first = await rateLimit(`lg-u:${code}:${sha(ipOf(req) + ua).slice(0, 16)}`, 1, 7 * 1440); await update(`crm/lg/c/${code}`, (d) => d ? { doc: { ...d, clicks: (d.clicks || 0) + 1, uniq: (d.uniq || 0) + (first ? 1 : 0), lastClick: nowIso() } } : { err: 1 }).catch(() => {});
+    const prev = res.getHeader('Set-Cookie') || []; res.setHeader('Set-Cookie', [].concat(prev, `oj_src=${code}; Path=/; Secure; SameSite=Lax; Max-Age=${30 * 86400}`)); }
+  redirect(res, rec.target);
+});
+get('lg/stats', async (req, res) => { // только Founder/ops: воронка по каждому комментарию и варианту
+  await need(req, 'owner.admin');
+  const codes = await setGet('crm/lg/list').catch(() => []); const recs = (await many(codes.map(c => `crm/lg/c/${c}`))).filter(Boolean);
+  const pids = await setGet('crm/plist').catch(() => []); const ps = (await many(pids.map(id => `crm/p/${id}.json`))).filter(p => p && p.src);
+  const chats = await setGet('crm/apl/list').catch(() => []); const apl = (await many(chats.map(ch => aplKey(ch)))).filter(a => a && a.a && a.a.src);
+  const conv = {}; const add = (c, k) => { conv[c] = conv[c] || { signups: 0, apl: 0, aplEmail: 0, active: 0 }; conv[c][k]++; };
+  ps.forEach(p => { add(p.src, 'signups'); if (p.lastSeen || p.onbDone) add(p.src, 'active'); }); apl.forEach(a => { add(a.a.src, 'apl'); if (a.a.email) add(a.a.src, 'aplEmail'); });
+  const items = recs.map(r => ({ ...r, ...(conv[r.code] || { signups: 0, apl: 0, aplEmail: 0, active: 0 }) }));
+  const byV = {}; items.forEach(r => { const k = r.v + '|' + (r.seg || '-'); const x = byV[k] = byV[k] || { v: r.v, seg: r.seg || '', comments: 0, clicks: 0, uniq: 0, signups: 0, apl: 0, aplEmail: 0, likes: 0, replies: 0, neg: 0 }; x.comments++; ['clicks', 'uniq', 'signups', 'apl', 'aplEmail', 'likes', 'replies'].forEach(f => { x[f] += +r[f] || 0; }); if (r.neg) x.neg++; });
+  const unattributed = { signups: (await many(pids.map(id => `crm/p/${id}.json`))).filter(p => p && !p.src && p.created && Date.now() - Date.parse(p.created) < 7 * 864e5).length };
+  send(res, 200, { variants: Object.values(byV), items, unattributed, at: nowIso() });
+});
+
 // ===== партнеры (owner) =====
 const pinvLink = (req, tok) => `https://${linkHost(req)}/api/crm?r=pinv/accept&t=${tok}`;
 async function issuePinv(req, p, noMail) {
@@ -1923,7 +1963,8 @@ async function aplHandle(req, m) {
     if (d && d.status === 'open' && d.a && d.a.email) { if (!(await rateLimit('apl-mail:' + chat, 3, 1440))) return aplSay(chat, 'Письмо уже отправлено. Повтор завтра.'); await aplMail(req, d); return aplSay(chat, aplSent(d.a.email)); }
     if (d && d.status === 'rejected') return aplSay(chat, 'Сейчас страница для партнеров Orbiq закрыта для вашего профиля.');
     if (!(await rateLimit('apl-start:' + chat, 5, 1440))) return;
-    d = { chat, code: (d && d.code) || rid(8), step: 'about', a: { tg: String((m.from && m.from.username) || '').slice(0, 32) }, status: 'draft', at: nowIso() };
+    const sm = /^\/start\s+apply_([a-z0-9]{6})$/.exec(text); const src = (sm && sm[1]) || (d && d.a && d.a.src) || '';
+    d = { chat, code: (d && d.code) || rid(8), step: 'about', a: { tg: String((m.from && m.from.username) || '').slice(0, 32), ...(src ? { src } : {}) }, status: 'draft', at: nowIso() };
     await sput(k, d); await setAdd('crm/apl/list', String(chat)); await sput(`crm/aplc/${d.code}`, String(chat));
     return aplSay(chat, `${APL_HI}\n\n${APL_Q1}`);
   }

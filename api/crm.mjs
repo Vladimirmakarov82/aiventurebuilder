@@ -1318,12 +1318,23 @@ post('lg/meta', async (req, res) => { // только Founder/ops: id ответ
   if (out.err) return send(res, 404, { error: 'Код не найден' }); send(res, 200, { ok: true });
 });
 get('lg/go', async (req, res) => { // переход по ссылке из комментария
-  const code = String(query(req).get('c') || '').toLowerCase(); const rec = LG_CODE.test(code) && await sget(`crm/lg/c/${code}`);
-  if (!rec) return redirect(res, '/journal/asymmetry/');
+  const code = String(query(req).get('c') || '').toLowerCase(); if (!LG_CODE.test(code)) return redirect(res, '/journal/asymmetry/');
+  let rec = await sget(`crm/lg/c/${code}`); const tq = String(query(req).get('to') || ''); // код может создать сам агент лидгена: запись появляется при первом переходе
+  if (!rec) { if (!(await rateLimit('lg-new:' + ipOf(req), 20, 60))) return redirect(res, '/journal/asymmetry/'); rec = { code, v: '', seg: '', target: LG_TARGETS.includes(tq) ? tq : '/journal/asymmetry/', at: nowIso(), clicks: 0, uniq: 0, auto: true }; await sput(`crm/lg/c/${code}`, rec); await setAdd('crm/lg/list', code); }
   const ua = String(req.headers['user-agent'] || ''); const bot = /bot|crawl|spider|preview|facebookexternalhit|meta-externalagent|threads|telegram|whatsapp|slack|discord|curl|python/i.test(ua);
   if (!bot) { const first = await rateLimit(`lg-u:${code}:${sha(ipOf(req) + ua).slice(0, 16)}`, 1, 7 * 1440); await update(`crm/lg/c/${code}`, (d) => d ? { doc: { ...d, clicks: (d.clicks || 0) + 1, uniq: (d.uniq || 0) + (first ? 1 : 0), lastClick: nowIso() } } : { err: 1 }).catch(() => {});
     const prev = res.getHeader('Set-Cookie') || []; res.setHeader('Set-Cookie', [].concat(prev, `oj_src=${code}; Path=/; Secure; SameSite=Lax; Max-Age=${30 * 86400}`)); }
   redirect(res, rec.target);
+});
+get('lg/pub', async (req, res) => { // только числа по известным кодам: переходы и регистрации, без имен и контактов
+  if (!(await rateLimit('lg-pub:' + ipOf(req), 60, 60))) return send(res, 429, { error: 'Много запросов' });
+  const codes = [...new Set(String(query(req).get('codes') || '').toLowerCase().split(',').filter(c => LG_CODE.test(c)))].slice(0, 300); if (!codes.length) return send(res, 400, { error: 'codes: список кодов через запятую' });
+  const recs = await many(codes.map(c => `crm/lg/c/${c}`)); const want = new Set(codes);
+  const pids = await setGet('crm/plist').catch(() => []); const ps = (await many(pids.map(id => `crm/p/${id}.json`))).filter(p => p && want.has(p.src));
+  const chats = await setGet('crm/apl/list').catch(() => []); const apl = (await many(chats.map(ch => aplKey(ch)))).filter(x => x && x.a && want.has(x.a.src));
+  const out = {}; codes.forEach((c, i) => { const r = recs[i] || {}; out[c] = { clicks: r.clicks || 0, uniq: r.uniq || 0, signups: 0, active: 0, apl: 0, aplEmail: 0 }; });
+  ps.forEach(p => { out[p.src].signups++; if (p.lastSeen) out[p.src].active++; }); apl.forEach(x => { out[x.a.src].apl++; if (x.a.email) out[x.a.src].aplEmail++; });
+  send(res, 200, { codes: out, at: nowIso() });
 });
 get('lg/stats', async (req, res) => { // только Founder/ops: воронка по каждому комментарию и варианту
   await need(req, 'owner.admin');

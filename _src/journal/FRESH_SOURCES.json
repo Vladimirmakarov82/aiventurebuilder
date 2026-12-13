@@ -185,6 +185,30 @@
    "topic": "Hermes",
    "active": false,
    "note": "последний пост 20.05.2026"
+  },
+  {
+   "channel": "DubaiDistressDeals",
+   "topic": "Дубай distress на русском",
+   "active": true,
+   "note": "добавлен 13.12; дисконт в посте часто не раскрыт"
+  },
+  {
+   "channel": "luxury_watches_sale",
+   "topic": "проверен 13.12",
+   "active": false,
+   "note": "последний пост 18.04.2025"
+  },
+  {
+   "channel": "chrono24ru",
+   "topic": "проверен 13.12",
+   "active": false,
+   "note": "последний пост 12.02.2024"
+  },
+  {
+   "channel": "watchanalytics",
+   "topic": "проверен 13.12",
+   "active": false,
+   "note": "последний пост 22.07.2024"
   }
  ],
  "facebook_groups": [],
@@ -220,6 +244,22 @@
   {
    "url": "https://www.classicdriver.com/en/article/cars/",
    "note": "еженедельная пятерка коллекционных авто у дилеров, без дисконтов"
+  },
+  {
+   "url": "https://lenta.ru/rubrics/auto/ (Авторынок)",
+   "note": "ежедневные новости о редких авто на продажу в России, ссылки на объявления не даются; уровень обычно слабый"
+  },
+  {
+   "url": "https://pulserealestate.net/reduced-price-property",
+   "note": "снижения запросов Пхукет 10-25%, агентство, без дат"
+  },
+  {
+   "url": "https://www.gallery-aaldering.com (Annual Price Reduction 1-21.12)",
+   "note": "дилер классики, ежегодная распродажа в декабре, дисконт к запросу"
+  },
+  {
+   "url": "https://auto.ru/mag/ (объявления недели)",
+   "note": "закрыт по региону для агента"
   }
  ],
  "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"

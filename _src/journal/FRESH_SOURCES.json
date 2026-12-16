@@ -190,7 +190,7 @@
    "channel": "DubaiDistressDeals",
    "topic": "Дубай distress на русском",
    "active": true,
-   "note": "добавлен 13.12; дисконт в посте часто не раскрыт"
+   "note": "добавлен 13.12; дисконт в посте часто не раскрыт; 16.12: нет постов с 10.12"
   },
   {
    "channel": "luxury_watches_sale",
@@ -209,6 +209,48 @@
    "topic": "проверен 13.12",
    "active": false,
    "note": "последний пост 22.07.2024"
+  },
+  {
+   "channel": "cars_dubai",
+   "topic": "distress-авто Дубай, дисконт указан",
+   "active": true,
+   "note": "добавлен 16.12; редкие посты, дисконт около 14%"
+  },
+  {
+   "channel": "frezerhouse",
+   "topic": "винтажные часы Patek, AP, Cartier, цены в $",
+   "active": true,
+   "note": "добавлен 16.12; магазин, часть цен по запросу"
+  },
+  {
+   "channel": "parallel_majorka_import",
+   "topic": "люксовые авто Москва из наличия",
+   "active": true,
+   "note": "добавлен 16.12; дилер, дисконт не указывает"
+  },
+  {
+   "channel": "caesarwatches",
+   "topic": "часы, магазин",
+   "active": false,
+   "note": "проверен 16.12: потоком новые Rolex"
+  },
+  {
+   "channel": "antikvar_TM",
+   "topic": "антиквариат",
+   "active": false,
+   "note": "проверен 16.12: скупка и видео"
+  },
+  {
+   "channel": "TIMEDEALERAPP_OFFICIAL",
+   "topic": "часы",
+   "active": false,
+   "note": "последний пост 22.04.2025"
+  },
+  {
+   "channel": "vikupauto",
+   "topic": "авто",
+   "active": false,
+   "note": "последний пост 11.09.2026"
   }
  ],
  "facebook_groups": [],
@@ -260,6 +302,10 @@
   {
    "url": "https://auto.ru/mag/ (объявления недели)",
    "note": "закрыт по региону для агента"
+  },
+  {
+   "url": "https://www.moto-match.com/ (Market Finds)",
+   "note": "подборка частных объявлений США, дата в заголовке, сами объявления могут быть старше 72 часов"
   }
  ],
  "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"

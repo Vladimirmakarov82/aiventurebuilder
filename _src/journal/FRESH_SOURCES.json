@@ -190,7 +190,7 @@
    "channel": "DubaiDistressDeals",
    "topic": "Дубай distress на русском",
    "active": true,
-   "note": "добавлен 13.12; дисконт в посте часто не раскрыт; 16.12: нет постов с 10.12"
+   "note": "добавлен 13.12; дисконт в посте часто не раскрыт; 16.12: нет постов с 10.12; 19.12: снова активен, дисконт 1-13%"
   },
   {
    "channel": "luxury_watches_sale",
@@ -226,7 +226,7 @@
    "channel": "parallel_majorka_import",
    "topic": "люксовые авто Москва из наличия",
    "active": true,
-   "note": "добавлен 16.12; дилер, дисконт не указывает"
+   "note": "добавлен 16.12; дилер, дисконт не указывает; 17.12 появились гиперкары (CC850, Countach)"
   },
   {
    "channel": "caesarwatches",
@@ -251,6 +251,60 @@
    "topic": "авто",
    "active": false,
    "note": "последний пост 11.09.2026"
+  },
+  {
+   "channel": "phuketads",
+   "topic": "объявления Пхукет",
+   "active": true,
+   "note": "проверен 19.12: поток аренды и мелочи, искать по словам «вилла», «продажа»"
+  },
+  {
+   "channel": "lisarulitsales",
+   "topic": "авто, дилер",
+   "active": false,
+   "note": "проверен 19.12: автодилер Москва и Казань, масс-маркет"
+  },
+  {
+   "channel": "tts_auction",
+   "topic": "аукцион авто Поволжье",
+   "active": false,
+   "note": "проверен 19.12: масс-маркет"
+  },
+  {
+   "channel": "avtonizhepro",
+   "topic": "авто ниже рынка",
+   "active": false,
+   "note": "проверен 19.12: один пост за 72 часа, без текста"
+  },
+  {
+   "channel": "ageevarealestate",
+   "topic": "недвижимость ОАЭ, Таиланд",
+   "active": false,
+   "note": "проверен 19.12: эфиры и ВНЖ, без лотов"
+  },
+  {
+   "channel": "estetico_estate",
+   "topic": "недвижимость",
+   "active": false,
+   "note": "проверен 19.12: статьи, без лотов"
+  },
+  {
+   "channel": "shchegolev_max",
+   "topic": "недвижимость Таиланда",
+   "active": false,
+   "note": "проверен 19.12: канал переведен на тему ИИ"
+  },
+  {
+   "channel": "bali_invest",
+   "topic": "Бали",
+   "active": false,
+   "note": "проверен 19.12: последний пост 11.09.2026"
+  },
+  {
+   "channel": "hermes_moscow",
+   "topic": "Hermes",
+   "active": false,
+   "note": "проверен 19.12: последний пост 15.04.2026"
   }
  ],
  "facebook_groups": [],
@@ -306,6 +360,26 @@
   {
    "url": "https://www.moto-match.com/ (Market Finds)",
    "note": "подборка частных объявлений США, дата в заголовке, сами объявления могут быть старше 72 часов"
+  },
+  {
+   "url": "https://one.luxaviation.com/empty-legs/",
+   "note": "empty legs оператора с датами и ценами, дат публикации и обычной цены нет"
+  },
+  {
+   "url": "https://www.jetvice.net/empty-legs-from/geneva",
+   "note": "empty legs из Женевы с ценами, дисконт не указан"
+  },
+  {
+   "url": "https://skyaccess.com/empty-leg-flights/last-minute",
+   "note": "empty legs на ближайшие 72 часа, в основном США"
+  },
+  {
+   "url": "https://tbankrot.ru/torgi/r/moskva/k/kvartira",
+   "note": "квартиры Москвы с торгов с ценами и сроками, рыночная оценка скрыта"
+  },
+  {
+   "url": "https://ngs42.ru/text/auto/ и rg.ru",
+   "note": "новости о редких авто на Drom, цена и описание есть"
   }
  ],
  "note": "Каналы и группы добавляет агент свежих находок, см. FRESH.md"

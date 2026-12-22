@@ -136,7 +136,7 @@
    "channel": "hermes_reseller",
    "topic": "Hermes Birkin/Kelly, шоу-рум Москва, цены в $",
    "active": true,
-   "note": "ресейлер, цены около рынка; 2-3 поста в неделю"
+   "note": "ресейлер, цены около рынка; 2-3 поста в неделю; 22.12: экзотика 2026 (Kelly 25 croc), цены по запросу"
   },
   {
    "channel": "SellBuy_Couture",
@@ -190,7 +190,7 @@
    "channel": "DubaiDistressDeals",
    "topic": "Дубай distress на русском",
    "active": true,
-   "note": "добавлен 13.12; дисконт в посте часто не раскрыт; 16.12: нет постов с 10.12; 19.12: снова активен, дисконт 1-13%"
+   "note": "добавлен 13.12; дисконт в посте часто не раскрыт; 16.12: нет постов с 10.12; 19.12: снова активен, дисконт 1-13%; 22.12: нет постов с 18.12"
   },
   {
    "channel": "luxury_watches_sale",
@@ -214,7 +214,7 @@
    "channel": "cars_dubai",
    "topic": "distress-авто Дубай, дисконт указан",
    "active": true,
-   "note": "добавлен 16.12; редкие посты, дисконт около 14%"
+   "note": "добавлен 16.12; редкие посты, дисконт около 14%; 22.12: нет постов с 14.12"
   },
   {
    "channel": "frezerhouse",
@@ -305,6 +305,30 @@
    "topic": "Hermes",
    "active": false,
    "note": "проверен 19.12: последний пост 15.04.2026"
+  },
+  {
+   "channel": "aywatchstorechannel",
+   "topic": "часы Rolex, магазин Малайзия, цены в RM",
+   "active": false,
+   "note": "проверен 22.12: цены около рынка"
+  },
+  {
+   "channel": "saniawatch",
+   "topic": "часы",
+   "active": false,
+   "note": "проверен 22.12: последний пост 12.12"
+  },
+  {
+   "channel": "balivillain",
+   "topic": "Бали, застройщик",
+   "active": false,
+   "note": "проверен 22.12: промо своих проектов"
+  },
+  {
+   "channel": "LamborghiniMoscow",
+   "topic": "Lamborghini Москва",
+   "active": false,
+   "note": "проверен 22.12: дилер, без цен"
   }
  ],
  "facebook_groups": [],

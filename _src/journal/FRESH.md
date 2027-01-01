@@ -38,6 +38,7 @@
 - Кнопка заявки стандартная: запрос уходит в CRM Orbiq.
 - Фото: из поста, если продавец публиковал. Нет фото объекта — находку не публикуй.
 - Проверка: cd _src && python3 ru_lint.py ../journal/index.html — 0 ошибок. После пуша страница отвечает 200, карточка первая.
+- SEO после любой публикации: из корня репо python3 _src/seo/seo_build.py (полный текст на /journal/a/<id>/, robots, sitemap, месяц в шапке), закоммитить вместе с публикацией, после деплоя отправить новые URL в IndexNow по _src/seo/SEO.md.
 
 ## 5. Журнал прогона
 - runs/fresh/ГГГГ-ММ-ДД.json: все кандидаты с полями source_url, posted_at, price, market_price, discount, score, decision, why.

@@ -1,2 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /crm/
+Disallow: /i/
+Disallow: /journal/admin/
+Disallow: /journal/profile/
+
+Sitemap: https://orbiqgroup.com/sitemap.xml

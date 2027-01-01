@@ -1,0 +1,44 @@
+{
+ "kaikado-tea-caddy": {
+  "img_url": "https://www.kaikado.jp/wp-content/uploads/2019/08/CP-002.jpg",
+  "img_page": "https://www.kaikado.jp/2019/08/09/%e9%8a%85-%e9%95%b7%e5%9e%8b400g/",
+  "img_credit": "Фото: Kaikado, официальный сайт",
+  "img_usage": "official_site",
+  "img_note": "980x653; медная чайница Kaikado крупно на светлом дереве, чистый студийный фон, без надписей (ниже 1200, выше минимума 900)"
+ },
+ "lifebook-family-memoir": {
+  "img_url": "https://www.lifebookmemoirs.com/wp-content/uploads/2026/03/Imperial-Carousel-1.webp",
+  "img_page": "https://www.lifebookmemoirs.com/en-gb/packages/",
+  "img_credit": "Фото: LifeBook, официальный сайт",
+  "img_usage": "official_site",
+  "img_note": "900x590 (ровно минимум); раскрытая книга мемуаров на подставке со старым ч/б фото, рядом закрытый том и перьевая ручка; текст только на страницах и обложке самой книги, наложенных надписей нет"
+ },
+ "nishihata-plant-hunter-tree": {
+  "img_url": "https://from-sora.com/cms/wp-content/themes/sora/img/message/img_main01.png",
+  "img_page": "https://from-sora.com/message/",
+  "img_credit": "Фото: SORA Botanical Garden Project, официальный сайт",
+  "img_usage": "official_site",
+  "img_note": "960x640; Сэйдзюн Нисихата сидит на ветке гигантского баобаба, снизу против солнца, без надписей. Файл лежит на сервере официального сайта в папке страницы message, но на самой странице сейчас не показан"
+ },
+ "suzuki-summer-school-matsumoto": {
+  "img_url": "https://www.suzukimethod.or.jp/wp/wp-content/uploads/2024/04/mainvisual-02.jpg",
+  "img_page": "https://suzukimethod.or.jp/",
+  "img_credit": "Фото: Talent Education Research Institute (Suzuki Method), официальный сайт",
+  "img_usage": "official_site",
+  "img_note": "2000x1170; девочка лет 6-7 играет на маленькой скрипке, за ней ряд детей со скрипками, без надписей; кадр общий для метода Судзуки, не с летней школы"
+ },
+ "gleasons-gym-brooklyn-ring": {
+  "img_url": "https://static.wixstatic.com/media/777333_2d8de0908c084a8a8e4a166af8dfaad7~mv2.jpg",
+  "img_page": "https://www.gleasonsgym.com/about",
+  "img_credit": "Фото: Gleason's Gym, официальный сайт",
+  "img_usage": "official_site",
+  "img_note": "1024x608 (оригинал, больше нет); боксер в бинтах ведет бой с тенью за канатами ринга, темная виньетка; на заднем плане размытая подушка угла с еле читаемым Everlast"
+ },
+ "jingdezhen-borrowed-hands": {
+  "img_url": "http://www.jingdezhenstudio.com/template/default/images/zhuchang/forindex/3.jpg",
+  "img_page": "http://www.jingdezhenstudio.com/",
+  "img_credit": "Фото: Taoxichuan Art Center (jingdezhenstudio.com), официальный сайт",
+  "img_usage": "official_site",
+  "img_note": "3116x3116; пожилой иностранный керамист в мастерской Цзиндэчжэня собирает глиняную вазу из частей, руки в глине крупно; мелкий логотип Bergans на свитере. Росписи кобальтом в кадре нет"
+ }
+}

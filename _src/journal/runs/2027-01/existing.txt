@@ -1,0 +1,364 @@
+mclaren-speedtail-pp1 | McLaren Speedtail PP1 главы McLaren Racing | Великобритания · в продаже с 22 декабря 2026 | cars |  |  | 
+grinzane-truffle-auction | Белый трюфель с аукциона в Гринцане-Кавуре | Италия, Гринцане-Кавур | taste |  |  | 
+best-of-panama-geisha | Панамский кофе стоимостью более $30 000 за килограмм | Панама, Бокете | taste |  |  | 
+islay-own-cask | Своя бочка виски на Айле | Великобритания, Шотландия, Айла | taste |  |  | 
+modena-baliatico-barrels | Собственная бочка традиционного бальзамического уксуса | Италия, Модена | taste |  |  | 
+hospices-de-beaune-piece | Винная бочка с благотворительного аукциона в Боне | Франция, Бон | taste |  |  | 
+joselito-vintage-ham | Хамон Joselito с годом урожая | Испания, Гихуэло | taste |  |  | 
+kurabito-stay-nagano | Сезон в пивоварне саке в Нагано | Япония, Нагано | taste |  |  | 
+toak-vintage-chocolate | Шоколад, который выдерживают подобно редкому вину | Эквадор | taste |  |  | 
+elvish-cave-honey | Пещерный мед из Артвина | Турция, Артвин | taste |  |  | 
+ozaki-beef-miyazaki | Вагю, названное именем фермера Одзаки | Япония, Миядзаки | taste |  |  | 
+tokaji-essencia-spoon | Токайская эссенция на хрустальной ложке | Венгрия, Токай | taste |  |  | 
+tarragona-chartreuse | Шартрез, разлитый в Таррагоне | Испания, Таррагона; Франция | taste |  |  | 
+neuvic-caviar-etangs | Икра из Невика в Домен-дез-Этан | Франция, Дордонь | taste |  |  | 
+nakamura-tokichi-matcha | Маття с каменной мельницы в Удзи | Япония, Удзи | taste |  |  | 
+yubari-king-melon | Дыни Юбари King первого сбора | Япония, Хоккайдо | taste |  |  | 
+kiefer-la-ribaute | Сорок гектаров искусства Ансельма Кифера | Франция, Баржак | art |  |  | 
+berengo-murano | Стекло Мурано в руках современных художников | Италия, Мурано | art |  |  | 
+mandle-cheung-conducts-toronto-symphony | Впервые за дирижерским пультом в 70 лет | Канада, Торонто; Великобритания, Лондон | art | музыка | любитель за пультом большого оркестра | https://torontolife.com/deep-dives/the-diy-maestro-how-mandel-cheung-paid-to-lead-the-toronto-symphony-orchestra/
+t8-01 | Дом Жана Пруве, который можно перевезти | Франция, Прованс | art | архитектура и дизайн | разборный дом-шедевр в своем саду | https://www.patrickseguin.com/wp-content/uploads/2026/05/financial-times-2-may-2026-1.pdf
+wiltshire-memory-panorama | Панорама города, нарисованная по памяти | Великобритания, Лондон | art | искусство и коллекционирование | город, нарисованный по памяти, на заказ | https://www.stephenwiltshire.co.uk/stephen-wiltshire-city-panorama-drawings
+art-basel-qatar-2027 | Второй Art Basel в Дохе | Катар, Доха | art |  |  | 
+arop-dress-rehearsal | Генеральная репетиция Парижской оперы до премьеры | Франция, Париж | art | театр, опера, балет | место на генеральной репетиции до премьеры | https://arop.operadeparis.fr/en/programme/activite/dress-rehearsal-la-bayadere-25-26
+friends-of-florence | Меценаты реставрации во Флоренции | Италия, Флоренция | art |  |  | 
+jonathan-yeo-portrait | Портрет кисти художника короля Карла | Великобритания, Лондон | art |  |  | 
+feau-boiseries-paris-paneling | Исторические интерьеры Парижа в собственном доме | Франция, Париж; США, Нью-Йорк | art | дом и интерьер | комната из архива старых панелей | https://messynessychic.com/2018/06/28/a-secret-living-museum-in-paris
+marinelli-foundry | Бронза из флорентийской литейной Маринелли | Италия, Флоренция | art |  |  | 
+adachi-ukiyoe | Оттиск укие-э у мастеров Адачи | Япония, Токио | art |  |  | 
+ateliers-loire-stained-glass | Витраж из французской мастерской Loire | Франция, Лев (Шартр) | art |  |  | 
+scarpelli-commesso | Флорентийская мозаика из мастерской Скарпелли | Италия, Флоренция | art |  |  | 
+bizen-kiln | Керамика Бидзэн, рожденная в дровяной печи | Япония, Бидзэн | art |  |  | 
+aubusson-tapestry | Гобелен ручной работы из Обюссона | Франция, Обюссон | art |  |  | 
+nicoli-carrara | Мрамор из столетней мастерской Каррары | Италия, Каррара | art |  |  | 
+peking-paris-bentley-rescue | Пекин — Париж на Bentley 1929 года | Казахстан, Алматы | cars | автомобили и гонки | механик экипажа на ралли через континент | https://www.prewarcar.com/from-workshop-to-wilderness-a-mechanic-reflects-on-an-unexpected-mission
+lapland-ice-tracks | Тринадцать гоночных трасс на льду Лапландии | Швеция, Лапландия | cars |  |  | 
+mille-miglia-centenary | Столетие легендарной гонки Mille Miglia | Италия, Брешиа | cars |  |  | 
+cars-concours-judge | Место в жюри конкурса элегантности | США, Ла-Хойя | cars |  |  | 
+cars-rolls-starlight | Звездное небо в потолке Rolls-Royce | Великобритания, Гудвуд | cars |  |  | 
+cars-carrera-panamericana | Каррера Панамерикана на классической машине | Мексика | cars |  |  | 
+cars-ferrari-f1-clienti | Свой болид Ferrari на трассах Формулы-1 | Италия, Маранелло | cars |  |  | 
+cars-dakar-classic | Дакар на машине восьмидесятых | Саудовская Аравия | cars |  |  | 
+cars-ferrari-classiche | Классическая Ferrari с паспортом из Маранелло | Италия, Маранелло | cars |  |  | 
+pagani-epitome-manual | Pagani в одном экземпляре | Италия | cars |  |  | 
+bonneville-200-club | Клуб гонщиков быстрее 200 миль в час | США, Юта, Бонневиль | cars |  |  | 
+jaguar-dtype-continuation | Jaguar завершил выпуск D-Type спустя десятилетия | Великобритания, Ковентри | cars |  |  | 
+cars-kimera-evo37 | Новая жизнь раллийной Lancia 037 | Италия | cars |  |  | 
+thermal-club-garage | Гараж у трассы в калифорнийской пустыне | США, Калифорния, Термал | cars |  |  | 
+extreme-19th-legend | Удар по мячу с высоты 430 метров | ЮАР, Лимпопо | sport | гольф | удар с горы, куда возит вертолет | https://businesstech.co.za/news/property/863112/legendary-golf-and-safari-resort-reopens-in-south-africa-with-one-hole-only-accessible-via-helicopter/
+statsraad-lehmkuhl-crew | В море на паруснике 1914 года | Норвегия, Берген | sport | яхты и море | матрос на паруснике столетней давности | https://lehmkuhl.no/en/life-on-board/sailingvoyage/
+iditarider-sled-seat | Место в санях на старте Айдитарода | США, Аляска, Анкоридж | sport | зимние приключения | пассажир в санях великой гонки | https://iditarod.com/the-iditarider-experience/
+sport-mouratoglou-adult-week | Взрослая неделя в академии Муратоглу | Франция, Бьот (Лазурный берег) | sport |  |  | 
+sport-guards-polo-academy | Первый урок поло в Виндзорском парке | Великобритания, Виндзор | sport |  |  | 
+sport-cresta-run | Головой вперед по ледяному желобу Санкт-Морица | Швейцария, Санкт-Мориц | sport |  |  | 
+tuna-chart-ireland | Гигантский тунец, пойманный ради науки | Ирландия, Донегол | sport | охота и рыбалка | рыбалка ради науки: метка на гиганте | https://www.rte.ie/news/2026/0218/1559197-atlantic-bluefin-tuna
+sport-weatherly-12-metre | Штурвал победителя Кубка Америки 1962 года | США, Ньюпорт (Род-Айленд) | sport |  |  | 
+sport-yankees-fantasy-camp | Неделя тренировок с «Нью-Йорк Янкиз» | США, Тампа | sport |  |  | 
+sport-barca-veterans-match | Матч против ветеранов «Барселоны» | Испания, Барселона | sport |  |  | 
+sport-inferno-murren | Инферно — старейшая гонка лыжников-любителей | Швейцария, Мюррен | sport |  |  | 
+sport-surf-ranch-lemoore | Волна Келли Слейтера посреди калифорнийских полей | США, Лемур (Калифорния) | sport |  |  | 
+sport-bosphorus-swim | Заплыв из Азии в Европу через Босфор | Турция, Стамбул | sport |  |  | 
+sport-butch-harmon-school | Уроки гольфа в школе Батча Хармона | США, Лас-Вегас | sport |  |  | 
+sport-kodokan-summer-course | Летний курс дзюдо в Кодокане | Япония, Токио | sport |  |  | 
+sport-etape-du-tour-2026 | Этап Тура для любителей | Франция, Альп-д'Юэз | sport |  |  | 
+dominica-sperm-whales | Плавание с кашалотами у берегов Доминики | Доминика | hobby | природа и животные | в воде рядом с гигантом | https://hauteliving.com/2026/09/the-only-place-you-can-swim-with-sperm-whales-has-written-their-protection-into-law/796478/
+taxon-expeditions-new-species | Отпуск, во время которого можно открыть новый вид | Бруней (Борнео); Суринам, Эквадор, Черногория | hobby | наука и экспедиции |  | https://elespanol.com/ciencia/20250421/descubri-nuevas-especies-animales-vacaciones-selva-borneo-sin-tener-idea-ciencia/1003743717196_0.html
+omagari-private-fireworks | Собственный фейерверк у японских мастеров | Япония, Акита, Омагари | hobby | праздники и шоу | личный салют после урока у пиротехников | https://tohokukanko.jp/en/attractions/detail_1011530.html
+pitcairn-silver-supporter | Неделя на острове без аэропорта | Острова Питкэрн (Великобритания) | hobby | путешествия | рейс на остров с одним судном | https://visitpitcairn.pn/the-pitkern-blog/20252026-shipping-schedule-is-now
+aeroclub-como-first-seaplane-flight | За штурвалом гидроплана над озером Комо | Италия, Комо | hobby | авиация | первый урок в старейшей школе гидропланов | https://comofootball.com/en/the-story-of-the-worlds-oldest-seaplane-club/
+crimson-guitar-6-day | Собственная электрогитара за шесть дней | Великобритания, Англия | hobby |  |  | 
+wajima-lacquer-workshop | Мастерская лака в Вадзиме | Япония, Исикава, Вадзима | hobby |  |  | 
+chile-telescope-hosting | Личный телескоп в обсерватории Чили | Чили | hobby |  |  | 
+afrikapro-pigeon-race | Собственный спортивный голубь в международной гонке one-loft | ЮАР | hobby |  |  | 
+koi-sakai-auction | Кои с японской фермы Сакаи | Япония, Хиросима | hobby |  |  | 
+matsutake-hunt-japan | Охота за мацутакэ по приглашению | Япония | hobby |  |  | 
+cardozo-kindersley-workshop | Буквы в камне мастерской Киндерсли | Великобритания, Кембридж | hobby |  |  | 
+gorham-cave-finlayson | В пещеры, где жили последние неандертальцы | Гибралтар | hobby | археология и история | визит в дом другого вида людей | https://visitgibraltar.gi/see-and-do/gorhams-cave-complex-world-heritage-site-and-tours
+atholl-red-stag-stalking | Охота на благородного оленя в Атолле | Шотландия, Блэр-Атолл | hobby |  |  | 
+stave-puzzles-vermont | Деревянные головоломки стоимостью до $8 000 | США, Вермонт | hobby |  |  | 
+backgammon-wc-monaco | Чемпионат мира по нардам в Монте-Карло | Монако, Монте-Карло | hobby |  |  | 
+tweed-junction-beat | Легендарный лососевый бит на реке Твид | Шотландия, Келсо | hobby |  |  | 
+chelsea-garden-relocated | Сад с выставки Челси в собственном поместье | Великобритания, Лондон | hobby |  |  | 
+bizen-woodfire-course | Дровяной обжиг в японском Бидзэне | Япония, Окаяма, Бидзэн | hobby |  |  | 
+triton-poker-series | Стол Triton с бай-ином $150 000 | Республика Корея, Чеджу | hobby |  |  | 
+roger-w-smith-isle-of-man | Часы Роджера Смита с очередью в лист ожидания | Великобритания, остров Мэн | collect | часы |  | https://esquiresg.com/island-life-watchmaker-watch-roger-w-smith/
+ratnapura-mine-to-cut | Собственный сапфир из шахты Шри-Ланки | Шри-Ланка, Ратнапура | collect | ювелирное дело | камень от шахты до огранки | https://www.dailymirror.lk/print/business-news/Wijaya-Gems-and-Wijaya-Holiday-Resort-launch-gem-mining-and-cutting-experiential-tour/273-320166
+maison-bonnet-tortoiseshell | Оправа из старинных запасов черепахового панциря | Франция, Париж; Великобритания, Лондон | collect | мода и аксессуары |  | https://monocle.com/design/craft/maison-bonnet-handmade-eyewear/
+heneage-bespoke-library | Личная библиотека по искусству, собранная с нуля | Великобритания, Лондон | collect |  |  | 
+atocha-silver-ingot | Серебряный слиток с галеона Atocha | США, Флорида | collect |  |  | 
+mars-meteorite-darryl-pitt | Самый большой марсианский метеорит на аукционе | США, Нигер | collect | космос и астрономия | камень с другой планеты в своей коллекции | https://www.bangordailynews.com/2025/07/27/state/state-culture/maine-museum-lost-largest-piece-mars-on-earth-joam40zk0w
+hk-puer-song-pin-hao | Торги выдержанного пуэра в Гонконге | Гонконг, Козуэй-Бэй | collect | гастрономия и напитки | напиток как инвестиция поколений | https://lhauction.com.hk/en/blog/detail?id=588
+marinella-naples-ties | Неаполитанская лавка галстуков, открывающаяся в 6:30 | Италия, Неаполь | collect | мода для мужчин | утренний визит к семейному мастеру | https://www.ilfattoquotidiano.it/2026/03/20/un-filo-di-seta-tra-napoli-e-le-dolomiti-marinella-porta-le-sue-sarte-a-cortina-e-cuce-dal-vivo-leleganza-senza-tempo-della-winterace-2026/8330988/
+nhm-spirit-collection-archie | Гигантский кальмар в закрытом хранилище музея | Великобритания, Лондон | collect | музеи и закрытые хранилища | хранилище за закрытой дверью музея | https://www.nhm.ac.uk/events/behind-the-scenes-tour-the-spirit-collection.html
+raab-lincoln-order | Приказ Линкольна из запертого стола | США, Филадельфия | collect |  |  | 
+terrantez-1795-madeira | Мадера урожая 1795 года | Португалия, Мадейра | collect |  |  | 
+leica-0-series-wetzlar | Leica нулевой серии на торгах Вецлара | Германия, Вецлар | collect |  |  | 
+amalgam-ferrari-1-8 | Коллекционная Ferrari в масштабе 1:8 | Великобритания | collect |  |  | 
+propstore-film-props | Реквизит из фильмов с торгов Propstore | США, Лос-Анджелес; Великобритания | collect |  |  | 
+bonhams-wood-netsuke | Японские нэцкэ эпохи Эдо на торгах Bonhams | Япония; Великобритания, Лондон | collect |  |  | 
+astrolabe-bonhams | Астролябия XV века на торгах | Великобритания, Лондон | collect |  |  | 
+tucson-fine-minerals | Родохрозит с выставки в Тусоне | США, Тусон | collect |  |  | 
+steiff-archive-auction | Мишка Steiff из архива фабрики | Германия, Ладенбург и Гинген | collect |  |  | 
+crouch-rare-maps | Карта мира у Даниэля Крауча | Великобритания, Лондон | collect |  |  | 
+feldman-geneva-stamps | Редкая марка с торгов в Женеве | Швейцария, Женева | collect |  |  | 
+daguerreian-auction | Дагерротип с аукциона Общества дагерротипистов | США | collect |  |  | 
+name-a-rose | Роза, названная в честь близкого человека | США; Великобритания | her | сады и растения | цветок с именем близкого | https://antiqueroseemporium.com/pages/rose-naming
+maison-fabre-gloves | Перчатки семьи Fabre из Пале-Рояля | Франция, Париж и Мийо | her |  |  | 
+garrard-tiara-rental | Свадебная тиара напрокат у Garrard | Великобритания, Лондон | her |  |  | 
+jacono-facelift | Подтяжка лица у хирурга Эндрю Джаконо | США, Нью-Йорк | her |  |  | 
+massaro-bespoke-shoes | Туфли по мерке от сапожника Chanel | Франция, Париж | her |  |  | 
+philip-kingsley-trichology | Клиника волос Филипа Кингсли в Лондоне | Великобритания, Лондон; США, Нью-Йорк | her |  |  | 
+apa-veneers | Виниры от нью-йоркского стоматолога Майкла Апы | США, Нью-Йорк; ОАЭ, Дубай | her |  |  | 
+duvelleroy-fan | Веер парижского дома Duvelleroy с 1827 года | Франция, Париж | her |  |  | 
+hemmerle-munich | Украшения Hemmerle, над которыми работают сотни часов | Германия, Мюнхен | her |  |  | 
+stephen-jones-hat | Шляпа от мастера, который шьет для Dior | Великобритания, Лондон | her |  |  | 
+joseph-duclos-bag | Сумки парижского дома Joseph Duclos | Франция, Париж | her |  |  | 
+mr-pearl-corset | Корсет Мистера Перла эпохи Mugler | Франция, Париж | her |  |  | 
+guerlain-sur-mesure | Личный аромат от парфюмера Guerlain | Франция, Париж | her |  |  | 
+norland-nanny | Няня, подготовленная в британском Norland College | Великобритания, Бат | kids |  |  | 
+le-rosey-summer-camp | Лето в швейцарском Ле Рози | Швейцария, Ролль и Гштад | kids |  |  | 
+royal-ballet-school-la-intensive | Королевская балетная школа в Лос-Анджелесе | США, Лос-Анджелес | kids |  |  | 
+mbz-falconry-school | Школа сокольников Мохаммеда бин Зайеда | ОАЭ, Абу-Даби, Эль-Айн | kids |  |  | 
+cousteau-ambassadors | Риф с командой Жан-Мишеля Кусто | Каймановы острова; Мальдивы; США, Мауи | kids |  |  | 
+porsche-young-driver | Подросток за рулем Porsche на треке | США, Лос-Анджелес; Великобритания, Сильверстоун | kids |  |  | 
+rada-young-actors | Летняя школа юных актеров в RADA | Великобритания, Лондон | kids |  |  | 
+ritz-escoffier-kids | Детский урок кондитера в школе Ritz | Франция, Париж | kids |  |  | 
+command-education-admissions | Подготовка к университету стоимостью до $750 000 | США, Нью-Йорк | kids |  |  | 
+menuhin-summer-school | Лето в школе Иегуди Менухина | Великобритания | kids |  |  | 
+sogetsu-akane-junior | Детский класс икебаны в школе Согэцу | Япония, Токио | kids |  |  | 
+interim-gap-year | Год между школой и университетом по индивидуальному плану | США, Принстон | kids |  |  | 
+etches-kimmeridge-family-tour | Залив Киммеридж с доктором Этчесом | Великобритания, Дорсет, Киммеридж | kids |  |  | 
+neko-health-scan | Обследование всего тела в Neko Health | Швеция, Великобритания, США | health |  |  | 
+ningen-dock-japan | Японский комплексный чекап для иностранных пациентов | Япония, Токио | health |  |  | 
+buchinger-wilhelmi | Лечебное голодание у семьи Бухингер-Вильгельми | Германия, Юберлинген; Испания, Марбелья | health |  |  | 
+fountain-life-flexjet | Медицинские программы для клиентов частной авиации | США | health |  |  | 
+karlovy-vary-drinking-cure | Питьевой курс из фарфоровой чашки Карловых Вар | Чехия, Карловы Вары | health |  |  | 
+circulate-plasma | Обмен плазмы в клинике долголетия | США, Сиэтл | health |  |  | 
+lanserhof-arts-club | Медицинский спортзал в клубе на Довер-стрит | Великобритания, Лондон | health |  |  | 
+aviv-clinics-hbot | Кислородная барокамера Aviv в Дубае | ОАЭ, Дубай; США, Флорида | health |  |  | 
+mayo-executive-health | Чекап руководителей в клинике Мейо | США | health |  |  | 
+chi-longevity-singapore | Клиника долголетия в отеле Four Seasons Сингапура | Сингапур | health |  |  | 
+gastein-heilstollen | Термальная штольня глубоко внутри австрийской горы | Австрия, Бад-Гаштайн | health |  |  | 
+clinique-la-prairie | Неделя Revitalisation в Монтре | Швейцария, Монтре | health |  |  | 
+ninnaji-temple-night | Ночь в императорском храме Киото | Япония, Киото | spirit | религия и духовные практики |  | https://robbreport.com/travel/destinations/night-ancient-ninna-ji-temple-ultimate-christmas-gift-2828717/
+dalai-lama-tsuglagkhang | Учение Далай-ламы в храме Цуглагкханг | Индия, Дхарамсала | spirit |  |  | 
+pope-leo-sposi-novelli | Благословение молодоженов у Папы Льва XIV | Ватикан | spirit |  |  | 
+yamabushi-dewa-sanzan | Три горы Дэва с отшельниками ямабуси | Япония, Ямагата, Дэва Сандзан | spirit |  |  | 
+gottman-couples-retreat | Ретрит для пар у Готтманов | США | spirit |  |  | 
+hoffman-process | Семидневная программа Института Хоффмана | Великобритания | spirit |  |  | 
+plum-village-summer-opening | Летнее открытие Пламвилля во Франции | Франция | spirit |  |  | 
+robbins-platinum-partnership | Путешествия с Тони Роббинсом для участников закрытой программы | США; выездные программы в разных странах | spirit |  |  | 
+amma-darshan-amritapuri | Встреча с Аммой в индийском ашраме | Индия, Керала, Амритапури | spirit |  |  | 
+van-der-kolk-esalen | Психодрама ван дер Колка в Биг-Суре | США, Калифорния, Биг-Сур | spirit |  |  | 
+jung-house-kusnacht | Дом Юнга в Кюснахте | Швейцария, Кюснахт | spirit |  |  | 
+kailash-isha-sacred-walks | Кайлас с паломниками Isha Sacred Walks | Китай, Тибет, гора Кайлас | spirit |  |  | 
+gabor-mate-vancouver | Сострадательное исследование доктора Габора Мате | Канада, Ванкувер | spirit |  |  | 
+eckhart-tolle-silent-power | Ретрит Экхарта Толле «Тихая сила» | США, Сан-Диего | spirit |  |  | 
+manresa-full-month-exercises | Месяц упражнений Игнатия в пещере Манресы | Испания, Каталония, Манреса | spirit |  |  | 
+vinnies-ceo-sleepout | Ночь под открытым небом вместе с руководителями компаний | Австралия | charity | благотворительность | ночь без крыши ради чужих людей | https://www.vinnies.org.au/nsw/media-releases/vinnies-ceo-sleepout-marks-20-years-with-83-million-raised-nationally-25-in-nsw
+mackenzie-scott-2025 | Миллиарды на благотворительность без заявок и конкурсов | США | charity |  |  | 
+tompkins-land-parks | Земля, выкупленная под национальный парк | Чили, Патагония | charity |  |  | 
+oxford-named-professorship | Именная профессура в Оксфорде | Великобритания, Оксфорд | charity |  |  | 
+czi-llc | Благотворительность через LLC вместо фонда | США, Пало-Альто | charity |  |  | 
+engelhorn-citizens-council | Наследница доверила незнакомцам распределить €25 млн | Австрия, Зальцбург | charity |  |  | 
+bow-foundation-gnao1 | Свой научный фонд против редкого гена | США, Майами | charity |  |  | 
+founders-pledge-exit | Как основатели компаний направляют часть экзита на благотворительность | Великобритания, Лондон | charity |  |  | 
+gates-foundation-2045 | Почему фонд Билла Гейтса закроется в 2045 году | США, Сиэтл | charity |  |  | 
+lauder-cubism-met | Коллекция целиком в дар музею | США, Нью-Йорк | charity |  |  | 
+buffett-children-foundations | Дарение через фонды детей | США, Омаха | charity |  |  | 
+rockefeller-brothers-fund | Общий фонд братьев Рокфеллеров | США, Нью-Йорк | charity |  |  | 
+gottesman-einstein-tuition | Медицинская школа без платы за учебу | США, Нью-Йорк | charity |  |  | 
+women-moving-millions | Сообщество женщин, объединяющих крупные пожертвования | США, Нью-Йорк | charity |  |  | 
+muller-philorch-chair | Именное кресло в Филадельфийском оркестре | США, Филадельфия | charity |  |  | 
+hermes-heir-missing-shares | Наследник Hermès и пропавшие акции | Швейцария, Вале | wealth |  |  | 
+godrej-amicable-split | Как семья Godrej разделила бизнес без суда | Индия, Мумбаи | wealth |  |  | 
+merck-family-constitution | Тринадцать поколений одной семьи во главе Merck | Германия, Дармштадт | wealth |  |  | 
+london-sheep-drive-freemen | Овцы на мосту через Темзу по старинному праву | Великобритания, Лондон | wealth | закрытые клубы и общества | старинное право гражданина гильдии | https://www.newstatesman.com/business/2026/10/sheep-will-be-provided
+patagonia-purpose-trust | Как основатель Patagonia передал компанию природе | США, Вентура | wealth |  |  | 
+mulliez-family-association | Семьдесят лет ассоциации семьи Мюлье | Франция, Рубе | wealth |  |  | 
+mittal-leaves-uk | Переезд семьи Миттал из Лондона | Великобритания, Лондон; ОАЭ, Дубай | wealth |  |  | 
+medline-mills-family | Семья Миллс и биржевой дебют Medline | США, Иллинойс | wealth |  |  | 
+entertainer-employee-trust | Сеть игрушек, переданная сотрудникам | Великобритания, Амершем | wealth |  |  | 
+wallenberg-sixth-generation | Шестое поколение Валленбергов принимает дела | Швеция, Стокгольм | wealth |  |  | 
+lego-heir-share-sale | Наследница LEGO продала долю на $930 млн родственникам | Дания, Биллунн | wealth |  |  | 
+murdoch-family-trust | Семейный траст Мердоков за $3,3 млрд | США, Невада | wealth |  |  | 
+samsung-inheritance-tax | Рекордный налог на наследство Samsung | Южная Корея, Сеул | wealth |  |  | 
+mane-daughter-ceo | Дочь во главе парфюмерного дома Mane | Франция, Ле-Бар-сюр-Лу | wealth |  |  | 
+wendel-eleven-generations | Одиннадцать поколений капитала де Вендель | Франция, Лотарингия | wealth |  |  | 
+global-rescue-security-membership | Членство Global Rescue на случай эвакуации | США; весь мир | security |  |  | 
+bsr-accident-avoidance | Курс противоаварийного вождения BSR | США, Summit Point | security |  |  | 
+mercedes-s680-guard | Бронированный Mercedes S 680 Guard на заказ | Германия, Зиндельфинген | security |  |  | 
+inkas-vault-room | Хранилище INKAS для семейных драгоценностей | Канада, Торонто | security |  |  | 
+hiscox-kidnap-ransom | Полис K&R от Hiscox для семьи | Великобритания, Лондон | security |  |  | 
+blackcloak-family-office-cyber | Киберзащита family office от BlackCloak | США | security |  |  | 
+fai-air-ambulance | Реанимация на борту Learjet от FAI | Германия, Нюрнберг | security |  |  | 
+jensen-hughes-family-readiness | Семейные учения с Jensen Hughes | США; ОАЭ | security |  |  | 
+safe-corbi-safe-room | Комната-убежище по проекту Эла Корби | США | security |  |  | 
+global-guardian-study-abroad | Студент за границей под защитой Global Guardian | США; весь мир | security |  |  | 
+iridium-extreme-family-line | Спутниковый телефон Iridium Extreme в доме | весь мир | security |  |  | 
+deleteme-family-footprint | Цифровой след семьи под контролем DeleteMe | США | security |  |  | 
+ake-heat-course | Тренинг AKE для поездок во враждебную среду | Великобритания | security |  |  | 
+kroll-household-staff-vetting | Проверка домашнего персонала через Kroll | США; Великобритания | security |  |  | 
+burgess-yacht-emergency | План на случай ЧС для яхты Burgess | Монако; Великобритания | security |  |  | 
+porsche-911t-1971 | Porsche 911 T 1971 года | Россия | cars |  |  | 
+f1-abu-dhabi-2026-main-grandstand | Два билета на Гран-при Абу-Даби: Main Grandstand | ОАЭ, Абу-Даби · 3–6 декабря 2026 | sport |  |  | 
+steinway-factory-selection-room | Выбор рояля на фабрике Steinway | США, Нью-Йорк, Астория | art | дом и интерьер | выбор инструмента среди близнецов | https://www.fastcompany.com/90389251/inside-steinway-pianos-secret-underground-vault
+classic-mazda-na-restore | Заводская реставрация первой Mazda Roadster | Япония, Хиросима | cars | редкие ремесла | заводская реставрация серийной классики | https://www.mazda.com/en/mazda-mirai-base/articles/202602-rx7-classicmazda/
+corvette-engine-build-bowling-green | Сборка мотора своей Corvette в Боулинг-Грине | США, Кентукки, Боулинг-Грин | cars | технологии | собрать мотор своей машины на заводе | https://www.carscoops.com/2026/01/corvette-engine-build-program-returns/
+great-race-2027-pre-1974 | Великая гонка на машине до 1975 года | США, от Мобила (Алабама) до Буффало (Нью-Йорк) | cars | автомобили и гонки | ралли на точность через континент | https://www.hagerty.com/media/?p=6171
+alan-ross-ansel-adams-darkroom | Темная комната Ансела Адамса в Йосемити | США, Калифорния, Йосемити | hobby | фотография | ученик последнего ассистента гения | https://www.catalystinterviews.com/interviews/2018/8/alan-ross
+ensar-oud-aged-oils | Уд, который выдерживают до двенадцати лет | Юго-Восточная Азия; США, Нью-Йорк | her | парфюмерия | выдержанное масло редкой древесины | https://kafkaesqueblog.com/2017/09/07/ensar-oud-part-i-the-man-world-of-oud/
+furmanovich-amazon-marquetry | Клатч из маркетри мастеров Амазонии | Бразилия, Сан-Паулу и штат Акри | her | мода и аксессуары | аксессуар в технике мебельных мастеров | https://galeriemagazine.com/creativeminds/silvia-furmanovich/
+ladv-scarab-wings | Украшения из крыльев тайских жуков | Таиланд, Бангкок | her | ювелирное дело | украшение из крыльев насекомых | https://www.upscalelivingmag.com/style/fine-jewelry/wearable-art-lotus-arts-de-vivre-weaves-nature-into-jewelry
+saihoji-upper-garden | Закрытый верхний сад Сайходзи | Япония, Киото | spirit | религия и духовные практики | утро в закрытом саду дзен-практики | https://intosaihoji.com/en/oriori/w139/
+nakashima-slab-table | Стол из доски, ждавшей хозяина десятилетиями | США, Нью-Хоуп (Пенсильвания) | wealth | редкие ремесла | выбор доски для семейного стола | https://www.dwell.com/article/from-the-archive-how-george-nakashimas-kin-keeps-his-legacy-alive-05393dbc
+kominka-relocation | Японский дом двухсотлетней давности в своем саду | Япония, Аити; США, Орегон и Массачусетс | wealth | архитектура и дизайн | перенос старинного дома через океан | https://www.hawaiitribune-herald.com/2026/08/06/nation-world-news/to-save-japans-heritage-homes-people-are-shipping-them-across-the-world/
+mission-blue-hope-spot | Свой Hope Spot в сети Сильвии Эрл | США; весь мир | charity | благотворительность | защитник своего участка океана | https://missionblue.org/hope-spots/hope-spot-network/nominate-a-hope-spot/
+oceanic-society-leatherback | Кожистая черепаха с именем от дарителя | Тринидад и Тобаго, пляж Матура; Северная Атлантика | charity | наука и экспедиции | меченая черепаха с личным именем | https://www.oceanicsociety.org/adopt/adopt-a-sea-turtle/name-a-satellite-tracked-leatherback-turtle/
+svalinn-protection-dog | Собака личной защиты с ранчо в Монтане | США, Ливингстон (Монтана) | security | природа и животные | собака-телохранитель для семьи | https://cowboystatedaily.com/2026/01/24/premier-protection-dog-trainer-selling-175k-trained-dogs-began-in-wyoming
+tannens-magic-camp | Лагерь фокусников, где учился Дэвид Блейн | США, Брин-Мор (Пенсильвания) | kids | театр, опера, балет | ученик профессиональных иллюзионистов | https://www.oneahead.com/tannens-magic-camp-review
+perlman-music-program | Лето на Шелтер-Айленде у Ицхака Перлмана | США, Шелтер-Айленд (Нью-Йорк) | kids | музыка | лето в оркестре великого скрипача | https://www.perlmanmusicprogram.org/summer-music-school
+timbertop-year-nine | Год в австралийских горах без экранов | Австралия, Виктория (Timbertop) | kids | образование детей | год взросления вдали от экранов | https://en.wikipedia.org/wiki/Timbertop
+antigua-classic-crew | Место в экипаже классической яхты на Антигуа | Антигуа и Барбуда, Инглиш-Харбор | sport | яхты и море | гонщик в чужом экипаже | https://www.pressreader.com/usa/sail/20230214/282145000464713
+pbi-tundra-donor-trip | Тундра с учеными Polar Bears International | Канада, Черчилл (Манитоба) | charity | путешествия | донорская экспедиция с учеными | https://polarbearsinternational.org/what-we-do/sponsors-partners-programs/tundra-celebration-donor-trip
+kwon-dae-sup-moon-jar | Лунный кувшин из печи Квон Дэ Сопа | Южная Корея, Кванджу (Кенгидо); Гонконг | collect | искусство и коллекционирование | сосуд из двух половин луны | https://www.aol.com/why-imperfect-korean-moon-jars-050505298.html
+wenwan-walnuts-laishui | Пара коллекционных орехов из Лайшуя: 51 мм, серебро с позолотой | Китай, Хэбэй, Лайшуй | collect | коллекции | предмет с рынком внутри Китая | https://asianews.network/?p=312325
+gala-amfar-cannes | Ужин amfAR в Hôtel du Cap в последний четверг Канн | Франция, Кап-д'Антиб | charity | благотворительность | гала-ужин с аукционом | https://www.wsls.com/entertainment/2026/05/21/what-its-like-inside-the-amfar-gala-which-has-raised-millions-for-aids-research/
+gala-monaco-red-cross | Гала Красного Креста Монако за столом князя Альбера | Монако | charity | благотворительность | гала-ужин с монаршей семьей | https://media-trade.visitmonaco.com/en/editorial-resources/press-releases/a-new-format-for-the-77th-croix-rouge-monegasque-gala
+gala-bal-de-la-rose | Бал роз в Монако: вечер, который придумывает Кристиан Лубутен | Монако | charity | благотворительность | бал с монаршей семьей | https://www.montecarlosbm-corporate.com/wp-content/uploads/2026/03/mcsbm-press-release-bal-de-la-rose-2026.pdf
+gala-lacma-art-film | Стол на гала LACMA, которую 15 лет ведет Леонардо Ди Каприо | США, Лос-Анджелес | charity | благотворительность | музейная гала | https://www.lacma.org/node/51066
+gala-elton-john-oscar-party | Оскаровская вечеринка Элтона Джона в год 35-летия его фонда | США, Западный Голливуд | charity | благотворительность | вечеринка в ночь «Оскара» | https://www.digitalmusicnews.com/2026/03/16/elton-john-aids-foundation-oscars-party-raise/
+gala-robin-hood-benefit | Благотворительный вечер Robin Hood: $73 млн за одну ночь в Нью-Йорке | США, Нью-Йорк | charity | благотворительность | крупнейший городской благотворительный вечер | https://robinhood.org/news/robin-hood-endowment-launch-benefit-2026/
+toyota-2000gt-yatabe-test-car | Испытательная Toyota 2000GT на торгах в Токио | Япония, Токио | cars | автомобили и гонки | опытный образец с создателем-владельцем на аукционе | https://bhauction.com/en/auction/tokyo-01-16-cctb/lots/1966-toyota-2000gt-2
+kappo-atona-gion-counter | Стойка Kappo Atona в киотском Гионе | Япония, Киото, Гион | taste | гастрономия | первый ресторан будущей сети реканов | https://www.travelwires.com/hyatts-atona-brand-debuts-with-kyoto-restaurant-and-bar/
+inatori-tsurushi-bina | Подвесные куклы к первому Дню девочек | Япония, Сидзуока, Инатори | rejected/old |  |  | https://ihcsacafe-en.ihcsa.or.jp/?p=2944
+birkin-painted-by-daughter | Birkin, которую расписала дочь | Великобритания, Лондон | rejected/old |  |  | https://www.purseblog.com/exclusive/boyarde-art-house-will-turn-your-handbag-into-a-museum-ready-piece
+mitti-attar-kannauj | Духи с запахом первого дождя | Индия, Канаудж | rejected/old |  |  | https://bigthink.com/high-culture/mitti-attar-rain-perfume/
+oaxaca-noche-de-rabanos | Ночь редисок в Оахаке | Мексика, Оахака | rejected/old |  |  | https://www.atlasobscura.com/foods/night-of-the-radishes-carving-festival
+kyogen-kamon-family-crest | Семейный герб от мастера-гербописца | Япония, Токио, Кебаси | rejected/old |  |  | https://spoon-tamago.com/hatoba-shoryu-crest-painter/
+nuer-hong-daughter-wine | Вино, которое ждет свадьбы дочери | Китай, Шаосин | rejected/old |  |  | https://thechinaproject.com/2021/08/26/nu-er-hong-how-a-rice-winemaker-created-a-legendary-chinese-brand/
+taprobane-island-weligama | Остров, до которого идут вброд | Шри-Ланка, Велигама | rejected/old |  |  | https://www.srilankainstyle.com/villa/taprobane-island
+sumpango-giant-kites | Гигантские воздушные змеи Сумпанго | Гватемала, Сумпанго | rejected/old |  |  | https://www.revuemag.com/the-magnificent-and-fragile-giant-kites-of-sumpango/
+nagara-ukai-imperial-cormorant-masters | Ночная рыбалка с бакланами императорских мастеров | Япония, Гифу, река Нагара | rejected/old |  |  | https://www.nippon.com/en/articles/-/12654
+kiri-tansu-daughter-tree | Сундук из дерева, посаженного для дочери | Япония, Ниигата, Камо | rejected/old |  |  | https://journal.rikumo.com/journal/the-secret-history-of-paulownia-wood
+lamu-dhow-fundi | Последние мастера дхоу на Ламу | Кения, остров Ламу | rejected/old |  |  | https://www.aramcoworld.com/articles/2026/so26/lamus-last-dhow-builders-and-the-craft-that-refuses-to-vanish
+montecristi-superfino-panama | Панама, которую плели восемь месяцев | Эквадор, Монтекристи | rejected/old |  |  | https://wgbh.org/news/2015-08-08/hes-just-woven-the-worlds-finest-panama-hat-but-who-will-buy-it
+chiiori-iya-valley | Трехсотлетний дом под соломой в долине Ия | Япония, Токусима, долина Ия | rejected/old |  |  | https://www.japan.travel/en/luxury/detail/chiiori
+akachan-fude-baby-hair-brush | Кисть из первых волос малыша | Япония, Хиросима, Кумано | rejected/old |  |  | https://www.tokyoweekender.com/?p=59958
+reteti-elephant-sanctuary | Слонята, которых растят самбуру | Кения, Самбуру | rejected/old |  |  | https://blog.expertafrica.com/conservation/it-takes-a-village-to-raise-an-elephant/
+areco-draghi-gaucho-silver | Серебро гаучо из мастерской Драги | Аргентина, Сан-Антонио-де-Ареко | rejected/old |  |  | https://bichosdecampo.com/todo-en-raul-draghi-es-armoniosamente-tradicional-soguero-y-platero-reconocido-mantienen-en-lo-mas-alto-la-fama-de-san-antonio-de-areco
+tsingpu-tulou-retreat | Ночевка в глиняной крепости хакка | Китай, Фуцзянь, уезд Наньцзин | rejected/old |  |  | https://www.secret-retreats.com/hotels/greater-china/fujian-province/tsingpu-tulou-retreat
+jusan-mairi-horinji | Тринадцать лет: мост, где нельзя оглядываться | Япония, Киото, Арасияма | rejected/old |  |  | https://www.mlit.go.jp/tagengo-db/en/R2-01459.html
+lunuganga-bawa-suite | Спальня Джеффри Бавы в его саду | Шри-Ланка, Бентота | rejected/old |  |  | https://wallpaper.com/architecture/geoffrey-bawa-lunuganga-estate-sri-lanka
+nantucket-lightship-basket | Корзина с плавучего маяка Нантакета | США, Нантакет | rejected/old |  |  | https://capecodlife.com/woven-in-time/
+linden-centre-xizhou | Ночевка в национальном памятнике Китая | Китай, Юньнань, Сичжоу | rejected/old |  |  | https://en.wikipedia.org/wiki/Linden_Centre
+furisode-painted-by-daughter | Кимоно, которое дочь расписывает сама | Япония, Токио | rejected/old |  |  | https://www.staradvertiser.com/2021/01/21/news/a-young-woman-designs-her-own-kimono-for-a-rite-of-passage/
+keris-bali-empu | Керис от последнего мастера Клунгкунга | Индонезия, Бали, Клунгкунг | rejected/old |  |  | https://www.nowbali.co.id/empu-keris-balinese-sacred-daggers/
+fogo-island-quilts | Лоскутное одеяло с острова Фого | Канада, Ньюфаундленд, остров Фого | rejected/old |  |  | https://fogoislandworkshops.ca/blogs/stories/quilt-parade
+satoumian-ama-hut | Обед в хижине японских ныряльщиц ама | Япония, Миэ, Сима | rejected/old |  |  | https://www.iseshima-kanko.jp/en/en-gourmet/1417
+oaxaca-tona-spirit-animal | Зверь-хранитель по дате рождения | Мексика, Оахака | rejected/old |  |  | https://gardenandgun.com/two-mexican-artists-keep-a-zapotec-tradition-alive
+chalkley-treehouse-sabi-sand | Ночь в кроне дерева в Саби Сэнд | ЮАР, Саби Сэнд | rejected/old |  |  | https://sabisandsgamereserve.com/sleeping-under-the-stars-the-ultimate-chalkley-treehouse-experience/
+free-spirit-spheres | Ночь в деревянном шаре среди деревьев | Канада, остров Ванкувер | rejected/old |  |  | https://thespaces.com/vancouver-treehouse-hotel-lets-you-sleep-in-a-bauble/
+rixing-type-foundry-taipei | Имя ребенка, отлитое из свинца | Тайвань, Тайбэй, район Датун | rejected/old |  |  | https://taiwan-scene.com/ri-xing-type-foundry-fresh-impressions-of-a-fading-legacy/
+bonwire-kente-honour-cloth | Кенте со своим именем | Гана, Бонвире | rejected/old |  |  | https://resonate.travel/the-pioneering-town-of-west-african-weaving/
+singing-wells-samburu | Колодцы, у которых поют воины | Кения, Самбуру, Намуньяк | rejected/old |  |  | https://kerdowney.com/2019/12/singing-wells
+willie-creek-harvest-your-pearl | Жемчужина, которую достаешь сам | Австралия, Перт и Брум | rejected/old |  |  | https://williecreekpearls.com.au/pages/harvest-your-own-pearl
+biu-kee-hand-carved-mahjong | Маджонг ручной резьбы от дяди Кинга | Гонконг, Яуматей | rejected/old |  |  | https://www.chinadailyhk.com/article/640408
+pounamu-commission-taonga | Pounamu, вырезанный под одного ребенка | Новая Зеландия, Роторуа | rejected/old |  |  | https://www.rnz.co.nz/life/culture/what-you-need-to-know-about-buying-and-gifting-pounamu
+shipwreck-lodge-skeleton-coast | Домики-корабли в пустыне Намибии | Намибия | rejected/old |  |  | https://www.dwell.com/article/shipwreck-lodge-prefab-cabins-namibia-23e5be50
+rari-horsehair-butterflies | Бабочки из конского волоса деревни Рари | Чили, регион Мауле, Рари | rejected/old |  |  | https://www.eldinamo.cl/entretencion/panoramas/2025/08/26/tejido-de-patrimonio-vivo-artesanas-de-rari-dan-vida-al-mariposario-del-centro-del-vino-concha-y-toro/
+man-wa-lane-name-seal | Именная печать для ребенка в Переулке печатей | Гонконг, Шеунг Ван | rejected/old |  |  | https://www.scmp.com/lifestyle/arts/article/3296122/trump-stamps-animal-carvings-stone-seal-maker-keeps-ancient-chinese-art-alive
+family-tartan-highland-mill | Свой тартан для семьи | Шотландия, Хайленд | rejected/old |  |  | https://pricklythistlescotland.com/bespoke-projects/a-family-legacy-tartan
+chumbe-island-coral-park | Остров-заповедник, который пьет дождь | Танзания, Занзибар | rejected/old |  |  | https://chumbeisland.com/accommodation/
+orkney-straw-back-chair | Оркнейский стул с соломенной спинкой | Великобритания, Оркнейские острова | rejected/old |  |  | https://www.homofaber.com/en/artisans/kevin-gauld-furniture-making-united-kingdom
+tai-hang-fire-dragon | Огненный дракон из тысяч благовоний | Гонконг, Тай Ханг | rejected/old |  |  | https://www.nationalgeographic.com/travel/article/tai-hang-fire-dragon-dance
+hawaiian-feather-lei-hulu | Перьевой лей, сшитый вместе с дочерью | США, Гавайи, Оаху | rejected/old |  |  | https://www.hawaiinewsnow.com/2025/11/08/chief-war-hawaiian-featherwork-artist-continues-legacy-her-kumu/
+jebel-akhdar-rosewater | Розовая вода из глиняной печи | Оман, Джебель-Ахдар | rejected/old |  |  | https://www.canvascluboman.com/en/blog/traditional-production-of-rose-water
+faroe-heimablidni | Ужин в доме фарерского фермера | Фарерские острова | rejected/old |  |  | https://visitfaroeislands.com/en/see-do/activities/dining/heimablidni
+ki-soon-do-360-year-soy-sauce | Соевый соус возрастом больше 360 лет | Южная Корея, Чолла-Намдо, Дамьян | rejected/old |  |  | https://www.koreajoongangdaily.com/korea/food-master-discusses-360yearold-soy-sauce/10161304
+najeon-wedding-chest-korea | Шкаф из перламутра ценой в дом | Корея, Сеул | rejected/old |  |  | https://morningcalm.koreanair.com/en/issues/jan-feb-2026/najeon
+gypsy-mekong-barge | Баржа на Меконге на четверых | Таиланд и Лаос, Меконг | rejected/old |  |  | https://robbreport.com.sg/mekong-cruises-luxury-charter-only-boat-gypsy-by-mekong-kingdoms-sails-between-thailand-and-laos/
+las-pozas-xilitla | Сюрреалистический сад в мексиканских джунглях | Мексика, Сан-Луис-Потоси, Шилитла | rejected/old |  |  | https://travelmexicosolo.com/edward-james-las-pozas-xilitla-mexico/
+jeong-kwan-chunjinam-temple-food | Обед у монахини в горном скиту | Южная Корея, Чолла-Намдо, Чансон | rejected/old |  |  | https://www.koreajoongangdaily.com/korea/weekend-getaway-food-fun-faith-all-in-one-place-at-baekyang-temple/11711745
+rocking-horse-family-pony | Лошадка-качалка с гривой своего пони | Великобритания, Кент | rejected/old |  |  | https://countrylife.co.uk/luxury/rocking-horse-maker-2-179040
+taliouine-saffron-dawn | Сбор шафрана на рассвете | Марокко, Талиуин | rejected/old |  |  | https://archive.aramcoworld.com/issue/201305/morocco.s.threads.of.red.gold.htm
+vintage-port-for-newborn | Портвейн года рождения ребенка | Португалия, Порту | rejected/old |  |  | https://taylor.pt/en/enjoy-port-wine/traditions/laying-down-port
+yamadamatsu-genjiko-incense | Игра в угадывание ароматов по Гэндзи | Япония, Киото | rejected/old |  |  | https://www.yamadamatsu.co.jp/en/exp/course01.html
+orchid-named-after-daughter | Орхидея с именем дочери | Сингапур / Великобритания | rejected/old |  |  | https://oscov.asn.au/articles/so-you-want-to-name-an-orchid-after-aunt-ethel-by-hans-proebsting/
+feynan-candlelit-lodge | Лодж, где вечером горят только свечи | Иордания, заповедник Дана | rejected/old |  |  | https://www.neverendingvoyage.com/bedouin-life-and-a-candlelit-night-at-feynan-ecolodge-jordan/
+qeswachaka-grass-bridge | Мост из травы, который плетут каждый июнь | Перу, регион Куско | rejected/old |  |  | https://peru.info/en-us/tourism/news/3/17/q-eswachaka--the-hanging-bridge-that-was-started-by-the-incas-and-is-still-being-built-today
+kathputli-jaipur-puppet | Своя марионетка у кукольника из Джайпура | Индия, Джайпур | rejected/old |  |  | https://rajasthanstudio.com/listing/learn-the-art-of-puppetry-with-pappu-bhat/
+memory-road-morocco | Дорога, по которой пускают один раз | Марокко, от Агадира до Сахары | rejected/old |  |  | https://airmail.news/issues/2026-11-7/a-trip-down-memory-road
+taprobane-island | Остров, куда приходят вброд или на слоне | Шри-Ланка, Велигама | rejected/old |  |  | https://airmail.news/issues/2020-10-24/taking-atoll
+le-coual-louis-malle | Семейный дом Луи Маля открыл двери | Франция, регион Ло | rejected/old |  |  | https://airmail.news/issues/2024-11-30/home-is-where-the-art-is
+il-delfino-isola-bella | Два люкса на сказочном острове | Италия, озеро Маджоре | rejected/old |  |  | https://airmail.news/issues/2022-6-18/only-lovers-need-apply
+tanner-krolle-van-gogh-trunk | Сундук, в котором Ван Гог едет в отпуск | Великобритания, Лондон | rejected/old |  |  | https://airmail.news/issues/2019-10-5/trunk-club
+jacks-camp-botswana | Лагерь проводника Хемингуэя у соляных озер | Ботсвана, Калахари | rejected/old |  |  | https://airmail.news/issues/2026-10-17/the-last-frontier
+moonhole-bequia | Дома из камня и китовой кости | Сент-Винсент и Гренадины, остров Бекия | rejected/old |  |  | https://airmail.news/issues/2026-2-14/cast-away
+lemisios-athens | Туфли, ради которых летят в Афины | Греция, Афины | rejected/old |  |  | https://airmail.news/issues/2026-7-11/lemisios
+sosian-horseback-safari | Сафари в седле вместо джипа | Кения, плато Лайкипия | rejected/old |  |  | https://airmail.news/issues/2026-3-28/out-of-the-jeep-into-the-saddle
+nagatacho-ohka-tokyo | Самый тайный ресторан Токио | Япония, Токио | rejected/old |  |  | https://airmail.news/issues/2026-10-24/the-most-secret-restaurant-in-tokyo
+vahine-private-island | Остров, где акул больше, чем гостей | Французская Полинезия, Таха'а | rejected/old |  |  | https://airmail.news/issues/2026-11-14/the-anti-bora-bora
+deeppura-garh-rajasthan | Дом последнего правителя Сикара | Индия, Раджастхан | rejected/old |  |  | https://airmail.news/issues/2020-2-1/rajasthan-reborn
+bob-kramer-knives | Один нож — месяц работы | США, Беллингем | rejected/old |  |  | https://airmail.news/issues/2026-7-4/the-artisan-set
+asaba-ryokan | Рекан, где остановилось время | Япония, Сюдзендзи | rejected/old |  |  | https://airmail.news/issues/2025-3-1/where-time-stands-still
+lago-strobel-patagonia | Юрское озеро в Патагонии | Аргентина, Патагония | rejected/old |  |  | https://airmail.news/issues/2022-5-28/patagonia-on-a-grand-scale
+bellerby-globes | Лондонская мастерская глобусов ручной росписи | Великобритания, Лондон | rejected/old |  |  | https://www.bloomberg.com/news/articles/2015-08-27/inside-bellerby-and-co-a-look-at-the-painstaking-intricate-art-of-globemaking
+nayara-treehouses-panama | Дом на дереве из древесины Панамского канала | Панама, Бокас-дель-Торо | rejected/old |  |  | https://robbreport.com/travel/resorts/nayara-bocas-del-toro-treehouses-1234806614/
+bhagat-golconda-necklace | Ювелир из Мумбаи, продающий вещи до витрины | Индия, Мумбаи | rejected/old |  |  | https://robbreport.com/style/jewelry/21-ultimate-gifts-pure-perfection-235975/
+hanley-painted-moynat | Художник, который расписывает сундуки Moynat вручную | США, Нью-Йорк | rejected/old |  |  | https://robbreport.com.my/style/fashion/hand-painted-luxury-bag-customisations/
+kubili-house-kruger | Вилла у парка Крюгера с ночевкой под звездами | ЮАР, Торнибуш | rejected/old |  |  | https://robbreport.com/travel/resorts/kubili-house-south-africa-2870025/
+casa-silencio-oaxaca | Отель в долине Тишины с собственной мескальней | Мексика, Оахака | rejected/old |  |  | https://robbreport.com/travel/hotels/casa-silencio-mexico-mezcal-hotel-1234637492/
+specht-espresso-melbourne | Мельбурнский мастер кофемашин в духе Porsche 911 | Австралия, Мельбурн | rejected/old |  |  | https://robbreport.com/food-drink/dining/coffee-obsessed-men-culture-1236010082/
+fisher-private-maze | Лабиринт в собственном саду | Великобритания, Дорсет | rejected/old |  |  | https://robbreport.com/shelter/art-collectibles/art-private-puzzles-238768/
+pedrazzini-wooden-boats | Цюрихская верфь с секретным числом слоев лака | Швейцария, Цюрихское озеро | rejected/old |  |  | https://robbreport.com/motors/marine/two-boatyards-on-lake-zurich-crafting-unique-builds-for-over-a-century-1234668646/
+hosoo-nishijin-kyoto | Киотский дом, который ткет для Dior и Chanel | Япония, Киото | rejected/old |  |  | https://www.forbes.com/sites/yjeanmundelsalle/2022/04/19/a-japanese-family-business-is-reinventing-traditional-hand-spun-fabrics-for-high-end-interior-design-and-fashion/
+arion-press-books | Издательство книг ручного набора в Сан-Франциско | США, Сан-Франциско | rejected/old |  |  | https://www.forbes.com/sites/richardnalley/2014/12/01/the-finer-print-an-artisan-publisher-for-bespoke-books/
+prince-dimitri-salon | Ювелирный салон принца на 57-й улице | США, Нью-Йорк | rejected/old |  |  | https://robbreport.com/style/fashion/style-royal-treasure-237225/
+makihara-watchmaker | Бывший повар, который собирает часы дома | Япония, Сайтама | rejected/old |  |  | https://robbreport.com/style/watch-collector/4-independent-japanese-watchmakers-that-are-shaking-up-the-horological-world-1234758597/
+private-railcar-amtrak | Свой вагон в хвосте поезда Amtrak | США, Чикаго — Западное побережье | rejected/old |  |  | https://www.vanityfair.com/style/2023/04/the-super-rich-have-found-a-new-way-to-skip-the-tsa-buying-private-train-cars
+maharaja-rolls-royce-udaipur | Махараджи покупали «Роллс-Ройсы» по шесть штук | Индия, Удайпур | rejected/old |  |  | https://www.tatler.com/article/roll-up-classic-cars-and-palace-parties-in-udaipur-sparks-revved-up-reveries-of-indias-golden-age-of-motoring
+turrell-ta-khut-uruguay | Пирамида света у океана в Уругвае | Уругвай, Хосе-Игнасио | rejected/old |  |  | https://www.vogue.com/article/posada-ayana-jose-ignacio-uruguay-james-turrell-tha-khut-skyspace-opening
+kisawa-benguerra-mozambique | Розовый «Мок» и океанская обсерватория | Мозамбик, остров Бенгерра | rejected/old |  |  | https://www.vogue.com/article/mozambique-kisawa-sanctuary-beach-holiday
+jaipur-city-palace-gudliya-suite | Ночь в покоях махараджи Джайпура | Индия, Джайпур | rejected/old |  |  | https://www.tatler.com/article/city-palace-maharaja-of-jaipur-airbnb-rental
+bonsai-kimura-apprentice | Шесть лет в учениках у мага бонсай | Япония, Омия; США, Орегон | rejected/old |  |  | https://www.newyorker.com/magazine/2022/11/21/the-beautiful-brutal-world-of-bonsai
+jeong-kwan-temple-kitchen | Монахиня, к которой едут шефы со звездами | Южная Корея, храм Пэгянса | rejected/old |  |  | https://www.vogue.com/article/inside-jeong-kwan-temple-south-korea
+cercle-music-at-wonders | Диджей на вершине Альп для тридцати гостей | Швейцария, Вербье; Египет, Иордания | rejected/old |  |  | https://www.vanityfair.com/style/2023/08/elite-music-tourism-is-the-latest-one-percent-flex
+gaisho-tokyo | Гайсе: личный байер, который водит детей в садик | Япония, Токио | rejected/old |  |  | https://www.vogue.com/article/gaisho-inside-the-world-of-japans-elite-personal-shoppers
+truffle-dealer-cortesi | Трюфельная дилерша лучших кухонь Лондона | Италия, Тоскана | rejected/old |  |  | https://www.tatler.com/article/earthly-treasures-foraged-by-secretive-hunters-white-truffles-are-rareties-most-definitely-to-be-sniffed-at
+firsts-london-rare-books | Ярмарка, где Дарвин стоит 335 тысяч фунтов | Великобритания, Лондон | rejected/old |  |  | https://www.tatler.com/article/is-this-the-worlds-most-exclusive-book-fair-inside-firsts-london-where-the-smart-set-spend-up-a-fortune-on-the-rarest-first-editions
+wellington-horse-country | Флоридский городок, где живут ради лошадей | США, Флорида, Веллингтон | rejected/old |  |  | https://www.tatler.com/article/inside-wellington-florida-americas-playground-for-horse-mad-millionaires
+four-charles-standing-guests | Столик, закрепленный за постоянным гостем | США, Нью-Йорк | rejected/old |  |  | https://www.newyorker.com/magazine/2024/03/25/why-new-york-restaurants-are-going-members-only
+gouzer-auction-daredevil | Аукционист, который ныряет к акулам | США, Нью-Йорк | rejected/old |  |  | https://www.newyorker.com/magazine/2016/07/04/loic-gouzer-the-daredevil-at-christies
+ps-private-terminal-lax | Аэропорт без очередей и толпы | США, Лос-Анджелес | rejected/old |  |  | https://www.vanityfair.com/style/2017/08/inside-the-private-celebrity-friendly-terminal-at-lax
+bahrain-pearl-diving | Жемчуг, который достаешь со дна сам | Бахрейн | rejected/old |  |  | https://www.thepeakmagazine.com.sg/lifestyle/pearl-diving-persian-gulf
+yohei-fukuda-tokyo-shoes | Ботинки из Токио, которых ждут три года | Япония, Токио | rejected/old |  |  | https://robbreport.com.sg/bespoke-mens-shoes-expect-a-three-year-wait-for-japanese-shoemaker-yohei-fukudas-creations/
+aman-kyoto-forgotten-garden | Забытый сад коллекционера поясов оби | Япония, Киото | rejected/old |  |  | https://sg.asiatatler.com/life/aman-kyoto
+lee-bong-ju-bronzeware | Бронзовые чаши, которые ставили королеве | Южная Корея, Мунген | rejected/old |  |  | https://monocle.com/business/manufacturing/korean-bronzeware-craft-lee-bong-ju/
+pemako-punakha-bhutan | Скрытая земля лотоса в долине Пунакхи | Бутан, Пунакха | rejected/old |  |  | https://www.tatlerasia.com/homes/architecture-design/pemako-bhutan-architecture-hotel-design
+hajime-asaoka-tourbillon | Часовщик, которого назвали лжецом | Япония, Токио | rejected/old |  |  | https://www.thepeakmagazine.com.sg/watch-jewellery/self-taught-japanese-watchmaker-made-tourbillons-chronographs
+suyian-laikipia-black-leopard | Ранчо в Лайкипии, где живет черный леопард | Кения, Лайкипия | rejected/old |  |  | https://www.wallpaper.com/travel/hotels/andbeyond-suyian-lodge-kenya-review
+japan-handmade-kyoto-heirs | Шесть наследников Киото и их отцы | Япония, Киото | rejected/old |  |  | https://monocle.com/design/kyoto-handmade-craft-revival/
+farasha-farmhouse-marrakech | Ферма под Марракешем с библиотекой Дианы Вриланд | Марокко, Марракеш | rejected/old |  |  | https://monocle.com/travel/inside-farasha-farmhouse-marrakech/
+cafe-de-lambre-ginza | Кофе из зерен, которые старше гостей | Япония, Токио | rejected/old |  |  | https://monocle.com/design/tokyo-independent-coffee-shops-kissaten/
+da-ping-huo-private-kitchen | Ужин, после которого хозяйка поет оперу | Гонконг | rejected/old |  |  | https://www.tatlerasia.com/dining/food/hk-speakeasy
+chichibu-ichiro-akuto | Виски из 400 спасенных бочек | Япония, Сайтама, Титибу | rejected/old |  |  | https://monocle.com/food-drink/chichibu-japanese-whisky-eastern-promise/
+china-club-hong-kong | Клуб, где застыл Шанхай тридцатых | Гонконг | rejected/old |  |  | https://www.tatlerasia.com/collection/10-most-exclusive-private-members-club-in-hong-kong
+casa-wabi-buried-sculptures | Сад, где скульптуры спрятаны под землей | Мексика, Пуэрто-Эскондидо | rejected/old |  |  | https://www.wallpaper.com/art/bosco-sodi-casa-wabi-foundation-mexico-interview
+il-micio-florence-shoemaker | Японский Кот шьет обувь во Флоренции | Италия, Флоренция | rejected/old |  |  | https://monocle.com/magazine/issues/71/acquired-tastes
+ten-commandments-paving-stone | Десять заповедей лежали под ногами | Израиль, Явне | rejected/old |  | святыня, служившая мостовой | https://www.sothebys.com/en/articles/editorial-remarkable-auction-stories-that-began-with-the-sothebys-consignment-portal
+steidl-publisher-gottingen | Издатель, у которого авторы живут в типографии | Германия, Геттинген | rejected/old |  | авторы живут у печатного станка | https://steidl.de/assets/mime/-UTQ3ZS2ZJSijdUs,CDJscw3XalLYE22OCZr4zpjX8IYBrkre/new_yorker.pdf
+plant-messiah-carlos-magdalena | Садовник, который возвращает вымершие растения | Великобритания, Лондон (Кью) | rejected/old |  | спасатель последнего экземпляра вида | https://www.nationalgeographic.com/culture/article/carlos-magdalena-nat-geo-33-2025
+altamira-250-visits | Альтамира: 250 входов в год | Испания, Сантильяна-дель-Мар | rejected/old |  | место в очереди к первоисточнику искусства | https://mptmd.gob.es/en/portal/delegaciones_gobierno/delegaciones/cantabria/actualidad/2025/06/2025_06_04_03
+kyoto-magic-mirror-makkyo | Зеркало со скрытым образом внутри | Япония, Киото | rejected/old |  | скрытое изображение внутри обычной вещи | https://kyotojournal.org/our-kyoto/the-magic-mirror-maker/
+korea-simmani-lee-kyoung-suk | Женщина, которая ищет дикий женьшень | Южная Корея, Чансу | rejected/old |  | охота за корнем дороже машины | https://www.koreatimes.co.kr/lifestyle/koreanheritage/20260513/a-simmani-forager-and-naturalist
+academie-epee | Шпага бессмертного под заказ | Франция, Париж | rejected/old |  | личное оружие к вступлению в бессмертные | https://www.journalduluxe.fr/chopard-epee-andrei-makine
+freed-pointe-makers | Мастер с якорем на подошве | Великобритания, Лондон | rejected/old |  | балерина выбирает мастера по знаку | https://spitalfieldslife.com/2025/06/05/the-pointe-shoe-makers-of-hackney-i/
+paganini-cannone | Скрипка Паганини под охраной в Генуе | Италия, Генуя | rejected/old |  | инструмент, который будят избранные | https://www.artsjournal.com/?p=271849
+marinelli-bell-casting-agnone | Колокол, который льют с молитвой | Италия, Аньоне | rejected/old |  | присутствие при отливке своего колокола | https://www.rotary.org/en/marinellis-make-special-centennial-bell-rotary
+gazelles-rally-no-gps | Восемь дней в пустыне без GPS | Марокко, Эссуэйра | rejected/old |  | штурман женского пустынного ралли | https://www.monaco-tribune.com/2026/05/huit-jours-dans-le-desert-sans-gps-un-equipage-courant-pour-monaco-liver-disorder-gagne-le-rallye-des-gazelles/
+save-venice-adopt | Своя фигура на мозаике Торчелло | Италия, Венеция | rejected/old |  |  | https://www.bloomberg.com/news/articles/2019-12-11/to-save-venice-after-its-latest-flood-adopt-a-piece-of-it
+sevan-bicakci-rings | Стамбул, вырезанный внутри камня | Турция, Стамбул | rejected/old |  |  | https://caspianpost.com/stories/sevan-bicakci-istanbuls-king-of-rings
+magic-castle-hollywood | Замок фокусников, где играет призрак | США, Лос-Анджелес | rejected/old |  |  | https://www.nationalgeographic.com/travel/article/inside-hollywoods-magic-castle-exclusive
+enigmacursor-david-aaron | Супруги купили динозавра и подарили музею | Великобритания, Лондон; США, Колорадо | rejected/old |  |  | https://www.theartnewspaper.com/2025/07/09/natural-history-museum-to-display-dinosaur-fossil-after-london-gallery-helps-secure-buyer
+bes-arctic-norway-2027 | Арктическая экспедиция для внука | Норвегия, Арктика | rejected/old | образование детей | подросток в настоящей полярной экспедиции | https://www.britishexploring.org/expeditions/arctic-norway/

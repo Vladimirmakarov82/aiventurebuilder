@@ -1,0 +1,361 @@
+{
+  "title": "Деньги и счастье после первого миллиона: что говорит наука",
+  "blocks": [
+    {
+      "name": "Растет ли счастье при высоком доходе",
+      "items": [
+        {
+          "claim_ru": "У большинства людей счастье продолжает расти вместе с доходом и в самом верхнем диапазоне",
+          "quote": "In the happier majority, happiness continues to rise with income even in the high range of incomes.",
+          "quote_ru": "У более счастливого большинства счастье продолжает расти с доходом даже в самом высоком диапазоне доходов.",
+          "source": "Income and emotional well-being: A conflict resolved, PNAS 120",
+          "authors": "Matthew A. Killingsworth, Daniel Kahneman, Barbara Mellers",
+          "year": 2023,
+          "date": "2023-03",
+          "url": "https://andrewmbailey.com/money/readings/killingsworth.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Потолок счастья существует только у наименее счастливой пятой части людей",
+          "quote": "the flattening pattern exists but is restricted to the least happy 20% of the population",
+          "quote_ru": "выравнивание кривой существует, но только у наименее счастливых 20% населения",
+          "source": "Income and emotional well-being: A conflict resolved, PNAS 120",
+          "authors": "Matthew A. Killingsworth, Daniel Kahneman, Barbara Mellers",
+          "year": 2023,
+          "date": "2023-03",
+          "url": "https://andrewmbailey.com/money/readings/killingsworth.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Оговорка: доходов выше $500 тыс. в данных очень мало, поэтому об этой группе наука знает меньше всего",
+          "quote": "Incomes over $500,000 were quite rare, collectively comprising just 1.2% of the sample, and were pooled together",
+          "quote_ru": "Доходы выше $500 000 встречались редко, всего 1,2% выборки, и их объединили в одну группу",
+          "source": "Income and emotional well-being: A conflict resolved, PNAS 120",
+          "authors": "Matthew A. Killingsworth, Daniel Kahneman, Barbara Mellers",
+          "year": 2023,
+          "date": "2023-03",
+          "url": "https://andrewmbailey.com/money/readings/killingsworth.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "В 2021 году Киллингсворт не нашел плато выше $75 тыс. в год по 1,7 млн замеров настроения",
+          "quote": "There was no evidence for an experienced well-being plateau above $75,000/y, contrary to some influential past research.",
+          "quote_ru": "Признаков плато в переживаемом благополучии выше $75 000 в год не обнаружено, вопреки ряду влиятельных прежних работ.",
+          "source": "Experienced well-being rises with income, even above $75,000 per year, PNAS 118(4)",
+          "authors": "Matthew A. Killingsworth",
+          "year": 2021,
+          "date": "2021-01",
+          "url": "https://wpa.wharton.upenn.edu/wp-content/uploads/2021/01/Experienced-Well-Being-Rises-with-Income-January-2021.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Главное, что деньги дают для настроения, это чувство контроля над своей жизнью",
+          "quote": "was able to account for 74% of the association between income and experienced well-being",
+          "quote_ru": "[чувство контроля] объяснило 74% связи между доходом и переживаемым благополучием",
+          "source": "Experienced well-being rises with income, even above $75,000 per year, PNAS 118(4)",
+          "authors": "Matthew A. Killingsworth",
+          "year": 2021,
+          "date": "2021-01",
+          "url": "https://wpa.wharton.upenn.edu/wp-content/uploads/2021/01/Experienced-Well-Being-Rises-with-Income-January-2021.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Кто считает деньги мерилом успеха, тот в среднем чувствует себя хуже",
+          "quote": "the more people equated money and success, the lower their experienced well-being was on average",
+          "quote_ru": "чем сильнее люди приравнивали деньги к успеху, тем ниже в среднем было их переживаемое благополучие",
+          "source": "Experienced well-being rises with income, even above $75,000 per year, PNAS 118(4)",
+          "authors": "Matthew A. Killingsworth",
+          "year": 2021,
+          "date": "2021-01",
+          "url": "https://wpa.wharton.upenn.edu/wp-content/uploads/2021/01/Experienced-Well-Being-Rises-with-Income-January-2021.pdf",
+          "type": "study"
+        }
+      ],
+      "practical": "Больший доход связан с более высоким счастьем у большинства людей, и сильнее всего через чувство контроля над жизнью. Тем, кто меряет успех деньгами, тот же доход приносит меньше."
+    },
+    {
+      "name": "Исследование миллионеров: сколько нужно и откуда деньги",
+      "items": [
+        {
+          "claim_ru": "Среди миллионеров счастье заметно выше только при состоянии от $8–10 млн",
+          "quote": "only at high levels of wealth – in excess of $8 million (Study 1) and $10 million (Study 2)",
+          "quote_ru": "только при высоком уровне богатства, свыше $8 млн (исследование 1) и $10 млн (исследование 2)",
+          "source": "The Amount and Source of Millionaires' Wealth (Moderately) Predict Their Happiness, Personality and Social Psychology Bulletin 44(5)",
+          "authors": "Grant E. Donnelly, Tianyi Zheng, Emily Haisley, Michael I. Norton",
+          "year": 2018,
+          "date": "2018",
+          "url": "https://dash.harvard.edu/bitstream/1/37221623/1/donnellyzhenghaisleynorton_happiness-of-millionaires.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Разница в счастье между более и менее богатыми миллионерами небольшая",
+          "quote": "these differences are modest in magnitude",
+          "quote_ru": "эти различия невелики по размеру",
+          "source": "The Amount and Source of Millionaires' Wealth (Moderately) Predict Their Happiness, Personality and Social Psychology Bulletin 44(5)",
+          "authors": "Grant E. Donnelly, Tianyi Zheng, Emily Haisley, Michael I. Norton",
+          "year": 2018,
+          "date": "2018",
+          "url": "https://dash.harvard.edu/bitstream/1/37221623/1/donnellyzhenghaisleynorton_happiness-of-millionaires.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Кто заработал состояние сам, тот счастливее наследника",
+          "quote": "millionaires who have earned their wealth are moderately happier than those who inherited it.",
+          "quote_ru": "миллионеры, которые заработали свое состояние, умеренно счастливее тех, кто его унаследовал.",
+          "source": "The Amount and Source of Millionaires' Wealth (Moderately) Predict Their Happiness, Personality and Social Psychology Bulletin 44(5)",
+          "authors": "Grant E. Donnelly, Tianyi Zheng, Emily Haisley, Michael I. Norton",
+          "year": 2018,
+          "date": "2018",
+          "url": "https://dash.harvard.edu/bitstream/1/37221623/1/donnellyzhenghaisleynorton_happiness-of-millionaires.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Для полного счастья миллионеры чаще всего называли в десять раз больше денег, чем у них есть",
+          "quote": "percentage increase needed was larger for an increase in happiness to a “perfect 10,” with “1,000% more” the most frequent",
+          "quote_ru": "для счастья на «идеальные 10» требуемый рост был больше, и чаще всего называли «на 1000% больше»",
+          "source": "The Amount and Source of Millionaires' Wealth (Moderately) Predict Their Happiness, Personality and Social Psychology Bulletin 44(5)",
+          "authors": "Grant E. Donnelly, Tianyi Zheng, Emily Haisley, Michael I. Norton",
+          "year": 2018,
+          "date": "2018",
+          "url": "https://dash.harvard.edu/bitstream/1/37221623/1/donnellyzhenghaisleynorton_happiness-of-millionaires.pdf",
+          "type": "study"
+        }
+      ],
+      "practical": "Следующий миллион почти ничего не добавляет к счастью, пока состояние ниже $8–10 млн, и даже выше эффект умеренный. Ожидание «еще в десять раз больше, и станет идеально» данные не подтверждают."
+    },
+    {
+      "name": "Покупка времени",
+      "items": [
+        {
+          "claim_ru": "Почти половина опрошенных миллионеров вообще не платит за то, чтобы избавиться от нелюбимых дел",
+          "quote": "just under half of the 818 millionaires that we surveyed spent no money outsourcing disliked tasks.",
+          "quote_ru": "чуть меньше половины из 818 опрошенных миллионеров не тратили ничего на то, чтобы передать другим нелюбимые дела.",
+          "source": "Buying time promotes happiness, PNAS 114(32)",
+          "authors": "Ashley V. Whillans, Elizabeth W. Dunn, Paul Smeets, Rene Bekkers, Michael I. Norton",
+          "year": 2017,
+          "date": "2017-07",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044",
+          "type": "study"
+        },
+        {
+          "claim_ru": "В эксперименте покупка, сэкономившая время, дала к вечеру лучшее настроение, чем покупка вещи",
+          "quote": "participants reported greater end-of-day positive affect after making a time-saving purchase",
+          "quote_ru": "участники сообщали о лучшем настроении к концу дня после покупки, которая экономила время",
+          "source": "Buying time promotes happiness, PNAS 114(32)",
+          "authors": "Ashley V. Whillans, Elizabeth W. Dunn, Paul Smeets, Rene Bekkers, Michael I. Norton",
+          "year": 2017,
+          "date": "2017-07",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044",
+          "type": "study"
+        },
+        {
+          "claim_ru": "Купленное время защищает от вреда постоянной спешки",
+          "quote": "using money to buy time indeed buffers people from the negative effects of time stress on well-being",
+          "quote_ru": "траты на покупку времени действительно защищают людей от вреда, который нехватка времени наносит благополучию",
+          "source": "Buying time promotes happiness, PNAS 114(32)",
+          "authors": "Ashley V. Whillans, Elizabeth W. Dunn, Paul Smeets, Rene Bekkers, Michael I. Norton",
+          "year": 2017,
+          "date": "2017-07",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5559044",
+          "type": "study"
+        }
+      ],
+      "practical": "Передать другим нелюбимые дела дает больше радости, чем очередная вещь, и работает на любом уровне дохода. Многие миллионеры этим не пользуются."
+    },
+    {
+      "name": "Траты на других",
+      "items": [
+        {
+          "claim_ru": "Связь между тратами на других и благополучием найдена в 120 странах из 136",
+          "quote": "a positive relationship between personal well-being and spending on others in 120 of 136 countries",
+          "quote_ru": "положительная связь между личным благополучием и тратами на других в 120 из 136 стран",
+          "source": "APA о статье Prosocial Spending and Well-Being: Cross-Cultural Evidence for a Psychological Universal, Journal of Personality and Social Psychology",
+          "authors": "Lara B. Aknin, Christopher P. Barrington-Leigh, Elizabeth W. Dunn, John F. Helliwell и др.",
+          "year": 2013,
+          "date": "2013-02",
+          "url": "https://www.apa.org/news/press/releases/2013/02/people-giving",
+          "type": "press"
+        },
+        {
+          "claim_ru": "В эксперименте с деньгами на трату важно было, на кого их потратили; сумма на счастье не влияла",
+          "quote": "Interestingly, the amount of money they got had no bearing on their happiness.",
+          "quote_ru": "Интересно, что полученная сумма никак не влияла на их счастье.",
+          "source": "Prosocial Spending and Happiness: Using Money to Benefit Others Pays Off, Current Directions in Psychological Science 23(1)",
+          "authors": "Elizabeth W. Dunn, Lara B. Aknin, Michael I. Norton",
+          "year": 2014,
+          "date": "2014-02",
+          "url": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-e309-6bd4-e053-0100007fdf3b/content",
+          "type": "review"
+        },
+        {
+          "claim_ru": "Щедрость радует сильнее, когда она дает повод побыть с человеком",
+          "quote": "garner more happiness from prosocial spending when giving provides the opportunity to connect with other people",
+          "quote_ru": "получают больше счастья от трат на других, когда такая трата дает возможность сблизиться с людьми",
+          "source": "Prosocial Spending and Happiness: Using Money to Benefit Others Pays Off, Current Directions in Psychological Science 23(1)",
+          "authors": "Elizabeth W. Dunn, Lara B. Aknin, Michael I. Norton",
+          "year": 2014,
+          "date": "2014-02",
+          "url": "https://dash.harvard.edu/server/api/core/bitstreams/7312037c-e309-6bd4-e053-0100007fdf3b/content",
+          "type": "review"
+        }
+      ],
+      "practical": "Трата на другого человека поднимает настроение почти везде в мире, и размер суммы тут вторичен. Сильнее всего работает подарок или пожертвование, в котором даритель участвует лично и видит результат."
+    },
+    {
+      "name": "Впечатления и ожидание",
+      "items": [
+        {
+          "claim_ru": "Ожидание само по себе приносит удовольствие, и для впечатлений его больше, чем для вещей",
+          "quote": "Consumers derive value from anticipation, and that value tends to be greater for experiential than for material purchases.",
+          "quote_ru": "Люди получают ценность от ожидания, и для впечатлений она обычно больше, чем для вещей.",
+          "source": "Waiting for Merlot: Anticipatory Consumption of Experiential and Material Purchases, Psychological Science 25(10)",
+          "authors": "Amit Kumar, Matthew A. Killingsworth, Thomas Gilovich",
+          "year": 2014,
+          "date": "2014-10",
+          "url": "https://sites.broadviewpress.com/source/wp-content/uploads/sites/115/2020/05/KumarEtAl_Waiting-for-Merlot.pdf",
+          "type": "study"
+        },
+        {
+          "claim_ru": "К впечатлениям люди привыкают медленнее, чем к вещам",
+          "quote": "people habituate less to their gratifying experiential purchases than their gratifying material purchases.",
+          "quote_ru": "к приятным впечатлениям люди привыкают меньше, чем к приятным вещам.",
+          "source": "A wonderful life: Experiential consumption and the pursuit of happiness, Journal of Consumer Psychology (принятая версия статьи)",
+          "authors": "Thomas Gilovich, Amit Kumar, Lily Jampol",
+          "year": 2014,
+          "date": "2014",
+          "url": "https://gbviaggi.it/app-data/img/uploads/942266361.pdf",
+          "type": "review"
+        }
+      ],
+      "practical": "Поездку или событие стоит планировать заранее: радость начинается с ожидания. К впечатлениям привыкают медленнее, поэтому они дольше сохраняют ценность."
+    },
+    {
+      "name": "Отношения как главный предиктор",
+      "items": [
+        {
+          "claim_ru": "Гарвардское исследование длиной почти 80 лет: счастье держится на близких отношениях больше, чем на деньгах и славе",
+          "quote": "Close relationships, more than money or fame, are what keep people happy throughout their lives, the study revealed.",
+          "quote_ru": "Исследование показало, что людей всю жизнь делают счастливыми близкие отношения, в большей мере, чем деньги или слава.",
+          "source": "Harvard Gazette, Good genes are nice, but joy is better (о Harvard Study of Adult Development)",
+          "authors": "Robert Waldinger; текст Liz Mineo",
+          "year": 2017,
+          "date": "2017-04",
+          "url": "https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Удовлетворенность отношениями в 50 лет предсказала здоровье в 80",
+          "quote": "The people who were the most satisfied in their relationships at age 50 were the healthiest at age 80",
+          "quote_ru": "Те, кто в 50 лет был больше всех доволен своими отношениями, в 80 лет оказались самыми здоровыми",
+          "source": "Harvard Gazette (слова Роберта Уолдингера)",
+          "authors": "Robert Waldinger",
+          "year": 2017,
+          "date": "2017-04",
+          "url": "https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/",
+          "type": "press"
+        },
+        {
+          "claim_ru": "У пар за 80 хороший брак смягчал влияние плохого самочувствия на настроение в течение дня",
+          "quote": "marital satisfaction buffered day-to-day links between poorer perceived health and a decline in happiness",
+          "quote_ru": "удовлетворенность браком смягчала ежедневную связь между худшим самочувствием и снижением счастья",
+          "source": "What's Love Got To Do With It? Social Functioning, Perceived Health, and Daily Happiness in Married Octogenarians, Psychology and Aging 25(2)",
+          "authors": "Robert J. Waldinger, Marc S. Schulz",
+          "year": 2010,
+          "date": "2010-06",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2896234",
+          "type": "study"
+        }
+      ],
+      "practical": "Время и силы, вложенные в брак и дружбу к 50 годам, отражаются на здоровье в 80. В старшем возрасте хороший брак помогает переносить плохое самочувствие без потери радости."
+    },
+    {
+      "name": "Смысл и работа после продажи бизнеса",
+      "items": [
+        {
+          "claim_ru": "Чувство цели в жизни связано с меньшим риском смерти, и у работающих, и у пенсионеров",
+          "quote": "Purpose had similar benefits for adults regardless of retirement status",
+          "quote_ru": "Цель в жизни давала взрослым сходную пользу независимо от того, вышли ли они на пенсию",
+          "source": "APS о статье Purpose in Life as a Predictor of Mortality Across Adulthood, Psychological Science",
+          "authors": "Patrick L. Hill, Nicholas A. Turiano",
+          "year": 2014,
+          "date": "2014-05",
+          "url": "https://www.psychologicalscience.org/news/releases/having-a-sense-of-purpose-in-life-may-add-years-to-your-life.html",
+          "type": "press"
+        },
+        {
+          "claim_ru": "После ухода с работы потребность в жизненном направлении может даже вырасти",
+          "quote": "adults might need a sense of direction more, after they have left the workplace",
+          "quote_ru": "взрослым, возможно, чувство направления нужнее после того, как они оставили работу",
+          "source": "APS (слова Патрика Хилла)",
+          "authors": "Patrick L. Hill, Nicholas A. Turiano",
+          "year": 2014,
+          "date": "2014-05",
+          "url": "https://www.psychologicalscience.org/news/releases/having-a-sense-of-purpose-in-life-may-add-years-to-your-life.html",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Работа после выхода на пенсию в своей прежней сфере связана с лучшим психическим здоровьем",
+          "quote": "people whose post-retirement jobs were related to their previous careers reported better mental health",
+          "quote_ru": "люди, чья работа после пенсии была связана с прежней карьерой, сообщали о лучшем психическом здоровье",
+          "source": "APA о статье Bridge Employment and Retirees' Health: A Longitudinal Investigation, Journal of Occupational Health Psychology 14(4)",
+          "authors": "Yujie Zhan, Mo Wang, Songqi Liu, Kenneth S. Shultz",
+          "year": 2009,
+          "date": "2009-10",
+          "url": "https://www.apa.org/news/press/releases/2009/10/working-retirees",
+          "type": "press"
+        },
+        {
+          "claim_ru": "Волонтерство от 100 часов в год у людей старше 50 связано с заметно меньшим риском смерти",
+          "quote": "volunteer for at least 100 hours a year (about two hours per week) have a substantially reduced risk of mortality",
+          "quote_ru": "[кто] занимается волонтерством не меньше 100 часов в год (около двух часов в неделю), имеет заметно меньший риск смерти",
+          "source": "ScienceDaily о статье Volunteering and Subsequent Health and Well-Being in Older Adults, American Journal of Preventive Medicine",
+          "authors": "Eric S. Kim, Ashley V. Whillans, Matthew T. Lee, Ying Chen, Tyler J. VanderWeele",
+          "year": 2020,
+          "date": "2020-06",
+          "url": "https://www.sciencedaily.com/releases/2020/06/200611094136.htm",
+          "type": "press"
+        }
+      ],
+      "practical": "После продажи бизнеса стоит заранее найти новое дело с понятной целью. Лучше всего работает занятие, связанное с прежним опытом, и регулярная помощь другим, около двух часов в неделю."
+    },
+    {
+      "name": "Деньги семьи и дети",
+      "items": [
+        {
+          "claim_ru": "Крупное наследство резко повышает шанс, что наследник перестанет работать",
+          "quote": "roughly four times more likely to leave the labor force than a person with an inheritance below $25,000",
+          "quote_ru": "[получивший около $150 000] примерно в четыре раза чаще уходит с рынка труда, чем получивший меньше $25 000",
+          "source": "The Carnegie Conjecture: Some Empirical Evidence, Quarterly Journal of Economics 108(2)",
+          "authors": "Douglas Holtz-Eakin, David Joulfaian, Harvey S. Rosen",
+          "year": 1993,
+          "date": "1993-05",
+          "url": "https://econpapers.repec.org/RePEc:oup:qjecon:v:108:y:1993:i:2:p:413-435.",
+          "type": "study"
+        },
+        {
+          "claim_ru": "У детей из обеспеченных семей два главных риска: давление ради достижений и отдаленность от родителей",
+          "quote": "two sets of factors seem to be implicated, that is, excessive pressures to achieve and isolation from parents",
+          "quote_ru": "по-видимому, причастны две группы факторов: чрезмерное давление ради достижений и отдаленность от родителей",
+          "source": "Children of the Affluent: Challenges to Well-Being, Current Directions in Psychological Science 14(1)",
+          "authors": "Suniya S. Luthar, Shawn J. Latendresse",
+          "year": 2005,
+          "date": "2005",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1948879",
+          "type": "review"
+        },
+        {
+          "claim_ru": "Простой семейный ужин с родителем почти каждый вечер оказался отдельным защитным фактором",
+          "quote": "Results also revealed the surprising unique significance of children's eating dinner with at least one parent on most nights.",
+          "quote_ru": "Результаты также показали неожиданную самостоятельную значимость того, что дети почти каждый вечер ужинают хотя бы с одним из родителей.",
+          "source": "Children of the Affluent: Challenges to Well-Being, Current Directions in Psychological Science 14(1)",
+          "authors": "Suniya S. Luthar, Shawn J. Latendresse",
+          "year": 2005,
+          "date": "2005",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1948879",
+          "type": "review"
+        }
+      ],
+      "practical": "Заработанные деньги приносят больше счастья, чем унаследованные, а крупное наследство часто уводит наследника из работы. Детям и внукам важнее присутствие родителей и меньше давления ради успеха, чем сумма на счету."
+    }
+  ]
+}

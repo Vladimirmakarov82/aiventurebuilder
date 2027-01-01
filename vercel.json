@@ -241,6 +241,10 @@
   },
   "rewrites": [
     {
+      "source": "/google01aa8fa22a853915.html",
+      "destination": "/gsc-verify.txt"
+    },
+    {
       "source": "/j/:c([a-z0-9]{6})",
       "destination": "/api/crm/?r=lg/go&c=:c"
     },

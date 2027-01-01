@@ -2,7 +2,7 @@
 # Ключи словаря — исходные русские сегменты (до RU-правок). Запускать до apply_ru.py
 # или с флагом --ru-fixed (тогда ключи берутся с учетом fix).
 import re, json, glob, html, os, sys
-ROOT = '/home/claude/orbic-push/'
+ROOT = __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__file__), '..', '..', '..')) + '/'
 D = ROOT + '_src/journal/i18n/'
 CY = re.compile('[А-Яа-яЁё]')
 T = json.load(open(D + 'tr.json'))

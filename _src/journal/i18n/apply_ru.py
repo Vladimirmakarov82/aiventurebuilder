@@ -1,7 +1,7 @@
 # Применяет RU-правки терминологии (tr.json: fix) и общие чистки к журналу и данным.
 # Идемпотентно: повторный запуск ничего не ломает.
 import re, json, glob, sys
-ROOT = '/home/claude/orbic-push/'
+ROOT = __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__file__), '..', '..', '..')) + '/'
 D = ROOT + '_src/journal/i18n/'
 T = json.load(open(D + 'tr.json'))
 F = {k: v['fix'] for k, v in T.items() if v.get('fix') and v['fix'] != k}

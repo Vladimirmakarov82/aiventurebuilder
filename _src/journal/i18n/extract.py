@@ -1,7 +1,7 @@
 # Извлекает русские текстовые сегменты журнала: по историям (карточка + шаблон) и общий UI
 import re,glob,json,html
 from html.parser import HTMLParser
-ROOT='/home/claude/orbic-push/'
+ROOT = __import__('os').path.abspath(__import__('os').path.join(__import__('os').path.dirname(__file__), '..', '..', '..')) + '/'
 fs=[ROOT+'journal/index.html']+sorted(glob.glob(ROOT+'journal/*/index.html'))
 CY=re.compile('[А-Яа-яЁё]')
 class P(HTMLParser):

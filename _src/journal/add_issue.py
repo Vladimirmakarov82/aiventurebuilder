@@ -17,7 +17,7 @@ for a in sys.argv[1:]:
 DRY = '--dry' in sys.argv
 stories = json.load(open(args[0]))
 IMG = args[1]
-TODAY = '01.12.2026'
+TODAY = '01.01.2027'
 MON = {'01': 'январь', '02': 'февраль', '03': 'март', '04': 'апрель', '05': 'май', '06': 'июнь', '07': 'июль', '08': 'август', '09': 'сентябрь', '10': 'октябрь', '11': 'ноябрь', '12': 'декабрь'}
 e = lambda s: html.escape(str(s or ''), quote=True)
 
@@ -45,6 +45,8 @@ art_page = open(os.path.join(J, 'art', 'index.html')).read()
 ref_card = re.search(r'<a class="sp" data-t="art" href="#%s">.*?</a>' % REF, art_page, re.S).group(0)
 ref_tpl = re.search(r'<template id="t-%s">.*?</template>' % REF, art_page, re.S).group(0)
 ref_a = open(os.path.join(J, 'a', REF, 'index.html')).read()
+# блоки seo_build.py (полный текст, JSON-LD) несут текст образца: убираем, seo_build.py соберет их заново
+ref_a = re.sub(r'<!--seo:(story|head)-->.*?<!--/seo:\1-->', '', ref_a, flags=re.S)
 content = json.load(open(os.path.join(SITE, 'api', '_data', 'content.json')))
 R = content['articles'][REF]
 R_title, R_hook, R_geo, R_text = R['title'], R['hook'], R['geo'], R['text']
@@ -82,7 +84,7 @@ def tpl(c):
 def a_page(c, secname):
     s = ref_a.replace(REF, c['id']).replace('/journal/art/#' + c['id'], '/journal/%s/#%s' % (c['sec'], c['id']))
     s = s.replace(e(R_title), e(c['title'])).replace(e(R_hook), e(c['hook'])).replace(e(R_geo), e(c['geo']))
-    assert 'Адачи' not in s and 'Токио' not in s, c['id']
+    assert 'Адачи' not in s and ('Токио' not in s or 'Токио' in c['geo'] + c['title'] + c['hook']), c['id']
     return s
 
 

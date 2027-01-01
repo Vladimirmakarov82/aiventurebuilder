@@ -1,0 +1,31 @@
+{
+ "run": "2027-01-01",
+ "issue": "2027-01",
+ "commit": "f1963797",
+ "published": [
+  {"id": "toyota-2000gt-yatabe-test-car", "sec": "cars", "featured": true, "title": "Испытательная Toyota 2000GT на торгах в Токио",
+   "why": "опытная машина со скоростных испытаний в Ятабе, владелец из первой команды разработчиков; торги BH Auction 16-17.01.2027, эстимейт ¥150-160 млн",
+   "source": "https://bhauction.com/en/auction/tokyo-01-16-cctb/lots/1966-toyota-2000gt-2",
+   "photo": "пресс-фото Toyota Global Newsroom (копия рекордной машины Ятабе 1966)",
+   "url": "https://orbiqgroup.com/journal/a/toyota-2000gt-yatabe-test-car/"},
+  {"id": "kappo-atona-gion-counter", "sec": "taste", "featured": false, "title": "Стойка Kappo Atona в киотском Гионе",
+   "why": "открытие 16.12.2026, первый ресторан нового рекан-бренда Hyatt (арт-директор Кэнъя Хара), 12 мест у стойки",
+   "source": "https://www.travelwires.com/hyatts-atona-brand-debuts-with-kyoto-restaurant-and-bar/",
+   "photo": "официальный сайт atona.co",
+   "featured_note": "в Избранное не поставлена: рядом с Toyota две японские истории подряд (RANKING.md, разнообразие стран)",
+   "url": "https://orbiqgroup.com/journal/a/kappo-atona-gion-counter/"}
+ ],
+ "rejected": [
+  {"what": "Bugatti EB110 SS Михаэля Шумахера, RM Sotheby's Paris 03.02.2027", "why": "сильная история, но законного фото нет: rmsothebys.com в robots.txt закрыт для Claude, фото из статей Motor1/Hypebeast копировать нельзя"},
+  {"what": "Rolls-Royce Silver Ghost с фруктовой фермы в Чили, RM Sotheby's Arizona 28-29.01.2027", "why": "та же причина с фото (RM Sotheby's), и тема автомобилей уже занята"},
+  {"what": "VIP-чекапы в Сеуле: Samsung Medical Center, Asan, SNUH Premier CEO (Korea Herald, 16.12.2026)", "why": "архетип повторяет ningen-dock-japan и чекап в клинике Мейо (фильтр 7); доступ иностранцев к членству SNUH не подтвержден"},
+  {"what": "Wallace Chan, 40 лет Wallace Cut, выставка на HK International Jewellery Show 06.03.2027", "why": "выставка внутри отраслевой ярмарки для закупщиков, частному человеку недоступна (фильтр 3)"},
+  {"what": "Art Basel Hong Kong 25-27.03.2027", "why": "массовое и всем известное событие (фильтр 9)"},
+  {"what": "Saudi Cup 06.02.2027, Эр-Рияд", "why": "нет данных о гостевых программах и законного фото, слабая деталь для ужина"},
+  {"what": "Asia Week New York 11-19.03.2027", "why": "нет конкретного лота с историей, Европа/США вместо Азии"},
+  {"what": "Hatsu Basho, январь 2027", "why": "билеты распроданы, туристический формат"},
+  {"what": "лимитированные Seiko/Citizen декабря 2026", "why": "стандартная роскошь, уровень ниже аудитории"}
+ ],
+ "checks": {"ru_lint_new_stories": "0 errors", "ru_lint_journal_index": "24 errors до и после (не выросло)", "test_site": "125 FAIL до и после", "en_cyrillic_new_pages": "0 в видимом тексте (только комментарии CSS)", "http": "200 на /journal/ и 4 новых страницах RU/EN", "indexnow": {"yandex": 200, "bing": 200, "urls": 10}},
+ "notes": "add_issue.py: TODAY 01.01.2027; образец страницы истории очищается от блоков seo_build (иначе assert на текст образца). i18n-скрипты имеют жесткий путь /home/claude/orbic-push, на прогоне создан симлинк на /home/claude/repo. Сегменты сделки kto (11-13) без перевода не трогались."
+}

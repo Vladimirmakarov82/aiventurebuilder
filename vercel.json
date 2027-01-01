@@ -1,5 +1,5 @@
 {
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": true,
   "redirects": [
     {
@@ -121,6 +121,11 @@
       "source": "/journal/badge/:p*",
       "destination": "/journal/profile/",
       "permanent": false
+    },
+    {
+      "source": "/journal/editorial-report",
+      "destination": "/journal/editorial-report.html",
+      "permanent": false
     }
   ],
   "ignoreCommand": "exit 1",
@@ -240,10 +245,6 @@
     }
   },
   "rewrites": [
-    {
-      "source": "/google01aa8fa22a853915.html",
-      "destination": "/gsc-verify.txt"
-    },
     {
       "source": "/j/:c([a-z0-9]{6})",
       "destination": "/api/crm/?r=lg/go&c=:c"

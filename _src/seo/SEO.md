@@ -18,6 +18,9 @@
 3. После деплоя отправить новые и измененные URL в IndexNow:
    K=$(cat _src/seo/indexnow_key); POST JSON {"host":"orbiqgroup.com","key":K,"keyLocation":"https://orbiqgroup.com/K.txt","urlList":[...]} на https://yandex.com/indexnow и https://www.bing.com/indexnow
 
+## Статус подключений
+- Google Search Console: ресурс https://orbiqgroup.com/ подтвержден 01.01.2027 файлом google01aa8fa22a853915.html в корне (не удалять; cleanUrls в vercel.json выключен ради него).
+
 ## Нужно от Владимира (разово)
 - Google Search Console: добавить ресурс-домен orbiqgroup.com, подтвердить TXT-записью в DNS, отправить sitemap.xml. Без GSC нет данных о запросах для доработки.
 - Яндекс Вебмастер: добавить сайт, подтвердить, отправить sitemap, выставить регион. Поставить Метрику.
